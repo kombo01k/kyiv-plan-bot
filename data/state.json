@@ -2,24 +2,40 @@
   "consecutive_pillow_fallbacks": 0,
   "digests_sent": {},
   "last_alert_at": null,
-  "last_post_at": null,
-  "published_36h": [],
+  "last_post_at": "2026-12-13T19:26:24Z",
+  "published_36h": [
+    {
+      "id": "KyivCityOfficial/23582",
+      "photo_source": "generated",
+      "published_at": "2026-12-13T19:26:24Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Трамвай №16 не курсуватиме з 14 до 31 грудня через ремонт колій.",
+      "telegram_message_id": 2,
+      "title": "Трамвай №16 не курсуватиме з 14 до 31 грудня: ремонт колій",
+      "url": "https://t.me/KyivCityOfficial/23582"
+    }
+  ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 0,
+      "kyiv": 1,
       "ukraine": 0
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 0,
+      "kyiv_utility": 1,
       "ua_business": 0,
       "ua_laws": 0
     },
-    "kyiv_share": 0.0,
-    "total_36h": 0,
+    "kyiv_share": 1.0,
+    "total_36h": 1,
     "ukraine_share": 0.0,
     "window_hours": 36
   },
   "schema_version": 1,
-  "seen_urls": {}
+  "seen_urls": {
+    "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
+    "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z"
+  }
 }
