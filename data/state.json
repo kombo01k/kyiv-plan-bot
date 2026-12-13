@@ -7,7 +7,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-13T20:02:27Z",
+  "last_post_at": "2026-12-13T20:03:18Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -80,26 +80,39 @@
       "telegram_message_id": 7,
       "title": "Відбій повітряної тривоги в Києві",
       "url": "https://t.me/KyivCityOfficial/23572"
+    },
+    {
+      "id": "KyivCityOfficial/23571",
+      "photo_source": "generated",
+      "published_at": "2026-12-13T20:03:18Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "12 грудня о 08:21 у Києві оголошено ракетну загрозу, заклик до укриттів; відбій о 09:35.",
+      "telegram_message_id": 8,
+      "title": "Ракетна загроза в Києві: мерія закликає негайно прямувати до укриттів",
+      "url": "https://t.me/KyivCityOfficial/23571"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 4,
+      "kyiv": 5,
       "ukraine": 2
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 3,
+      "kyiv_utility": 4,
       "ua_business": 1,
       "ua_laws": 1
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 6,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.7143,
+    "total_36h": 7,
+    "ukraine_share": 0.2857,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
+    "KyivCityOfficial/23571": "2026-12-13T20:03:18Z",
     "KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
@@ -107,6 +120,7 @@
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
     "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk": "2026-12-13T19:50:14Z",
+    "https://t.me/KyivCityOfficial/23571": "2026-12-13T20:03:18Z",
     "https://t.me/KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "https://t.me/KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "https://t.me/KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
