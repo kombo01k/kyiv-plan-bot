@@ -16,7 +16,7 @@ TARGET_MAX_CHARS = 600
 HARD_MAX_CHARS = 850
 TELEGRAM_CAPTION_LIMIT = 1024
 
-ALLOWED_HTML_TAGS = {"b", "u", "i", "blockquote", "a"}
+ALLOWED_HTML_TAGS = {"b", "u", "blockquote", "a"}
 REQUIRED_IMAGE_PROMPT_KEYS = ("subject", "environment", "style", "lighting", "aspect_ratio")
 
 RUBRIC_DEFAULT_EMOJI: dict[str, str] = {
@@ -99,12 +99,13 @@ def escape_href(url: str) -> str:
 
 def sanitize_llm_html_fragment(fragment: str) -> str:
     """
-    Safely preserve only Telegram-allowed tags (<b>, <u>, <i>, <blockquote>)
+    Safely preserve only Telegram-allowed tags (<b>, <u>, <blockquote>) — no italic <i> —
     while escaping any raw &, <, > in plain text so Telegram never rejects the caption.
     """
     text = (fragment or "").replace("\r\n", "\n").strip()
-    # Strip markdown bold/italic artifacts if the model accidentally produced them
+    # Strip markdown bold/italic artifacts and any accidental <i> tags
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
+    text = re.sub(r"</?i>", "", text, flags=re.IGNORECASE)
 
     # Temporarily tokenize valid simple tags
     tokens: list[tuple[str, str]] = []
@@ -114,7 +115,7 @@ def sanitize_llm_html_fragment(fragment: str) -> str:
         tokens.append((placeholder, match.group(0).lower()))
         return placeholder
 
-    stashed = re.sub(r"</?(?:b|u|i|blockquote)>", _stash, text, flags=re.IGNORECASE)
+    stashed = re.sub(r"</?(?:b|u|blockquote)>", _stash, text, flags=re.IGNORECASE)
     escaped = html.escape(html.unescape(stashed), quote=False)
     for placeholder, original_tag in tokens:
         escaped = escaped.replace(placeholder, original_tag)
@@ -156,8 +157,8 @@ def assemble_caption_html(
     safe_source_name = escape_text(source_name)
     safe_source_url = escape_href(source_url)
     footer = (
-        f'<i>Джерело: <a href="{safe_source_url}">{safe_source_name}</a> • '
-        f'<a href="{BRAND_URL}">{BRAND_NAME}</a></i>'
+        f'Джерело: <a href="{safe_source_url}">{safe_source_name}</a> • '
+        f'<a href="{BRAND_URL}">{BRAND_NAME}</a>'
     )
     parts.append(footer)
 
@@ -211,11 +212,11 @@ def build_editor_messages(
         "набуває чинності з [дата]». Ніколи не перебільшуй статус і не вигадуй цифр.\n"
         "5. Цільова довжина повного тексту (headline + body_html + takeaway_html разом) — 350–600 символів, "
         "жорсткий максимум — 780 символів (щоб разом із підписом джерела не перевищити 850 символів).\n"
-        "6. У body_html та takeaway_html дозволені ТІЛЬКИ теги <b>, <u>, <i> (жодного Markdown, <p>, <br>, <div>). "
+        "6. У body_html та takeaway_html дозволені ТІЛЬКИ теги <b> та <u> (БЕЗ курсиву <i>, без Markdown, <p>, <br>, <div>). "
         "ОБОВ'ЯЗКОВО візуально виділяй головні тези сюжету, щоб пост миттєво сканувався очима:\n"
         "   - <u>підкресленням</u> виділяй головну тезу, ключовий наслідок, критичний дедлайн або правило (1–3 рази на пост);\n"
-        "   - <i>курсивом</i> виділяй важливі уточнення, статус норми («законопроєкт ще не ухвалено») або головний смисловий акцент (1–2 рази на пост);\n"
         "   - <b>жирним</b> виділяй конкретні цифри, суми, дати й локації.\n"
+        "   НЕ використовуй курсив <i> ніде в тексті.\n"
         "   Використовуй 3–5 доречних смислових емодзі на пост (без спам-ланцюжків типу 🔥🔥🔥).\n"
         "7. Перевір дублікати по списку published_36h за останні 36 годин:\n"
         "   - NEW: нова тема.\n"
@@ -231,8 +232,8 @@ def build_editor_messages(
         '  "duplicate_of_id": "string | null",\n'
         '  "header_emoji": "1 емодзі",\n'
         '  "headline": "Конкретний заголовок без клікбейту (до 90 символів)",\n'
-        '  "body_html": "1–2 коротких абзаци або пункти з <u>головними тезами</u>, <i>акцентами</i>, <b>цифрами/датами</b> та 2–3 емодзі",\n'
-        '  "takeaway_html": "Головний практичний висновок / що робити з <u>ключовою дією</u> або <i>акцентом</i> (1–2 речення для blockquote)",\n'
+        '  "body_html": "1–2 коротких абзаци або пункти з <u>головними тезами</u>, <b>цифрами/датами</b> та 2–3 емодзі (без <i>)",\n'
+        '  "takeaway_html": "Головний практичний висновок / що робити з <u>ключовою дією</u> (1–2 речення для blockquote, без <i>)",\n'
         '  "summary_for_memory": "1 коротке речення суті події для пам\'яті дублів на 36 годин",\n'
         '  "key_facts": ["список ключових цифр, дат, локацій і статусів"],\n'
         '  "image_prompt_json": null або {"subject": "...", "environment": "...", "style": "...", "lighting": "...", "aspect_ratio": "16:9"}\n'
@@ -284,9 +285,9 @@ def build_digest_messages(
         "Пиши спокійно, стисло, без паніки, зайвої драми і повторення новин із published_36h.\n"
         "3. Кожен пункт — 1 коротке речення з конкретикою, з емодзі 🔹 на початку рядка.\n"
         "4. Загальна довжина (headline + body_html + takeaway_html) — 400–650 символів, максимум 780 символів.\n"
-        "5. Дозволені ТІЛЬКИ HTML-теги <b>, <u>, <i>. ОБОВ'ЯЗКОВО виділяй головні тези всередині КОЖНОГО пункту:\n"
-        "   - ключову тему або цифру/дату на початку — <b>жирним</b> або <u>підкресленням</u>;\n"
-        "   - головну тезу чи важливу деталь сюжету — <u>підкресленням</u> або <i>курсивом</i> (чергуй так, щоб текст легко сканувався, без суцільного плоского полотна).\n"
+        "5. Дозволені ТІЛЬКИ HTML-теги <b> та <u> (БЕЗ курсиву <i>). ОБОВ'ЯЗКОВО виділяй головні тези всередині КОЖНОГО пункту:\n"
+        "   - ключову тему або цифру/дату на початку — <b>жирним</b>;\n"
+        "   - головну тезу чи важливий наслідок сюжету — <u>підкресленням</u> (щоб текст легко сканувався, без суцільного плоского полотна).\n"
         "6. Якщо has_valid_photo == false, заповни безпечний англомовний image_prompt_json "
         "(спокійна міська ранкова/вечірня атмосфера Києва, 16:9, no text, no logos, no weapons/violence).\n\n"
         "Схема JSON:\n"
@@ -294,8 +295,8 @@ def build_digest_messages(
         '  "dedup_status": "NEW",\n'
         f'  "header_emoji": "{default_emoji}",\n'
         f'  "headline": "{slot_title}: головне на {kyiv_date}",\n'
-        '  "body_html": "🔹 <b>Тема:</b> <u>головна теза</u> — <i>ключова деталь</i>\\n🔹 ...",\n'
-        '  "takeaway_html": "Коротке спокійне побажання або <i>головний орієнтир дня/вечора</i>",\n'
+        '  "body_html": "🔹 <b>Тема:</b> <u>головна теза</u> — коротка конкретна деталь\\n🔹 ...",\n'
+        '  "takeaway_html": "Коротке спокійне побажання або <u>головний орієнтир дня/вечора</u>",\n'
         '  "summary_for_memory": "Теми дайджесту одним рядком",\n'
         '  "key_facts": ["основні факти, дати та цифри з пунктів"],\n'
         '  "image_prompt_json": null або {"subject": "...", "environment": "...", "style": "...", "lighting": "...", "aspect_ratio": "16:9"}\n'
@@ -342,8 +343,8 @@ def build_compression_messages(
         f"ліміт — {HARD_MAX_CHARS}). Стисни його до 420–{target_max_chars} видимих символів, "
         "ЗБЕРІГШИ всі ключові цифри, суми, дати, локації, правовий статус і практичну користь.\n"
         "Відповідай ВИКЛЮЧНО у форматі JSON з ключами headline, body_html, takeaway_html. "
-        "Дозволені лише Telegram HTML-теги <b>, <u>, <i> — обов'язково збережи виділення головних тез "
-        "<u>підкресленням</u>, <i>курсивом</i> і <b>жирним</b>."
+        "Дозволені лише Telegram HTML-теги <b> та <u> (без курсиву <i>) — обов'язково збережи виділення головних тез "
+        "<u>підкресленням</u> і <b>жирним</b>."
     )
     user_payload = {
         "headline": headline,
@@ -372,7 +373,7 @@ def build_factcheck_messages(
         "3. Відсікання сміття (REJECT): джинса, прихована реклама, промокоди, порожні обіцянки політиків "
         "без конкретних рішень/наслідків, непідтверджені чутки.\n"
         "   Якщо виставляєш REVISE, у revised_body_html та revised_takeaway_html обов'язково збережи HTML-виділення "
-        "головних тез через <u>підкреслення</u>, <i>курсив</i> та <b>жирний</b>.\n"
+        "головних тез через <u>підкреслення</u> та <b>жирний</b> (без курсиву <i>).\n"
         "4. Якщо image_prompt_json не null — очисти його від імен політиків/персон, логотипів, брендів, "
         "насильства, зброї, крові, руйнувань із людьми та тексту на зображенні (заміни на нейтральні "
         "редакційні образи, залишивши всі 5 полів: subject, environment, style, lighting, aspect_ratio='16:9').\n\n"

@@ -142,7 +142,7 @@ class TestPromptsFormattingAndLimits(unittest.TestCase):
     def test_html_escaping_and_validation(self) -> None:
         caption = prompts.assemble_caption_html(
             headline="Тарифи < 500 грн & нові правила метро",
-            body_html="🚇 З <b>15 грудня</b> поїздки для учнів & студентів оновлюються: ліміт < 200 поїздок.",
+            body_html="🚇 З <b>15 грудня</b> <u>поїздки для учнів & студентів оновлюються</u>: <i>ліміт < 200 поїздок</i>.",
             takeaway_html="✅ Оновіть картку у додатку <b>Київ Цифровий</b> до <u>20 грудня</u>.",
             source_name="@KyivCityOfficial",
             source_url="https://t.me/KyivCityOfficial/12345?utm_source=test",
@@ -153,6 +153,9 @@ class TestPromptsFormattingAndLimits(unittest.TestCase):
         self.assertTrue(ok, f"Unexpected HTML validation errors: {errors}")
         self.assertIn("&lt; 500", caption)
         self.assertIn("&amp; нові", caption)
+        self.assertIn("<u>", caption)
+        self.assertNotIn("<i>", caption)
+        self.assertNotIn("</i>", caption)
         self.assertIn("<blockquote>", caption)
         self.assertLessEqual(prompts.visible_length(caption), prompts.HARD_MAX_CHARS)
 
