@@ -13,7 +13,7 @@
 | :--- | :--- | :--- |
 | Парсинг RSS (`sud.ua`, `epravda.com.ua`) и `t.me/s/` (`@KyivCityOfficial`, `@suspilnenews`), валидация фото, `seen_urls` | `tg-source-scraper` | `scraper.py` |
 | Единый цикл, DeepSeek `json_object`, квоты 75/25, очистка 36ч `data/state.json`, GitHub Actions (`[skip ci]`) | `deepseek-news-pipeline` | `bot.py`, `state_store.py`, `.github/workflows/news_bot.yml` |
-| Расписание (дайджесты 08:15 / 21:00 `Europe/Kyiv`), интервалы, тихие часы, ретраи, Pillow-фолбэк, алерты `ADMIN_ID` | `tg-channel-admin` | `state_store.py`, `media.py`, `bot.py` |
+| Расписание (дайджесты 06:55 / 21:00 `Europe/Kyiv`, 4–22 поста/сутки, пауза 25 мин), тихие часы, ретраи, Pillow-фолбэк, алерты `ADMIN_ID` | `tg-channel-admin` | `state_store.py`, `media.py`, `bot.py` |
 
 ### 2. Редактура, копирайтинг, вычитка и типографика (текст поста)
 При генерации, рерайте или редактировании любого поста/промпта в `prompts.py` применяй полную цепочку:

@@ -117,12 +117,19 @@ class TestStateStoreAndQuotas(unittest.TestCase):
             store = StateStore(Path(tmp) / "state.json")
             store.load()
 
-            # 08:15 Kyiv -> morning digest
-            morning_kyiv = datetime(2026, 12, 13, 8, 15, tzinfo=KYIV_TZ)
+            # 06:55 Kyiv -> morning digest
+            morning_kyiv = datetime(2026, 12, 13, 6, 55, tzinfo=KYIV_TZ)
             dec = store.evaluate_schedule(now=morning_kyiv)
             self.assertTrue(dec.should_run)
             self.assertEqual(dec.mode, "digest")
-            self.assertEqual(dec.digest_slot, "morning_0815")
+            self.assertEqual(dec.digest_slot, "morning_0655")
+
+            # 25-minute cooldown check
+            day_kyiv = datetime(2026, 12, 13, 12, 0, tzinfo=KYIV_TZ)
+            store.state["last_post_at"] = to_iso_utc(day_kyiv - timedelta(minutes=20))
+            self.assertFalse(store.evaluate_schedule(now=day_kyiv).should_run)
+            store.state["last_post_at"] = to_iso_utc(day_kyiv - timedelta(minutes=26))
+            self.assertTrue(store.evaluate_schedule(now=day_kyiv).should_run)
 
             # 23:30 Kyiv -> quiet hours skip
             night_kyiv = datetime(2026, 12, 13, 23, 30, tzinfo=KYIV_TZ)

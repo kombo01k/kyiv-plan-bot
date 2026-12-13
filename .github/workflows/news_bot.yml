@@ -2,11 +2,10 @@ name: Київ.PLAN News Bot
 
 on:
   schedule:
-    # Covers 07:30-23:00 Europe/Kyiv across both winter (UTC+2) and summer (UTC+3),
-    # hitting 08:15 Kyiv exactly and spacing ~10 posts/day via state_store cooldowns.
-    - cron: "15,45 4-21 * * *"
-    # Hits 21:00 Europe/Kyiv exactly in both EEST (18:00 UTC) and EET (19:00 UTC).
-    - cron: "0 18,19 * * *"
+    # Morning anti-stress digest at 06:55 Europe/Kyiv in both summer (UTC+3) and winter (UTC+2)
+    - cron: "55 3,4 * * *"
+    # Regular posts & evening 21:00 Kyiv digest across 07:00-23:00 Kyiv (target 4-22 posts/day, >=25m interval)
+    - cron: "0,30 4-21 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -66,8 +65,11 @@ jobs:
           ADMIN_ID: ${{ secrets.ADMIN_ID }}
           IMAGE_GEN_PROVIDER: ${{ vars.IMAGE_GEN_PROVIDER || 'pollinations' }}
           IMAGE_GEN_API_KEY: ${{ secrets.IMAGE_GEN_API_KEY }}
-          MIN_POST_INTERVAL_MINUTES: ${{ vars.MIN_POST_INTERVAL_MINUTES || '75' }}
-          MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '10' }}
+          MIN_POST_INTERVAL_MINUTES: ${{ vars.MIN_POST_INTERVAL_MINUTES || '25' }}
+          MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '22' }}
+          QUIET_HOURS_START: ${{ vars.QUIET_HOURS_START || '23' }}
+          QUIET_HOURS_END: ${{ vars.QUIET_HOURS_END || '7' }}
+          QUIET_HOURS_END_MINUTE: ${{ vars.QUIET_HOURS_END_MINUTE || '0' }}
         run: |
           ARGS="--mode ${{ inputs.mode || 'auto' }}"
           if [ "${{ inputs.dry_run }}" = "true" ]; then

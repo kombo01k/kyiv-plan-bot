@@ -486,11 +486,11 @@ def run_pipeline(
     decision = store.evaluate_schedule(
         mode=mode,
         force=force,
-        min_interval_minutes=_env_int("MIN_POST_INTERVAL_MINUTES", 75),
-        max_posts_per_day=_env_int("MAX_POSTS_PER_DAY", 10),
+        min_interval_minutes=_env_int("MIN_POST_INTERVAL_MINUTES", 25),
+        max_posts_per_day=_env_int("MAX_POSTS_PER_DAY", 22),
         quiet_start_hour=_env_int("QUIET_HOURS_START", 23),
         quiet_end_hour=_env_int("QUIET_HOURS_END", 7),
-        quiet_end_minute=_env_int("QUIET_HOURS_END_MINUTE", 30),
+        quiet_end_minute=_env_int("QUIET_HOURS_END_MINUTE", 0),
     )
     logger.info("Schedule decision: mode=%s should_run=%s (%s)", decision.mode, decision.should_run, decision.reason)
     if not decision.should_run:
@@ -530,7 +530,7 @@ def run_pipeline(
         if decision.mode == "digest":
             ready_post = process_digest_batch(
                 items=items,
-                digest_slot=decision.digest_slot or "morning_0815",
+                digest_slot=decision.digest_slot or "morning_0655",
                 store=store,
                 llm=llm,
             )

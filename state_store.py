@@ -53,7 +53,7 @@ REGION_TARGET_SHARES: dict[str, float] = {
 
 # Digest windows in Europe/Kyiv time (inclusive start, exclusive end)
 DIGEST_WINDOWS: dict[str, tuple[tuple[int, int], tuple[int, int]]] = {
-    "morning_0815": ((8, 5), (8, 55)),
+    "morning_0655": ((6, 45), (7, 35)),
     "evening_2100": ((20, 50), (21, 45)),
 }
 
@@ -187,7 +187,7 @@ class StateStore:
                 continue
             if day >= digest_cutoff and isinstance(slots, dict):
                 fresh_digests[date_str] = {
-                    "morning_0815": bool(slots.get("morning_0815", False)),
+                    "morning_0655": bool(slots.get("morning_0655", slots.get("morning_0815", False))),
                     "evening_2100": bool(slots.get("evening_2100", False)),
                 }
         self.state["digests_sent"] = dict(sorted(fresh_digests.items()))
@@ -288,7 +288,7 @@ class StateStore:
         if digest_slot:
             kyiv_day = now_utc.astimezone(KYIV_TZ).strftime("%Y-%m-%d")
             day_slots = self.state.setdefault("digests_sent", {}).setdefault(
-                kyiv_day, {"morning_0815": False, "evening_2100": False}
+                kyiv_day, {"morning_0655": False, "evening_2100": False}
             )
             day_slots[digest_slot] = True
 
@@ -340,7 +340,7 @@ class StateStore:
         now: datetime | None = None,
         quiet_start_hour: int = 23,
         quiet_end_hour: int = 7,
-        quiet_end_minute: int = 30,
+        quiet_end_minute: int = 0,
     ) -> bool:
         now_kyiv = (now.astimezone(timezone.utc) if now else utc_now()).astimezone(KYIV_TZ)
         hm = (now_kyiv.hour, now_kyiv.minute)
@@ -356,17 +356,17 @@ class StateStore:
         now: datetime | None = None,
         mode: str = "auto",
         force: bool = False,
-        min_interval_minutes: int = 75,
-        max_posts_per_day: int = 10,
+        min_interval_minutes: int = 25,
+        max_posts_per_day: int = 22,
         quiet_start_hour: int = 23,
         quiet_end_hour: int = 7,
-        quiet_end_minute: int = 30,
+        quiet_end_minute: int = 0,
     ) -> ScheduleDecision:
         now_utc = now.astimezone(timezone.utc) if now else utc_now()
 
         if mode == "digest":
             slot = self.active_digest_slot(now_utc) or (
-                "morning_0815" if now_utc.astimezone(KYIV_TZ).hour < 15 else "evening_2100"
+                "morning_0655" if now_utc.astimezone(KYIV_TZ).hour < 15 else "evening_2100"
             )
             return ScheduleDecision(True, "digest", digest_slot=slot, reason="Explicit digest mode")
 

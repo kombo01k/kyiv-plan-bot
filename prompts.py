@@ -381,8 +381,8 @@ def build_digest_messages(
     published_36h: list[dict[str, str]],
     has_valid_photo: bool,
 ) -> list[dict[str, str]]:
-    """Build system+user messages for flagship modern morning (08:15) / evening (21:00) Kyiv digest."""
-    is_morning = digest_slot == "morning_0815"
+    """Build system+user messages for flagship modern morning (06:55) / evening (21:00) Kyiv digest."""
+    is_morning = digest_slot in ("morning_0655", "morning_0815")
     slot_title = "Ранковий дайджест Києва" if is_morning else "Вечірній дайджест Києва"
 
     system_prompt = (
