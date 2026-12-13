@@ -7,7 +7,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-13T19:50:14Z",
+  "last_post_at": "2026-12-13T20:02:27Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -68,32 +68,46 @@
       "telegram_message_id": 6,
       "title": "ВЛК через рік: чи можуть знову відправити на медогляд і чи треба самому йти до ТЦК",
       "url": "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk"
+    },
+    {
+      "id": "KyivCityOfficial/23572",
+      "photo_source": "generated",
+      "published_at": "2026-12-13T20:02:27Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "У Києві 12 грудня о 09:35 скасовано повітряну тривогу, закликають стежити за сигналами.",
+      "telegram_message_id": 7,
+      "title": "Відбій повітряної тривоги в Києві",
+      "url": "https://t.me/KyivCityOfficial/23572"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 3,
+      "kyiv": 4,
       "ukraine": 2
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 2,
+      "kyiv_utility": 3,
       "ua_business": 1,
       "ua_laws": 1
     },
-    "kyiv_share": 0.6,
-    "total_36h": 5,
-    "ukraine_share": 0.4,
+    "kyiv_share": 0.6667,
+    "total_36h": 6,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
+    "KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
     "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk": "2026-12-13T19:50:14Z",
+    "https://t.me/KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "https://t.me/KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "https://t.me/KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
