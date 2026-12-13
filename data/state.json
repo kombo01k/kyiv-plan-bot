@@ -1,8 +1,13 @@
 {
   "consecutive_pillow_fallbacks": 0,
-  "digests_sent": {},
+  "digests_sent": {
+    "2026-12-13": {
+      "evening_2100": true,
+      "morning_0815": false
+    }
+  },
   "last_alert_at": null,
-  "last_post_at": "2026-12-13T19:32:34Z",
+  "last_post_at": "2026-12-13T19:33:45Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -27,28 +32,72 @@
       "telegram_message_id": 3,
       "title": "Нацбанк за тиждень продав 1,51 млрд доларів на міжбанку",
       "url": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/"
+    },
+    {
+      "id": "digest:2026-12-13:evening_2100",
+      "photo_source": "source_url",
+      "published_at": "2026-12-13T19:33:45Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Уряд запровадив шрифт Zakon, Вифлеємський вогонь у Львові та Ужгороді, Ломаченко анонсував бій.",
+      "telegram_message_id": 4,
+      "title": "Вечірній дайджест Києва: головне на 13.12.2026",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 1,
+      "kyiv": 2,
       "ukraine": 1
     },
     "by_rubric": {
-      "kyiv_digest": 0,
+      "kyiv_digest": 1,
       "kyiv_utility": 1,
       "ua_business": 1,
       "ua_laws": 0
     },
-    "kyiv_share": 0.5,
-    "total_36h": 2,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.6667,
+    "total_36h": 3,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
+    "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
-    "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z"
+    "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
+    "https://t.me/suspilnenews": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80952": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80955": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80956": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80957": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80958": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80959": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80963": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80964": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80965": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80966": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80967": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80968": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80969": "2026-12-13T19:33:45Z",
+    "suspilnenews/80950": "2026-12-13T19:33:45Z",
+    "suspilnenews/80951": "2026-12-13T19:33:45Z",
+    "suspilnenews/80952": "2026-12-13T19:33:45Z",
+    "suspilnenews/80955": "2026-12-13T19:33:45Z",
+    "suspilnenews/80956": "2026-12-13T19:33:45Z",
+    "suspilnenews/80957": "2026-12-13T19:33:45Z",
+    "suspilnenews/80958": "2026-12-13T19:33:45Z",
+    "suspilnenews/80959": "2026-12-13T19:33:45Z",
+    "suspilnenews/80963": "2026-12-13T19:33:45Z",
+    "suspilnenews/80964": "2026-12-13T19:33:45Z",
+    "suspilnenews/80965": "2026-12-13T19:33:45Z",
+    "suspilnenews/80966": "2026-12-13T19:33:45Z",
+    "suspilnenews/80967": "2026-12-13T19:33:45Z",
+    "suspilnenews/80968": "2026-12-13T19:33:45Z",
+    "suspilnenews/80969": "2026-12-13T19:33:45Z"
   }
 }
