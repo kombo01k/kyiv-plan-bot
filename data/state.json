@@ -2,7 +2,7 @@
   "consecutive_pillow_fallbacks": 0,
   "digests_sent": {},
   "last_alert_at": null,
-  "last_post_at": "2026-12-13T19:26:24Z",
+  "last_post_at": "2026-12-13T19:32:34Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -15,27 +15,40 @@
       "telegram_message_id": 2,
       "title": "Трамвай №16 не курсуватиме з 14 до 31 грудня: ремонт колій",
       "url": "https://t.me/KyivCityOfficial/23582"
+    },
+    {
+      "id": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-13T19:32:34Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "Нацбанк з 7 по 11 грудня продав 1,51 млрд доларів на міжбанку, купив 300 тис. доларів.",
+      "telegram_message_id": 3,
+      "title": "Нацбанк за тиждень продав 1,51 млрд доларів на міжбанку",
+      "url": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 1,
-      "ukraine": 0
+      "ukraine": 1
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 1,
-      "ua_business": 0,
+      "ua_business": 1,
       "ua_laws": 0
     },
-    "kyiv_share": 1.0,
-    "total_36h": 1,
-    "ukraine_share": 0.0,
+    "kyiv_share": 0.5,
+    "total_36h": 2,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
+    "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
     "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z"
   }
 }
