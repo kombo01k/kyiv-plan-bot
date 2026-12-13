@@ -1,4 +1,4 @@
-"""DeepSeek JSON prompt builders, HTML formatter, and strict Telegram caption validator for Київ.PLAN."""
+"""DeepSeek JSON prompt builders, microtypography engine, and Telegram HTML validator for Київ.PLAN."""
 
 from __future__ import annotations
 
@@ -16,15 +16,31 @@ TARGET_MAX_CHARS = 600
 HARD_MAX_CHARS = 850
 TELEGRAM_CAPTION_LIMIT = 1024
 
-ALLOWED_HTML_TAGS = {"b", "u", "blockquote", "a"}
+# Native Telegram HTML tags allowed in Київ.PLAN (strictly no italic <i>)
+ALLOWED_HTML_TAGS = {"b", "u", "code", "blockquote", "a"}
 REQUIRED_IMAGE_PROMPT_KEYS = ("subject", "environment", "style", "lighting", "aspect_ratio")
 
-RUBRIC_DEFAULT_EMOJI: dict[str, str] = {
-    "kyiv_utility": "🏙",
-    "kyiv_digest": "☀️",
-    "ua_laws": "⚖️",
-    "ua_business": "💼",
+# Strict typographic list markers per rubric (typography skill)
+RUBRIC_LIST_MARKER: dict[str, str] = {
+    "kyiv_utility": "⌖",
+    "kyiv_digest": "✦",
+    "ua_laws": "▪",
+    "ua_business": "▪",
 }
+
+RUBRIC_BADGE: dict[str, str] = {
+    "kyiv_utility": "КИЇВ",
+    "kyiv_digest": "ДАЙДЖЕСТ",
+    "ua_laws": "УКРАЇНА • ЗАКОНИ",
+    "ua_business": "УКРАЇНА • БІЗНЕС",
+}
+
+_CYRILLIC_APOSTROPHE_RE = re.compile(r"([А-Яа-яЇїІіЄєҐґ])'([А-Яа-яЇїІіЄєҐґ])")
+_STRAIGHT_QUOTES_RE = re.compile(r'"([^"\n]{1,140})"')
+_SPACED_DASH_RE = re.compile(r"(?<=\S)[ \t]+(?:--|-|–)[ \t]+(?=\S)")
+_POST_TAG_DASH_RE = re.compile(r"^[ \t]+(?:--|-|–)[ \t]+(?=\S)")
+_NUMERIC_RANGE_RE = re.compile(r"(?<!\d-)(\b\d{1,3}(?::\d{2})?)\s*-\s*(\d{1,3}(?::\d{2})?\b)(?!-\d)")
+_HTML_TAG_SPLIT_RE = re.compile(r"(<[^>]+>)")
 
 
 class _TelegramHTMLValidator(HTMLParser):
@@ -68,7 +84,9 @@ class _TelegramHTMLValidator(HTMLParser):
 
 def strip_html_to_visible_text(markup: str) -> str:
     """Return the exact visible text Telegram counts against the 1024-char caption limit."""
-    without_tags = re.sub(r"</?(?:b|u|i|blockquote|a)(?:\s+[^>]*)?>", "", markup, flags=re.IGNORECASE)
+    without_tags = re.sub(
+        r"</?(?:b|u|i|code|blockquote|a)(?:\s+[^>]*)?>", "", markup, flags=re.IGNORECASE
+    )
     return html.unescape(without_tags)
 
 
@@ -86,6 +104,79 @@ def validate_telegram_html(markup: str) -> tuple[bool, list[str]]:
     return (len(errors) == 0, errors)
 
 
+def apply_editorial_typography_plain(text: str, *, bullet_marker: str = "•") -> str:
+    """
+    Apply strict microtypography (typography skill) to plain text:
+    - Ukrainian typographic apostrophe ’ (U+2019)
+    - Guillemet quotes « »
+    - Spaced em-dash — and numeric en-dash –
+    - Replace raw leading '-' / '*' list bullets with strict editorial marker
+    - Clean line spacing ("air")
+    """
+    out = (text or "").replace("\r\n", "\n")
+    out = _CYRILLIC_APOSTROPHE_RE.sub(r"\1’\2", out)
+    out = _STRAIGHT_QUOTES_RE.sub(r"«\1»", out)
+    out = _SPACED_DASH_RE.sub(" — ", out)
+    out = _NUMERIC_RANGE_RE.sub(r"\1–\2", out)
+
+    cleaned_lines: list[str] = []
+    for raw_line in out.split("\n"):
+        line = re.sub(r"[ \t]{2,}", " ", raw_line).strip()
+        line = re.sub(r"^(?:[-*•▪✦⌖🔹]|—)\s+", f"{bullet_marker} ", line)
+        cleaned_lines.append(line)
+
+    out = "\n".join(cleaned_lines)
+    out = re.sub(r"\n{3,}", "\n\n", out)
+    return out.strip()
+
+
+def apply_editorial_typography_html(markup: str, *, bullet_marker: str = "•") -> str:
+    """Apply microtypography strictly outside HTML tags so attributes like href remain untouched."""
+    parts = _HTML_TAG_SPLIT_RE.split(markup)
+    inside_code = False
+    prev_was_closing_tag = False
+    rebuilt: list[str] = []
+
+    for part in parts:
+        if not part:
+            continue
+        if part.startswith("<") and part.endswith(">"):
+            lower = part.lower()
+            if lower == "<code>":
+                inside_code = True
+            elif lower == "</code>":
+                inside_code = False
+            prev_was_closing_tag = lower.startswith("</")
+            rebuilt.append(part)
+            continue
+
+        if inside_code:
+            # Inside <code> keep exact copyable text, only upgrade numeric range hyphen to en-dash
+            rebuilt.append(_NUMERIC_RANGE_RE.sub(r"\1–\2", part))
+        else:
+            # Operate on unescaped text segment, then re-escape safely
+            unescaped = html.unescape(part)
+            unescaped = _CYRILLIC_APOSTROPHE_RE.sub(r"\1’\2", unescaped)
+            unescaped = _STRAIGHT_QUOTES_RE.sub(r"«\1»", unescaped)
+            if prev_was_closing_tag:
+                unescaped = _POST_TAG_DASH_RE.sub(" — ", unescaped)
+            unescaped = _SPACED_DASH_RE.sub(" — ", unescaped)
+            unescaped = _NUMERIC_RANGE_RE.sub(r"\1–\2", unescaped)
+            rebuilt.append(html.escape(unescaped, quote=False))
+        prev_was_closing_tag = False
+
+    joined = "".join(rebuilt)
+    # Normalize raw line-start bullets and vertical spacing
+    lines: list[str] = []
+    for raw_line in joined.split("\n"):
+        line = re.sub(r"[ \t]{2,}", " ", raw_line).strip()
+        line = re.sub(r"^(?:[-*🔹]|—)\s+", f"{bullet_marker} ", line)
+        lines.append(line)
+    joined = "\n".join(lines)
+    joined = re.sub(r"\n{3,}", "\n\n", joined)
+    return joined.strip()
+
+
 def escape_text(text: str) -> str:
     return html.escape(text.strip(), quote=False)
 
@@ -97,14 +188,15 @@ def escape_href(url: str) -> str:
     return html.escape(cleaned, quote=True)
 
 
-def sanitize_llm_html_fragment(fragment: str) -> str:
+def sanitize_llm_html_fragment(fragment: str, *, bullet_marker: str = "•") -> str:
     """
-    Safely preserve only Telegram-allowed tags (<b>, <u>, <blockquote>) — no italic <i> —
-    while escaping any raw &, <, > in plain text so Telegram never rejects the caption.
+    Safely preserve only Telegram-allowed tags (<b>, <u>, <code>, <blockquote>) — strictly no <i> —
+    escape any raw &, <, > in plain text, and enforce Київ.PLAN microtypography.
     """
     text = (fragment or "").replace("\r\n", "\n").strip()
-    # Strip markdown bold/italic artifacts and any accidental <i> tags
+    # Convert accidental markdown bold/inline-code and remove any italic <i> tags
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
+    text = re.sub(r"`([^`\n]{1,64})`", r"<code>\1</code>", text)
     text = re.sub(r"</?i>", "", text, flags=re.IGNORECASE)
 
     # Temporarily tokenize valid simple tags
@@ -115,15 +207,16 @@ def sanitize_llm_html_fragment(fragment: str) -> str:
         tokens.append((placeholder, match.group(0).lower()))
         return placeholder
 
-    stashed = re.sub(r"</?(?:b|u|blockquote)>", _stash, text, flags=re.IGNORECASE)
+    stashed = re.sub(r"</?(?:b|u|code|blockquote)>", _stash, text, flags=re.IGNORECASE)
     escaped = html.escape(html.unescape(stashed), quote=False)
     for placeholder, original_tag in tokens:
         escaped = escaped.replace(placeholder, original_tag)
 
+    escaped = apply_editorial_typography_html(escaped, bullet_marker=bullet_marker)
+
     ok, _ = validate_telegram_html(escaped)
     if not ok:
-        # Fallback: remove tags and return safely escaped plain text
-        plain = strip_html_to_visible_text(text)
+        plain = apply_editorial_typography_plain(strip_html_to_visible_text(text), bullet_marker=bullet_marker)
         return html.escape(plain, quote=False)
     return escaped
 
@@ -138,18 +231,26 @@ def assemble_caption_html(
     rubric: str,
     header_emoji: str | None = None,
 ) -> str:
-    """Assemble final Kyiv.PLAN Telegram HTML caption ready for sendPhoto."""
-    emoji = (header_emoji or RUBRIC_DEFAULT_EMOJI.get(rubric, "📌")).strip()
-    clean_headline = escape_text(strip_html_to_visible_text(headline))
-    # Avoid duplicating leading emoji if headline already starts with it
-    if clean_headline.startswith(emoji):
-        header_line = f"<b>{clean_headline}</b>"
-    else:
-        header_line = f"{emoji} <b>{clean_headline}</b>"
+    """Assemble final modern editorial Київ.PLAN Telegram HTML caption ready for sendPhoto."""
+    marker = RUBRIC_LIST_MARKER.get(rubric, "•")
+    badge = RUBRIC_BADGE.get(rubric, "КИЇВ")
 
-    parts = [header_line, sanitize_llm_html_fragment(body_html)]
+    raw_headline = apply_editorial_typography_plain(strip_html_to_visible_text(headline), bullet_marker=marker)
+    # Remove any accidental leading bullet/emoji clutter from headline so typography stays crisp
+    clean_headline = escape_text(raw_headline)
+    prefix = (header_emoji or "").strip()
+    if prefix and not clean_headline.startswith(prefix):
+        header_line = f"{prefix} <b>{clean_headline}</b>"
+    else:
+        header_line = f"<b>{clean_headline}</b>"
+
+    # Subtle modern monospaced rubric eyebrow on top when no emoji prefix is used
+    if not prefix:
+        header_line = f"<code>{badge}</code>  <b>{clean_headline}</b>"
+
+    parts = [header_line, sanitize_llm_html_fragment(body_html, bullet_marker=marker)]
     if takeaway_html and takeaway_html.strip():
-        clean_takeaway = sanitize_llm_html_fragment(takeaway_html)
+        clean_takeaway = sanitize_llm_html_fragment(takeaway_html, bullet_marker=marker)
         if not clean_takeaway.lower().startswith("<blockquote>"):
             clean_takeaway = f"<blockquote>{clean_takeaway}</blockquote>"
         parts.append(clean_takeaway)
@@ -167,12 +268,15 @@ def assemble_caption_html(
 
 
 def ensure_safe_image_prompt(prompt_obj: Any, fallback_topic: str) -> dict[str, str]:
-    """Guarantee a valid 5-field English image_prompt_json dictionary."""
+    """Guarantee a valid 5-field English image_prompt_json in crisp NY newspaper editorial style."""
     defaults = {
-        "subject": f"Clean editorial illustration of urban life in Kyiv related to {fallback_topic}",
-        "environment": "Modern European city street in Kyiv, clean daylight atmosphere",
-        "style": "Editorial photojournalism, crisp focus, modern magazine aesthetic, no text, no logos, no watermarks",
-        "lighting": "Natural soft daylight, balanced realistic tones",
+        "subject": f"Minimalist documentary urban scene in Kyiv illustrating {fallback_topic}",
+        "environment": "Modern architectural Kyiv streetscape with clean geometry and open space",
+        "style": (
+            "High-contrast New York newspaper editorial photography, crisp 35mm film aesthetic, "
+            "minimal visual noise, no text, no letters, no logos, no watermarks"
+        ),
+        "lighting": "Directional natural daylight with clean architectural shadows",
         "aspect_ratio": "16:9",
     }
     if not isinstance(prompt_obj, dict):
@@ -188,53 +292,58 @@ def ensure_safe_image_prompt(prompt_obj: Any, fallback_topic: str) -> dict[str, 
     return result
 
 
-# === DeepSeek Prompt Builders (strict JSON mode) ===
+# === DeepSeek Prompt Builders (strict JSON mode, 12-skill Kyiv.PLAN editorial pipeline) ===
 
 def build_editor_messages(
     *,
     item: dict[str, Any],
     published_36h: list[dict[str, str]],
 ) -> list[dict[str, str]]:
-    """Build system+user messages for regular news editing & 36h deduplication."""
+    """Build system+user messages for modern editorial rewriting, Seven-Sweeps, and 36h dedup."""
     has_photo = bool(item.get("has_valid_photo"))
     rubric = item.get("rubric", "kyiv_utility")
+    marker = RUBRIC_LIST_MARKER.get(rubric, "•")
 
     system_prompt = (
-        f"Ти — головний редактор інформаційного Telegram-каналу «{BRAND_NAME}» для жителів Києва. "
-        "Твоє завдання — переписувати новини простою, живою, людяною українською мовою без канцеляризмів, "
-        "штампів, паніки та клікбейту.\n\n"
-        "Обов'язкові правила:\n"
+        f"Ти — шеф-редактор сучасного міського медіа «{BRAND_NAME}» у Telegram. "
+        "Твій стиль — чиста сучасна журналістика рівня провідних європейських видань: щільний ритм, "
+        "факти без води, жодних «слідів нейромережі», канцеляриту, паніки чи клікбейту.\n\n"
+        "Обов’язкові стандарти редакції:\n"
         "1. Відповідай ВИКЛЮЧНО у форматі валідного JSON (json_object).\n"
-        "2. Структура тексту: Що сталося -> Кого стосується -> Що робити / точні цифри та строки.\n"
-        "3. Якщо рубрика загальноукраїнська (ua_laws або ua_business), подай користь і практичний вплив "
-        "саме для жителів столиці, ФОПів та сімейного бюджету.\n"
-        "4. Чітко розділяй статус: «законопроєкт / пропонують / планують» vs «ухвалено / підписано / "
-        "набуває чинності з [дата]». Ніколи не перебільшуй статус і не вигадуй цифр.\n"
-        "5. Цільова довжина повного тексту (headline + body_html + takeaway_html разом) — 350–600 символів, "
-        "жорсткий максимум — 780 символів (щоб разом із підписом джерела не перевищити 850 символів).\n"
-        "6. У body_html та takeaway_html дозволені ТІЛЬКИ теги <b> та <u> (БЕЗ курсиву <i>, без Markdown, <p>, <br>, <div>). "
-        "ОБОВ'ЯЗКОВО візуально виділяй головні тези сюжету, щоб пост миттєво сканувався очима:\n"
-        "   - <u>підкресленням</u> виділяй головну тезу, ключовий наслідок, критичний дедлайн або правило (1–3 рази на пост);\n"
-        "   - <b>жирним</b> виділяй конкретні цифри, суми, дати й локації.\n"
-        "   НЕ використовуй курсив <i> ніде в тексті.\n"
-        "   Використовуй 3–5 доречних смислових емодзі на пост (без спам-ланцюжків типу 🔥🔥🔥).\n"
-        "7. Перевір дублікати по списку published_36h за останні 36 годин:\n"
-        "   - NEW: нова тема.\n"
-        "   - DUPLICATE: та сама подія без суттєвих нових фактів.\n"
-        "   - UPDATE: продовження теми з важливим новим фактом (підписали, назвали дату/суму, скасували).\n"
-        "8. Поле image_prompt_json: якщо has_valid_photo == true, поверни null. "
-        "Якщо has_valid_photo == false, згенеруй безпечний англомовний JSON-промпт із 5 полів "
-        "(subject, environment, style, lighting, aspect_ratio='16:9') БЕЗ імен політиків, логотипів, "
-        "насильства, зброї та тексту на картинці.\n\n"
+        "2. СИЛЬНИЙ ЛІД У ПЕРШИХ ДВОХ РЯДКАХ (unprompted-copywriting): починай одразу з факту, дії та цифри/дати. "
+        "ЗАБОРОНЕНО починати з «У КМДА повідомили…», «Стало відомо…», «Важливо зазначити…», «Варто підкреслити…», "
+        "«У сучасному світі…», «Таким чином…», «Підсумовуючи…», «у рамках заходів», «здійснюється реалізація».\n"
+        "3. СТРУКТУРА: Що сталося → Кого стосується → Що робити / цифри. Для рубрик ua_laws та ua_business "
+        "показуй практичний ефект саме для жителів Києва, ФОПів та особистого бюджету.\n"
+        "4. ПРАВОВИЙ СТАТУС: жорстко розділяй «законопроєкт / пропонують / планують» vs «ухвалено / підписано / "
+        "набуває чинності з [дата]». Жодних вигаданих цифр.\n"
+        "5. SEVEN-SWEEPS ВИЧИТКА І ДОВЖИНА (copy-editing): прибери повтори між заголовком, тілом і висновком; "
+        "дроби речення довші за 18 слів; абзаци строго 2–4 рядки з «повітрям» (порожній рядок між блоками). "
+        "Цільова довжина повного тексту (headline + body_html + takeaway_html) — 350–580 символів, максимум 760.\n"
+        "6. МІКРОТИПОГРАФІКА (typography): довге тире « — » з пробілами, діапазони через «–» (14–31 грудня, 07:00–22:00), "
+        f"лапки-ялинки « », український апостроф ’ (об’єкт, з’явиться). Для списків використовуй ТІЛЬКИ маркер «{marker}» "
+        "(без кольорових емодзі-спамів у кожному рядку).\n"
+        "7. НАТИВНА TELEGRAM HTML-ВЕРСТКА (telegram-automation): дозволені ТІЛЬКИ <b>, <u>, <code> "
+        "(СУВОРО БЕЗ курсиву <i>, без Markdown, <p>, <br>, <div>):\n"
+        "   - <u>підкресленням</u> виділяй 1–2 головні тези сюжету, ключовий наслідок або дедлайн;\n"
+        "   - <b>жирним</b> виділяй конкретні суми, дати, цифри та змістовні якорі;\n"
+        "   - <code>моноширинним</code> виділяй копійовані адреси, маршрути, графіки, телефони або коди "
+        "(наприклад: <code>№16</code>, <code>07:00–22:00</code>, <code>вул. Кирилівська</code>).\n"
+        "   НЕ вставляй зайвих емодзі в тіло тексту — текст має виглядати чисто й професійно.\n"
+        "8. ДЕДУПЛІКАЦІЯ ПО published_36h (36 годин): NEW | DUPLICATE | UPDATE.\n"
+        "9. image_prompt_json (canvas-design): якщо has_valid_photo == true → null. Якщо false → англомовний "
+        "5-польовий JSON (subject, environment, style, lighting, aspect_ratio='16:9') у високонтрастній "
+        "газетній документальній естетиці (New York newspaper editorial photography, minimal visual noise, "
+        "no text, no logos, no politicians, no violence).\n\n"
         "Схема JSON-відповіді:\n"
         "{\n"
         '  "dedup_status": "NEW | DUPLICATE | UPDATE",\n'
         '  "duplicate_of_id": "string | null",\n'
-        '  "header_emoji": "1 емодзі",\n'
-        '  "headline": "Конкретний заголовок без клікбейту (до 90 символів)",\n'
-        '  "body_html": "1–2 коротких абзаци або пункти з <u>головними тезами</u>, <b>цифрами/датами</b> та 2–3 емодзі (без <i>)",\n'
-        '  "takeaway_html": "Головний практичний висновок / що робити з <u>ключовою дією</u> (1–2 речення для blockquote, без <i>)",\n'
-        '  "summary_for_memory": "1 коротке речення суті події для пам\'яті дублів на 36 годин",\n'
+        '  "header_emoji": "",\n'
+        '  "headline": "Щільний конкретний заголовок без клікбейту й емодзі (до 85 символів)",\n'
+        f'  "body_html": "Сильний лід 2–3 рядки з <u>головною тезою</u> та <b>цифрами</b>.\\n\\n{marker} Деталь із <code>маршрутом/адресою/часом</code>\\n{marker} Друга конкретна деталь",\n'
+        '  "takeaway_html": "<u>Ключова дія або практичний підсумок</u> в 1–2 лаконічних реченнях (для blockquote)",\n'
+        '  "summary_for_memory": "1 коротке речення суті події для пам’яті дублів на 36 годин",\n'
         '  "key_facts": ["список ключових цифр, дат, локацій і статусів"],\n'
         '  "image_prompt_json": null або {"subject": "...", "environment": "...", "style": "...", "lighting": "...", "aspect_ratio": "16:9"}\n'
         "}"
@@ -258,7 +367,8 @@ def build_editor_messages(
         {"role": "system", "content": system_prompt},
         {
             "role": "user",
-            "content": "Опрацюй новину та поверни JSON:\n" + json.dumps(user_payload, ensure_ascii=False),
+            "content": "Опрацюй новину за стандартами Київ.PLAN та поверни JSON:\n"
+            + json.dumps(user_payload, ensure_ascii=False),
         },
     ]
 
@@ -271,32 +381,33 @@ def build_digest_messages(
     published_36h: list[dict[str, str]],
     has_valid_photo: bool,
 ) -> list[dict[str, str]]:
-    """Build system+user messages for morning (08:15) / evening (21:00) anti-stress Kyiv digest."""
+    """Build system+user messages for flagship modern morning (08:15) / evening (21:00) Kyiv digest."""
     is_morning = digest_slot == "morning_0815"
     slot_title = "Ранковий дайджест Києва" if is_morning else "Вечірній дайджест Києва"
-    default_emoji = "☀️" if is_morning else "🌙"
 
     system_prompt = (
-        f"Ти — редактор антистрес-дайджесту каналу «{BRAND_NAME}». "
-        f"Склади {slot_title.lower()} на {kyiv_date} на основі стрічки Суспільного.\n\n"
+        f"Ти — шеф-редактор антистрес-дайджесту «{BRAND_NAME}». "
+        f"Склади {slot_title.lower()} на {kyiv_date} на основі стрічки Суспільного у чистому сучасному медійному стилі.\n\n"
         "Правила:\n"
         "1. Відповідай ВИКЛЮЧНО у форматі JSON (json_object).\n"
-        "2. Обери 3–4 найважливіші факти (пріоритет — Київ, столична інфраструктура, ключові рішення України). "
-        "Пиши спокійно, стисло, без паніки, зайвої драми і повторення новин із published_36h.\n"
-        "3. Кожен пункт — 1 коротке речення з конкретикою, з емодзі 🔹 на початку рядка.\n"
-        "4. Загальна довжина (headline + body_html + takeaway_html) — 400–650 символів, максимум 780 символів.\n"
-        "5. Дозволені ТІЛЬКИ HTML-теги <b> та <u> (БЕЗ курсиву <i>). ОБОВ'ЯЗКОВО виділяй головні тези всередині КОЖНОГО пункту:\n"
-        "   - ключову тему або цифру/дату на початку — <b>жирним</b>;\n"
-        "   - головну тезу чи важливий наслідок сюжету — <u>підкресленням</u> (щоб текст легко сканувався, без суцільного плоского полотна).\n"
-        "6. Якщо has_valid_photo == false, заповни безпечний англомовний image_prompt_json "
-        "(спокійна міська ранкова/вечірня атмосфера Києва, 16:9, no text, no logos, no weapons/violence).\n\n"
+        "2. Обери 3 найважливіші факти (пріоритет — Київ, транспорт/інфраструктура, головні рішення України). "
+        "Пиши спокійно, щільно, без паніки, канцеляриту й повторення тем із published_36h.\n"
+        "3. Кожен пункт оформлюй з маркером «✦» і розділяй пункти ПОРОЖНІМ РЯДКОМ (\\n\\n) для «повітря» та легкого сканування.\n"
+        "4. Нативна HTML-верстка (ТІЛЬКИ <b>, <u>, <code> — СУВОРО БЕЗ курсиву <i> і без емодзі-спаму):\n"
+        "   - короткий якір-тему на початку пункту — <b>жирним</b> (наприклад: ✦ <b>Енергетика:</b>);\n"
+        "   - головну тезу кожного пункту — <u>підкресленням</u>;\n"
+        "   - точний час, маршрути, адреси чи номери — у <code>...</code>.\n"
+        "5. Мікротипографіка: довге тире « — », діапазони «–», лапки « », апостроф ’.\n"
+        "6. Загальна довжина (headline + body_html + takeaway_html) — 420–680 символів, максимум 760 символів.\n"
+        "7. Якщо has_valid_photo == false, заповни безпечний англомовний image_prompt_json у високонтрастній "
+        "редакційній газетній естетиці (спокійний ранковий/вечірній Київ, 16:9, no text, no logos, no violence).\n\n"
         "Схема JSON:\n"
         "{\n"
         '  "dedup_status": "NEW",\n'
-        f'  "header_emoji": "{default_emoji}",\n'
-        f'  "headline": "{slot_title}: головне на {kyiv_date}",\n'
-        '  "body_html": "🔹 <b>Тема:</b> <u>головна теза</u> — коротка конкретна деталь\\n🔹 ...",\n'
-        '  "takeaway_html": "Коротке спокійне побажання або <u>головний орієнтир дня/вечора</u>",\n'
+        '  "header_emoji": "",\n'
+        f'  "headline": "{slot_title} — головне на {kyiv_date}",\n'
+        '  "body_html": "✦ <b>Тема:</b> <u>головна теза</u> — коротка конкретна деталь.\\n\\n✦ <b>Тема:</b> <u>головна теза</u> — <code>деталь/час</code>.",\n'
+        '  "takeaway_html": "<u>Головний орієнтир дня або вечора</u> — спокійна лаконічна ремарка в 1 речення.",\n'
         '  "summary_for_memory": "Теми дайджесту одним рядком",\n'
         '  "key_facts": ["основні факти, дати та цифри з пунктів"],\n'
         '  "image_prompt_json": null або {"subject": "...", "environment": "...", "style": "...", "lighting": "...", "aspect_ratio": "16:9"}\n'
@@ -324,7 +435,8 @@ def build_digest_messages(
         {"role": "system", "content": system_prompt},
         {
             "role": "user",
-            "content": "Сформуй антистрес-дайджест у JSON:\n" + json.dumps(user_payload, ensure_ascii=False),
+            "content": "Сформуй сучасний антистрес-дайджест у JSON:\n"
+            + json.dumps(user_payload, ensure_ascii=False),
         },
     ]
 
@@ -335,16 +447,18 @@ def build_compression_messages(
     body_html: str,
     takeaway_html: str,
     current_visible_len: int,
-    target_max_chars: int = 580,
+    target_max_chars: int = 560,
 ) -> list[dict[str, str]]:
-    """Second-pass LLM compression when draft exceeds the 850-char hard limit (never crude slicing)."""
+    """Second-pass Seven-Sweeps LLM compression when draft exceeds the 850-char hard limit."""
     system_prompt = (
         f"Ти — випусковий редактор «{BRAND_NAME}». Текст вийшов задовгим ({current_visible_len} символів, "
-        f"ліміт — {HARD_MAX_CHARS}). Стисни його до 420–{target_max_chars} видимих символів, "
-        "ЗБЕРІГШИ всі ключові цифри, суми, дати, локації, правовий статус і практичну користь.\n"
-        "Відповідай ВИКЛЮЧНО у форматі JSON з ключами headline, body_html, takeaway_html. "
-        "Дозволені лише Telegram HTML-теги <b> та <u> (без курсиву <i>) — обов'язково збережи виділення головних тез "
-        "<u>підкресленням</u> і <b>жирним</b>."
+        f"ліміт — {HARD_MAX_CHARS}). Застосуй стиснення Seven-Sweeps і скороти текст до 400–{target_max_chars} "
+        "видимих символів: прибери повтори й зайві слова, розбий довгі фрази, ЗБЕРІГШИ всі цифри, суми, дати, "
+        "локації, правовий статус і практичну користь.\n"
+        "Відповідай ВИКЛЮЧНО у форматі JSON з ключами headline, body_html, takeaway_html.\n"
+        "Дозволені лише Telegram HTML-теги <b>, <u>, <code> (без курсиву <i>) — обов’язково збережи виділення "
+        "головних тез <u>підкресленням</u>, цифр <b>жирним</b>, адрес/маршрутів/графіків у <code>...</code>, "
+        "типографіку (—, –, « », ’) та маркери списків."
     )
     user_payload = {
         "headline": headline,
@@ -363,20 +477,22 @@ def build_factcheck_messages(
     draft: dict[str, Any],
     rubric: str,
 ) -> list[dict[str, str]]:
-    """Fact-checking, jeansa/rumor filter, and image_prompt_json safety sanitizer."""
+    """Fact-checking, jeansa/rumor filter, anti-AI check, and image_prompt_json safety sanitizer."""
     system_prompt = (
-        f"Ти — фактчекер і редакторський фільтр каналу «{BRAND_NAME}». "
+        f"Ти — фактчекер і редакторський фільтр медіа «{BRAND_NAME}». "
         "Звір черновик поста з оригіналом і поверни вердикт ВИКЛЮЧНО у форматі JSON (json_object).\n\n"
         "Перевір:\n"
         "1. Точність усіх цифр, сум, відсотків, дат, строків і локацій (жодного додумування).\n"
         "2. Правовий статус: чи не поданий законопроєкт/ініціатива як уже ухвалений чи чинний закон.\n"
         "3. Відсікання сміття (REJECT): джинса, прихована реклама, промокоди, порожні обіцянки політиків "
         "без конкретних рішень/наслідків, непідтверджені чутки.\n"
-        "   Якщо виставляєш REVISE, у revised_body_html та revised_takeaway_html обов'язково збережи HTML-виділення "
-        "головних тез через <u>підкреслення</u> та <b>жирний</b> (без курсиву <i>).\n"
+        "   Якщо виставляєш REVISE, у revised_body_html та revised_takeaway_html обов’язково збережи сучасну "
+        "HTML-верстку (<u>підкреслення</u> головних тез, <b>жирний</b> для цифр/дат, <code>...</code> для "
+        "адрес/маршрутів/часу, без курсиву <i>) та чисту типографіку (—, –, « », ’).\n"
         "4. Якщо image_prompt_json не null — очисти його від імен політиків/персон, логотипів, брендів, "
         "насильства, зброї, крові, руйнувань із людьми та тексту на зображенні (заміни на нейтральні "
-        "редакційні образи, залишивши всі 5 полів: subject, environment, style, lighting, aspect_ratio='16:9').\n\n"
+        "редакційні образи в газетній естетиці, залишивши всі 5 полів: subject, environment, style, lighting, "
+        "aspect_ratio='16:9').\n\n"
         "Схема JSON:\n"
         "{\n"
         '  "verdict": "APPROVE | REVISE | REJECT",\n'

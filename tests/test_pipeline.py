@@ -159,6 +159,37 @@ class TestPromptsFormattingAndLimits(unittest.TestCase):
         self.assertIn("<blockquote>", caption)
         self.assertLessEqual(prompts.visible_length(caption), prompts.HARD_MAX_CHARS)
 
+    def test_microtypography_and_code_tag_preservation(self) -> None:
+        caption = prompts.assemble_caption_html(
+            headline='Новий графік "Київпастрансу" - з 14-31 грудня',
+            body_html=(
+                '<u>Об\'єкт на <code>вул. Кирилівська</code> оновлюють</u> -- інтервал 7-10 хв '
+                'у години <code>07:00-22:00</code>.\n'
+                '- Автобус <code>№19Т</code> дублює маршрут (ліміт 350-600 пасажирів, дата 2026-12-13).'
+            ),
+            takeaway_html='<u>Перевіряйте розклад у "Київ Цифровий"</u> - оновлення щогодини.',
+            source_name="@KyivCityOfficial",
+            source_url="https://t.me/KyivCityOfficial/23582",
+            rubric="kyiv_utility",
+            header_emoji="",
+        )
+        ok, errors = prompts.validate_telegram_html(caption)
+        self.assertTrue(ok, f"Validation failed: {errors}")
+        self.assertIn("<code>КИЇВ</code>", caption)
+        self.assertIn("«Київпастрансу» — з 14–31 грудня", caption)
+        self.assertIn("Об’єкт", caption)
+        self.assertIn("</u> — інтервал", caption)
+        self.assertIn("</u> — оновлення", caption)
+        self.assertIn("<code>вул. Кирилівська</code>", caption)
+        self.assertIn("<code>07:00–22:00</code>", caption)
+        self.assertIn("7–10 хв", caption)
+        self.assertIn("350–600", caption)
+        self.assertIn("2026-12-13", caption)
+        self.assertIn("⌖ Автобус", caption)
+        self.assertIn("«Київ Цифровий»", caption)
+        self.assertIn('href="https://t.me/KyivCityOfficial/23582"', caption)
+        self.assertNotIn("<i>", caption)
+
     def test_second_pass_compression_triggered_above_850(self) -> None:
         fake_llm = MagicMock()
         fake_llm.complete_json.return_value = {
