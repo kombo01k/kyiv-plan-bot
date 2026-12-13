@@ -1,0 +1,25 @@
+{
+  "consecutive_pillow_fallbacks": 0,
+  "digests_sent": {},
+  "last_alert_at": null,
+  "last_post_at": null,
+  "published_36h": [],
+  "quota_stats": {
+    "by_region": {
+      "kyiv": 0,
+      "ukraine": 0
+    },
+    "by_rubric": {
+      "kyiv_digest": 0,
+      "kyiv_utility": 0,
+      "ua_business": 0,
+      "ua_laws": 0
+    },
+    "kyiv_share": 0.0,
+    "total_36h": 0,
+    "ukraine_share": 0.0,
+    "window_hours": 36
+  },
+  "schema_version": 1,
+  "seen_urls": {}
+}

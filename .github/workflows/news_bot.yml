@@ -1,0 +1,93 @@
+name: Київ.PLAN News Bot
+
+on:
+  schedule:
+    # Covers 07:30-23:00 Europe/Kyiv across both winter (UTC+2) and summer (UTC+3),
+    # hitting 08:15 Kyiv exactly and spacing ~10 posts/day via state_store cooldowns.
+    - cron: "15,45 4-21 * * *"
+    # Hits 21:00 Europe/Kyiv exactly in both EEST (18:00 UTC) and EET (19:00 UTC).
+    - cron: "0 18,19 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Режим запуску (auto | regular | digest)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - regular
+          - digest
+      dry_run:
+        description: "Сухий прогон без публікації в канал і без змін state.json"
+        required: false
+        default: true
+        type: boolean
+      force:
+        description: "Ігнорувати тихі години та інтервал між постами"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kyiv-plan-state
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Київ.PLAN bot
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHANNEL_ID: ${{ secrets.TG_CHANNEL_ID }}
+          ADMIN_ID: ${{ secrets.ADMIN_ID }}
+          IMAGE_GEN_PROVIDER: ${{ vars.IMAGE_GEN_PROVIDER || 'pollinations' }}
+          IMAGE_GEN_API_KEY: ${{ secrets.IMAGE_GEN_API_KEY }}
+          MIN_POST_INTERVAL_MINUTES: ${{ vars.MIN_POST_INTERVAL_MINUTES || '75' }}
+          MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '10' }}
+        run: |
+          ARGS="--mode ${{ inputs.mode || 'auto' }}"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          python bot.py $ARGS
+
+      - name: Commit and push updated data/state.json
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(state): update state.json [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No changes in data/state.json to commit."
+          fi
