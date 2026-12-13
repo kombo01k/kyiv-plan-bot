@@ -7,7 +7,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-13T20:03:18Z",
+  "last_post_at": "2026-12-13T20:04:01Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -92,22 +92,34 @@
       "telegram_message_id": 8,
       "title": "Ракетна загроза в Києві: мерія закликає негайно прямувати до укриттів",
       "url": "https://t.me/KyivCityOfficial/23571"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka",
+      "photo_source": "source_url",
+      "published_at": "2026-12-13T20:04:01Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "У центрі Кам’янського 13 грудня застрелено 54-річного чоловіка, поліція розшукує стрілка.",
+      "telegram_message_id": 9,
+      "title": "Стрілянина в центрі Кам’янського: 54-річний чоловік загинув, поліція шукає стрілка",
+      "url": "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 5,
-      "ukraine": 2
+      "ukraine": 3
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 4,
       "ua_business": 1,
-      "ua_laws": 1
+      "ua_laws": 2
     },
-    "kyiv_share": 0.7143,
-    "total_36h": 7,
-    "ukraine_share": 0.2857,
+    "kyiv_share": 0.625,
+    "total_36h": 8,
+    "ukraine_share": 0.375,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -120,6 +132,7 @@
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
     "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk": "2026-12-13T19:50:14Z",
+    "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka": "2026-12-13T20:04:01Z",
     "https://t.me/KyivCityOfficial/23571": "2026-12-13T20:03:18Z",
     "https://t.me/KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "https://t.me/KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
