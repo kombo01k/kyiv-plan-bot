@@ -7,7 +7,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-13T19:33:45Z",
+  "last_post_at": "2026-12-13T19:36:39Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -44,29 +44,45 @@
       "telegram_message_id": 4,
       "title": "Вечірній дайджест Києва: головне на 13.12.2026",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/23573",
+      "photo_source": "generated",
+      "published_at": "2026-12-13T19:36:39Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Щоденна загальнонаціональна хвилина мовчання о 9:00 – вшанування пам’яті загиблих у війні.",
+      "telegram_message_id": 5,
+      "title": "9:00 – загальнонаціональна хвилина мовчання",
+      "url": "https://t.me/KyivCityOfficial/23573"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 2,
+      "kyiv": 3,
       "ukraine": 1
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 1,
+      "kyiv_utility": 2,
       "ua_business": 1,
       "ua_laws": 0
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 3,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.75,
+    "total_36h": 4,
+    "ukraine_share": 0.25,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
+    "KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
+    "KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
+    "https://t.me/KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
+    "https://t.me/KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "https://t.me/suspilnenews": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
