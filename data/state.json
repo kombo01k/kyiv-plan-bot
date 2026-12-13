@@ -7,7 +7,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-13T19:36:39Z",
+  "last_post_at": "2026-12-13T19:50:14Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -56,22 +56,34 @@
       "telegram_message_id": 5,
       "title": "9:00 – загальнонаціональна хвилина мовчання",
       "url": "https://t.me/KyivCityOfficial/23573"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk",
+      "photo_source": "source_url",
+      "published_at": "2026-12-13T19:50:14Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Чинна відстрочка зазвичай звільняє від повторної ВЛК, повторний медогляд можливий лише у винятках за законом.",
+      "telegram_message_id": 6,
+      "title": "ВЛК через рік: чи можуть знову відправити на медогляд і чи треба самому йти до ТЦК",
+      "url": "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 3,
-      "ukraine": 1
+      "ukraine": 2
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 2,
       "ua_business": 1,
-      "ua_laws": 0
+      "ua_laws": 1
     },
-    "kyiv_share": 0.75,
-    "total_36h": 4,
-    "ukraine_share": 0.25,
+    "kyiv_share": 0.6,
+    "total_36h": 5,
+    "ukraine_share": 0.4,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -81,6 +93,7 @@
     "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
+    "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk": "2026-12-13T19:50:14Z",
     "https://t.me/KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "https://t.me/KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
