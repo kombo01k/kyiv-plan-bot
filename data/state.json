@@ -6,12 +6,12 @@
       "morning_0655": false
     },
     "2026-12-14": {
-      "evening_2100": false,
+      "evening_2100": true,
       "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-14T17:57:09Z",
+  "last_post_at": "2026-12-14T19:13:13Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -192,22 +192,34 @@
       "telegram_message_id": 17,
       "title": "Київ: оголошено дронову загрозу — заклик негайно прослідувати в укриття",
       "url": "https://t.me/KyivCityOfficial/23594"
+    },
+    {
+      "id": "digest:2026-12-14:evening_2100",
+      "photo_source": "source_url",
+      "published_at": "2026-12-14T19:13:13Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Платний проїзд у Києві з 15 грудня, Вифлеємський вогонь у столиці, заява Пишного про відставку.",
+      "telegram_message_id": 18,
+      "title": "Вечірній дайджест Києва — головне на 14.12",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
+      "kyiv": 12,
       "ukraine": 4
     },
     "by_rubric": {
-      "kyiv_digest": 2,
+      "kyiv_digest": 3,
       "kyiv_utility": 9,
       "ua_business": 1,
       "ua_laws": 3
     },
-    "kyiv_share": 0.7333,
-    "total_36h": 15,
-    "ukraine_share": 0.2667,
+    "kyiv_share": 0.75,
+    "total_36h": 16,
+    "ukraine_share": 0.25,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -225,6 +237,7 @@
     "KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
     "KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
+    "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
     "https://sud.ua/uk/news/sudova-praktyka/380326-cholovik-zaplatyv-advokatu-4-tysiachi-hryven-za-hodynu-shchob-oskarzhyty-vidmovu-u-vyizdi-za-kordon-sud-skorotyv-kompensatsiiu": "2026-12-14T16:11:48Z",
@@ -242,7 +255,7 @@
     "https://t.me/KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
     "https://t.me/KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
     "https://t.me/KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
-    "https://t.me/suspilnenews": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews": "2026-12-14T19:13:13Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80952": "2026-12-13T19:33:45Z",
@@ -266,6 +279,21 @@
     "https://t.me/suspilnenews/80979": "2026-12-14T05:32:02Z",
     "https://t.me/suspilnenews/80980": "2026-12-14T05:32:02Z",
     "https://t.me/suspilnenews/80981": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews/81006": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81009": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81010": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81011": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81012": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81013": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81014": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81015": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81016": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81017": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81018": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81019": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81020": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81021": "2026-12-14T19:13:13Z",
+    "https://t.me/suspilnenews/81023": "2026-12-14T19:13:13Z",
     "suspilnenews/80950": "2026-12-13T19:33:45Z",
     "suspilnenews/80951": "2026-12-13T19:33:45Z",
     "suspilnenews/80952": "2026-12-13T19:33:45Z",
@@ -288,6 +316,21 @@
     "suspilnenews/80978": "2026-12-14T05:32:02Z",
     "suspilnenews/80979": "2026-12-14T05:32:02Z",
     "suspilnenews/80980": "2026-12-14T05:32:02Z",
-    "suspilnenews/80981": "2026-12-14T05:32:02Z"
+    "suspilnenews/80981": "2026-12-14T05:32:02Z",
+    "suspilnenews/81006": "2026-12-14T19:13:13Z",
+    "suspilnenews/81009": "2026-12-14T19:13:13Z",
+    "suspilnenews/81010": "2026-12-14T19:13:13Z",
+    "suspilnenews/81011": "2026-12-14T19:13:13Z",
+    "suspilnenews/81012": "2026-12-14T19:13:13Z",
+    "suspilnenews/81013": "2026-12-14T19:13:13Z",
+    "suspilnenews/81014": "2026-12-14T19:13:13Z",
+    "suspilnenews/81015": "2026-12-14T19:13:13Z",
+    "suspilnenews/81016": "2026-12-14T19:13:13Z",
+    "suspilnenews/81017": "2026-12-14T19:13:13Z",
+    "suspilnenews/81018": "2026-12-14T19:13:13Z",
+    "suspilnenews/81019": "2026-12-14T19:13:13Z",
+    "suspilnenews/81020": "2026-12-14T19:13:13Z",
+    "suspilnenews/81021": "2026-12-14T19:13:13Z",
+    "suspilnenews/81023": "2026-12-14T19:13:13Z"
   }
 }
