@@ -4,10 +4,14 @@
     "2026-12-13": {
       "evening_2100": true,
       "morning_0655": false
+    },
+    "2026-12-14": {
+      "evening_2100": false,
+      "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-13T20:04:01Z",
+  "last_post_at": "2026-12-14T05:32:02Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -104,22 +108,34 @@
       "telegram_message_id": 9,
       "title": "Стрілянина в центрі Кам’янського: 54-річний чоловік загинув, поліція шукає стрілка",
       "url": "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka"
+    },
+    {
+      "id": "digest:2026-12-14:morning_0655",
+      "photo_source": "source_url",
+      "published_at": "2026-12-14T05:32:02Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Інсталяція в Маямі, вибухи у Вінниці, пік зорепаду Гемініди.",
+      "telegram_message_id": 11,
+      "title": "Ранковий дайджест Києва — головне",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 5,
+      "kyiv": 6,
       "ukraine": 3
     },
     "by_rubric": {
-      "kyiv_digest": 1,
+      "kyiv_digest": 2,
       "kyiv_utility": 4,
       "ua_business": 1,
       "ua_laws": 2
     },
-    "kyiv_share": 0.625,
-    "total_36h": 8,
-    "ukraine_share": 0.375,
+    "kyiv_share": 0.6667,
+    "total_36h": 9,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -130,6 +146,7 @@
     "KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
+    "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
     "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk": "2026-12-13T19:50:14Z",
     "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka": "2026-12-13T20:04:01Z",
@@ -138,7 +155,7 @@
     "https://t.me/KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "https://t.me/KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
-    "https://t.me/suspilnenews": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews": "2026-12-14T05:32:02Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80952": "2026-12-13T19:33:45Z",
@@ -154,6 +171,14 @@
     "https://t.me/suspilnenews/80967": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80968": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80969": "2026-12-13T19:33:45Z",
+    "https://t.me/suspilnenews/80970": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews/80975": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews/80976": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews/80977": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews/80978": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews/80979": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews/80980": "2026-12-14T05:32:02Z",
+    "https://t.me/suspilnenews/80981": "2026-12-14T05:32:02Z",
     "suspilnenews/80950": "2026-12-13T19:33:45Z",
     "suspilnenews/80951": "2026-12-13T19:33:45Z",
     "suspilnenews/80952": "2026-12-13T19:33:45Z",
@@ -168,6 +193,14 @@
     "suspilnenews/80966": "2026-12-13T19:33:45Z",
     "suspilnenews/80967": "2026-12-13T19:33:45Z",
     "suspilnenews/80968": "2026-12-13T19:33:45Z",
-    "suspilnenews/80969": "2026-12-13T19:33:45Z"
+    "suspilnenews/80969": "2026-12-13T19:33:45Z",
+    "suspilnenews/80970": "2026-12-14T05:32:02Z",
+    "suspilnenews/80975": "2026-12-14T05:32:02Z",
+    "suspilnenews/80976": "2026-12-14T05:32:02Z",
+    "suspilnenews/80977": "2026-12-14T05:32:02Z",
+    "suspilnenews/80978": "2026-12-14T05:32:02Z",
+    "suspilnenews/80979": "2026-12-14T05:32:02Z",
+    "suspilnenews/80980": "2026-12-14T05:32:02Z",
+    "suspilnenews/80981": "2026-12-14T05:32:02Z"
   }
 }
