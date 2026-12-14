@@ -11,7 +11,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-14T05:32:02Z",
+  "last_post_at": "2026-12-14T07:52:22Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -120,22 +120,34 @@
       "telegram_message_id": 11,
       "title": "Ранковий дайджест Києва — головне",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/23583",
+      "photo_source": "source_url",
+      "published_at": "2026-12-14T07:52:22Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "14 грудня Київ прибирають від снігу 114 одиниць техніки та понад 3 тисячі комунальників, на дорогах ожеледиця.",
+      "telegram_message_id": 12,
+      "title": "Київ розчищають від снігу: 114 одиниць техніки та понад 3,5 тисячі комунальників",
+      "url": "https://t.me/KyivCityOfficial/23583"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 6,
+      "kyiv": 7,
       "ukraine": 3
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 4,
+      "kyiv_utility": 5,
       "ua_business": 1,
       "ua_laws": 2
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 9,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.7,
+    "total_36h": 10,
+    "ukraine_share": 0.3,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -145,6 +157,8 @@
     "KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
+    "KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
+    "KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
@@ -155,6 +169,8 @@
     "https://t.me/KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "https://t.me/KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
     "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
+    "https://t.me/KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
+    "https://t.me/KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "https://t.me/suspilnenews": "2026-12-14T05:32:02Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
