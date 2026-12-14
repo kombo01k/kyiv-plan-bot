@@ -11,7 +11,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-14T16:11:48Z",
+  "last_post_at": "2026-12-14T17:57:09Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -180,22 +180,34 @@
       "telegram_message_id": 16,
       "title": "Суд зменшив компенсацію адвокатських витрат: із 80 тис. грн — 24 тис. грн",
       "url": "https://sud.ua/uk/news/sudova-praktyka/380326-cholovik-zaplatyv-advokatu-4-tysiachi-hryven-za-hodynu-shchob-oskarzhyty-vidmovu-u-vyizdi-za-kordon-sud-skorotyv-kompensatsiiu"
+    },
+    {
+      "id": "KyivCityOfficial/23594",
+      "photo_source": "generated",
+      "published_at": "2026-12-14T17:57:09Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "14 грудня о 10:20 у Києві оголошено дронову загрозу, мерія закликає до укриттів.",
+      "telegram_message_id": 17,
+      "title": "Київ: оголошено дронову загрозу — заклик негайно прослідувати в укриття",
+      "url": "https://t.me/KyivCityOfficial/23594"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 10,
+      "kyiv": 11,
       "ukraine": 4
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 8,
+      "kyiv_utility": 9,
       "ua_business": 1,
       "ua_laws": 3
     },
-    "kyiv_share": 0.7143,
-    "total_36h": 14,
-    "ukraine_share": 0.2857,
+    "kyiv_share": 0.7333,
+    "total_36h": 15,
+    "ukraine_share": 0.2667,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -208,6 +220,7 @@
     "KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
+    "KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
     "KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
     "KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
@@ -225,6 +238,7 @@
     "https://t.me/KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "https://t.me/KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "https://t.me/KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
+    "https://t.me/KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "https://t.me/KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
     "https://t.me/KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
     "https://t.me/KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
