@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -11,7 +11,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-14T12:13:32Z",
+  "last_post_at": "2026-12-14T14:27:25Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -156,22 +156,34 @@
       "telegram_message_id": 14,
       "title": "З 15 грудня проїзд у Києві платний: безоплатний транспорт не запрацює",
       "url": "https://t.me/KyivCityOfficial/23597"
+    },
+    {
+      "id": "KyivCityOfficial/23595",
+      "photo_source": "generated",
+      "published_at": "2026-12-14T14:27:25Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "14 грудня о 10:25 у Києві скасовано повітряну тривогу, оголошену о 09:55; загроза тривала 30 хвилин.",
+      "telegram_message_id": 15,
+      "title": "Відбій повітряної тривоги в Києві",
+      "url": "https://t.me/KyivCityOfficial/23595"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
+      "kyiv": 10,
       "ukraine": 3
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 7,
+      "kyiv_utility": 8,
       "ua_business": 1,
       "ua_laws": 2
     },
-    "kyiv_share": 0.75,
-    "total_36h": 12,
-    "ukraine_share": 0.25,
+    "kyiv_share": 0.7692,
+    "total_36h": 13,
+    "ukraine_share": 0.2308,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -184,6 +196,8 @@
     "KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
+    "KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
+    "KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
     "KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
@@ -198,6 +212,8 @@
     "https://t.me/KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "https://t.me/KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "https://t.me/KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
+    "https://t.me/KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
+    "https://t.me/KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
     "https://t.me/KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "https://t.me/suspilnenews": "2026-12-14T05:32:02Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
