@@ -11,7 +11,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-14T19:13:13Z",
+  "last_post_at": "2026-12-14T20:46:40Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -204,22 +204,34 @@
       "telegram_message_id": 18,
       "title": "Вечірній дайджест Києва — головне на 14.12",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/23592",
+      "photo_source": "source_url",
+      "published_at": "2026-12-14T20:46:40Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 15 до 20 грудня в Києві триватимуть сезонні ярмарки, локації на kyivcity.gov.ua; комунальні ринки працюють за трьома адресами.",
+      "telegram_message_id": 19,
+      "title": "Сезонні ярмарки в Києві: 15–20 грудня, три комунальні ринки",
+      "url": "https://t.me/KyivCityOfficial/23592"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
+      "kyiv": 13,
       "ukraine": 4
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 9,
+      "kyiv_utility": 10,
       "ua_business": 1,
       "ua_laws": 3
     },
-    "kyiv_share": 0.75,
-    "total_36h": 16,
-    "ukraine_share": 0.25,
+    "kyiv_share": 0.7647,
+    "total_36h": 17,
+    "ukraine_share": 0.2353,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -231,6 +243,7 @@
     "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
+    "KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
     "KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
@@ -250,6 +263,7 @@
     "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "https://t.me/KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "https://t.me/KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
+    "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "https://t.me/KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
     "https://t.me/KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "https://t.me/KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
