@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -11,7 +11,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-14T10:15:14Z",
+  "last_post_at": "2026-12-14T12:13:32Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23582",
@@ -144,22 +144,34 @@
       "telegram_message_id": 13,
       "title": "Ракетна загроза в Києві: негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23593"
+    },
+    {
+      "id": "KyivCityOfficial/23597",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-14T12:13:32Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 15 грудня 2026 року проїзд у комунальному транспорті Києва платний: уряд не надав механізму й коштів для безоплатної програми, пільги зберігаються.",
+      "telegram_message_id": 14,
+      "title": "З 15 грудня проїзд у Києві платний: безоплатний транспорт не запрацює",
+      "url": "https://t.me/KyivCityOfficial/23597"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 8,
+      "kyiv": 9,
       "ukraine": 3
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 6,
+      "kyiv_utility": 7,
       "ua_business": 1,
       "ua_laws": 2
     },
-    "kyiv_share": 0.7273,
-    "total_36h": 11,
-    "ukraine_share": 0.2727,
+    "kyiv_share": 0.75,
+    "total_36h": 12,
+    "ukraine_share": 0.25,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -172,6 +184,7 @@
     "KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
+    "KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
@@ -185,6 +198,7 @@
     "https://t.me/KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "https://t.me/KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "https://t.me/KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
+    "https://t.me/KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "https://t.me/suspilnenews": "2026-12-14T05:32:02Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
