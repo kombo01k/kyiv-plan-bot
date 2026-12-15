@@ -11,104 +11,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-14T20:46:40Z",
+  "last_post_at": "2026-12-15T09:33:11Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23582",
-      "photo_source": "generated",
-      "published_at": "2026-12-13T19:26:24Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Трамвай №16 не курсуватиме з 14 до 31 грудня через ремонт колій.",
-      "telegram_message_id": 2,
-      "title": "Трамвай №16 не курсуватиме з 14 до 31 грудня: ремонт колій",
-      "url": "https://t.me/KyivCityOfficial/23582"
-    },
-    {
-      "id": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-13T19:32:34Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "Нацбанк з 7 по 11 грудня продав 1,51 млрд доларів на міжбанку, купив 300 тис. доларів.",
-      "telegram_message_id": 3,
-      "title": "Нацбанк за тиждень продав 1,51 млрд доларів на міжбанку",
-      "url": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/"
-    },
-    {
-      "id": "digest:2026-12-13:evening_2100",
-      "photo_source": "source_url",
-      "published_at": "2026-12-13T19:33:45Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Уряд запровадив шрифт Zakon, Вифлеємський вогонь у Львові та Ужгороді, Ломаченко анонсував бій.",
-      "telegram_message_id": 4,
-      "title": "Вечірній дайджест Києва: головне на 13.12.2026",
-      "url": "https://t.me/suspilnenews"
-    },
-    {
-      "id": "KyivCityOfficial/23573",
-      "photo_source": "generated",
-      "published_at": "2026-12-13T19:36:39Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Щоденна загальнонаціональна хвилина мовчання о 9:00 – вшанування пам’яті загиблих у війні.",
-      "telegram_message_id": 5,
-      "title": "9:00 – загальнонаціональна хвилина мовчання",
-      "url": "https://t.me/KyivCityOfficial/23573"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk",
-      "photo_source": "source_url",
-      "published_at": "2026-12-13T19:50:14Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Чинна відстрочка зазвичай звільняє від повторної ВЛК, повторний медогляд можливий лише у винятках за законом.",
-      "telegram_message_id": 6,
-      "title": "ВЛК через рік: чи можуть знову відправити на медогляд і чи треба самому йти до ТЦК",
-      "url": "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk"
-    },
-    {
-      "id": "KyivCityOfficial/23572",
-      "photo_source": "generated",
-      "published_at": "2026-12-13T20:02:27Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "У Києві 12 грудня о 09:35 скасовано повітряну тривогу, закликають стежити за сигналами.",
-      "telegram_message_id": 7,
-      "title": "Відбій повітряної тривоги в Києві",
-      "url": "https://t.me/KyivCityOfficial/23572"
-    },
-    {
-      "id": "KyivCityOfficial/23571",
-      "photo_source": "generated",
-      "published_at": "2026-12-13T20:03:18Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "12 грудня о 08:21 у Києві оголошено ракетну загрозу, заклик до укриттів; відбій о 09:35.",
-      "telegram_message_id": 8,
-      "title": "Ракетна загроза в Києві: мерія закликає негайно прямувати до укриттів",
-      "url": "https://t.me/KyivCityOfficial/23571"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka",
-      "photo_source": "source_url",
-      "published_at": "2026-12-13T20:04:01Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "У центрі Кам’янського 13 грудня застрелено 54-річного чоловіка, поліція розшукує стрілка.",
-      "telegram_message_id": 9,
-      "title": "Стрілянина в центрі Кам’янського: 54-річний чоловік загинув, поліція шукає стрілка",
-      "url": "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka"
-    },
     {
       "id": "digest:2026-12-14:morning_0655",
       "photo_source": "source_url",
@@ -216,22 +120,34 @@
       "telegram_message_id": 19,
       "title": "Сезонні ярмарки в Києві: 15–20 грудня, три комунальні ринки",
       "url": "https://t.me/KyivCityOfficial/23592"
+    },
+    {
+      "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-15T09:33:11Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "Керівнику КП «Центр організації дорожнього руху» вручили підозру через переплату понад 2,2 млн грн за 612 світлофорів.",
+      "telegram_message_id": 20,
+      "title": "Переплата понад 2,2 млн грн за 612 світлофорів: посадовцю КП вручили підозру",
+      "url": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 13,
-      "ukraine": 4
+      "kyiv": 8,
+      "ukraine": 2
     },
     "by_rubric": {
-      "kyiv_digest": 3,
-      "kyiv_utility": 10,
+      "kyiv_digest": 2,
+      "kyiv_utility": 6,
       "ua_business": 1,
-      "ua_laws": 3
+      "ua_laws": 1
     },
-    "kyiv_share": 0.7647,
-    "total_36h": 17,
-    "ukraine_share": 0.2353,
+    "kyiv_share": 0.8,
+    "total_36h": 10,
+    "ukraine_share": 0.2,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -254,6 +170,8 @@
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
+    "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/": "2026-12-15T09:33:11Z",
+    "https://epravda.com.ua/energetika/rosiya-atakuvala-energetiku-pidpriyemstva-ta-porti-ukrajini-15-grudnya-828705/": "2026-12-15T09:33:05Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
     "https://sud.ua/uk/news/sudova-praktyka/380326-cholovik-zaplatyv-advokatu-4-tysiachi-hryven-za-hodynu-shchob-oskarzhyty-vidmovu-u-vyizdi-za-kordon-sud-skorotyv-kompensatsiiu": "2026-12-14T16:11:48Z",
     "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk": "2026-12-13T19:50:14Z",
