@@ -11,7 +11,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-15T14:49:37Z",
+  "last_post_at": "2026-12-15T16:26:49Z",
   "published_36h": [
     {
       "id": "digest:2026-12-14:morning_0655",
@@ -168,22 +168,34 @@
       "telegram_message_id": 23,
       "title": "ПДФО за 11 місяців: 668,8 млрд грн, +19% до минулого року",
       "url": "https://epravda.com.ua/biznes/nadhodzhennya-podatku-na-dohodi-fizosib-zrosli-na-19-828736/"
+    },
+    {
+      "id": "KyivCityOfficial/23610",
+      "photo_source": "generated",
+      "published_at": "2026-12-15T16:26:49Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "15 грудня о 10:25 у Києві скасовано повітряну тривогу, оголошену о 09:55; загроза тривала 30 хвилин.",
+      "telegram_message_id": 24,
+      "title": "Відбій повітряної тривоги в Києві",
+      "url": "https://t.me/KyivCityOfficial/23610"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
+      "kyiv": 10,
       "ukraine": 4
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 7,
+      "kyiv_utility": 8,
       "ua_business": 2,
       "ua_laws": 2
     },
-    "kyiv_share": 0.6923,
-    "total_36h": 13,
-    "ukraine_share": 0.3077,
+    "kyiv_share": 0.7143,
+    "total_36h": 14,
+    "ukraine_share": 0.2857,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -203,6 +215,7 @@
     "KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
+    "KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
@@ -230,6 +243,7 @@
     "https://t.me/KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "https://t.me/KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "https://t.me/KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
+    "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "https://t.me/KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "https://t.me/suspilnenews": "2026-12-14T19:13:13Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
