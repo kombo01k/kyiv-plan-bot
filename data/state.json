@@ -11,7 +11,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-15T11:27:51Z",
+  "last_post_at": "2026-12-15T12:59:51Z",
   "published_36h": [
     {
       "id": "digest:2026-12-14:morning_0655",
@@ -144,22 +144,34 @@
       "telegram_message_id": 21,
       "title": "На Київщині Узинська міськрада обмежила кількість тварин у квартирах — ДРС вимагає скасувати рішення",
       "url": "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv"
+    },
+    {
+      "id": "KyivCityOfficial/23620",
+      "photo_source": "source_url",
+      "published_at": "2026-12-15T12:59:51Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "15 грудня 2026 року відкрито рух відремонтованим шляхопроводом на проспекті Миколи Бажана біля метро «Осокорки»: 8 смуг, роботи з липня 2025-го, оздоблення й благоустрій — у 2027 році.",
+      "telegram_message_id": 22,
+      "title": "Рух шляхопроводом на Бажана біля «Осокорків» відновили після капремонту: 8 смуг",
+      "url": "https://t.me/KyivCityOfficial/23620"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 8,
+      "kyiv": 9,
       "ukraine": 3
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 6,
+      "kyiv_utility": 7,
       "ua_business": 1,
       "ua_laws": 2
     },
-    "kyiv_share": 0.7273,
-    "total_36h": 11,
-    "ukraine_share": 0.2727,
+    "kyiv_share": 0.75,
+    "total_36h": 12,
+    "ukraine_share": 0.25,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -179,6 +191,7 @@
     "KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
+    "KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
@@ -204,6 +217,7 @@
     "https://t.me/KyivCityOfficial/23597": "2026-12-14T12:13:32Z",
     "https://t.me/KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "https://t.me/KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
+    "https://t.me/KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "https://t.me/suspilnenews": "2026-12-14T19:13:13Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
