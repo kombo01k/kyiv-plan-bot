@@ -11,20 +11,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-15T16:26:49Z",
+  "last_post_at": "2026-12-15T17:53:42Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-14:morning_0655",
-      "photo_source": "source_url",
-      "published_at": "2026-12-14T05:32:02Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Інсталяція в Маямі, вибухи у Вінниці, пік зорепаду Гемініди.",
-      "telegram_message_id": 11,
-      "title": "Ранковий дайджест Києва — головне",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "KyivCityOfficial/23583",
       "photo_source": "source_url",
@@ -180,6 +168,18 @@
       "telegram_message_id": 24,
       "title": "Відбій повітряної тривоги в Києві",
       "url": "https://t.me/KyivCityOfficial/23610"
+    },
+    {
+      "id": "KyivCityOfficial/23629",
+      "photo_source": "generated",
+      "published_at": "2026-12-15T17:53:42Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 16 грудня 2026 року в Києві відновлюють тролейбуси №37 і 37-А на постійних маршрутах, тимчасовий автобус №37-Д закривають.",
+      "telegram_message_id": 25,
+      "title": "З 16 грудня тролейбуси №37 і 37-А повертаються на постійні маршрути",
+      "url": "https://t.me/KyivCityOfficial/23629"
     }
   ],
   "quota_stats": {
@@ -188,8 +188,8 @@
       "ukraine": 4
     },
     "by_rubric": {
-      "kyiv_digest": 2,
-      "kyiv_utility": 8,
+      "kyiv_digest": 1,
+      "kyiv_utility": 9,
       "ua_business": 2,
       "ua_laws": 2
     },
@@ -217,6 +217,7 @@
     "KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
+    "KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
@@ -245,6 +246,7 @@
     "https://t.me/KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "https://t.me/KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
+    "https://t.me/KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
     "https://t.me/suspilnenews": "2026-12-14T19:13:13Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
