@@ -15,7 +15,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T11:33:41Z",
+  "last_post_at": "2026-12-16T12:36:39Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -184,22 +184,34 @@
       "telegram_message_id": 33,
       "title": "Апеляція дозволила братові-військовому стати опікуном недієздатної сестри",
       "url": "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia"
+    },
+    {
+      "id": "KyivCityOfficial/23656",
+      "photo_source": "source_url",
+      "published_at": "2026-12-16T12:36:39Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Кличко зустрівся з Американською торговельною палатою: Київ пропонує бізнесу компенсації за кредитами, знижки на оренду та податкові послаблення.",
+      "telegram_message_id": 34,
+      "title": "Київ пропонує бізнесу компенсації за кредитами, знижки на оренду та податкові послаблення",
+      "url": "https://t.me/KyivCityOfficial/23656"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
+      "kyiv": 10,
       "ukraine": 5
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 8,
+      "kyiv_utility": 9,
       "ua_business": 2,
       "ua_laws": 3
     },
-    "kyiv_share": 0.6429,
-    "total_36h": 14,
-    "ukraine_share": 0.3571,
+    "kyiv_share": 0.6667,
+    "total_36h": 15,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -227,6 +239,7 @@
     "KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
     "KyivCityOfficial/23653": "2026-12-16T07:30:45Z",
     "KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
+    "KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
@@ -264,6 +277,7 @@
     "https://t.me/KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
     "https://t.me/KyivCityOfficial/23653": "2026-12-16T07:30:45Z",
     "https://t.me/KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
+    "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
     "https://t.me/suspilnenews": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
