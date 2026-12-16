@@ -15,7 +15,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T17:09:32Z",
+  "last_post_at": "2026-12-16T17:57:17Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -256,22 +256,34 @@
       "telegram_message_id": 39,
       "title": "НБУ: Ніколайчуку шукають заміну — Bloomberg",
       "url": "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/"
+    },
+    {
+      "id": "KyivCityOfficial/23666",
+      "photo_source": "source_url",
+      "published_at": "2026-12-16T17:57:17Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "17 грудня 2026 року в Оболонському районі Києва обмежать рух проспектом Степана Бандери.",
+      "telegram_message_id": 40,
+      "title": "17 грудня обмежуватимуть рух проспектом Степана Бандери в Оболонському районі",
+      "url": "https://t.me/KyivCityOfficial/23666"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 13,
+      "kyiv": 14,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 12,
+      "kyiv_utility": 13,
       "ua_business": 3,
       "ua_laws": 4
     },
-    "kyiv_share": 0.65,
-    "total_36h": 20,
-    "ukraine_share": 0.35,
+    "kyiv_share": 0.6667,
+    "total_36h": 21,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -303,6 +315,7 @@
     "KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
     "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
+    "KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
@@ -346,6 +359,7 @@
     "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
+    "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
     "https://t.me/suspilnenews": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
