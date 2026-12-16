@@ -15,7 +15,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T17:57:17Z",
+  "last_post_at": "2026-12-16T18:30:53Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -268,22 +268,34 @@
       "telegram_message_id": 40,
       "title": "17 грудня обмежуватимуть рух проспектом Степана Бандери в Оболонському районі",
       "url": "https://t.me/KyivCityOfficial/23666"
+    },
+    {
+      "id": "KyivCityOfficial/23663",
+      "photo_source": "source_url",
+      "published_at": "2026-12-16T18:30:53Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "16–17 грудня в Києві туман із видимістю 200–500 м та ожеледиця, I рівень небезпечності (жовтий).",
+      "telegram_message_id": 41,
+      "title": "Туман і ожеледиця в Києві до 17 грудня: видимість 200–500 м",
+      "url": "https://t.me/KyivCityOfficial/23663"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
+      "kyiv": 15,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 3,
       "ua_laws": 4
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 21,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6818,
+    "total_36h": 22,
+    "ukraine_share": 0.3182,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -313,6 +325,7 @@
     "KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
+    "KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
@@ -357,6 +370,7 @@
     "https://t.me/KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
+    "https://t.me/KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
