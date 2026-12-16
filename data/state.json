@@ -15,7 +15,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T10:38:05Z",
+  "last_post_at": "2026-12-16T11:33:41Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -172,22 +172,34 @@
       "telegram_message_id": 32,
       "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23654"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia",
+      "photo_source": "source_url",
+      "published_at": "2026-12-16T11:33:41Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Хмельницький апеляційний суд 16 грудня дозволив братові-військовому стати опікуном недієздатної сестри, врахувавши висновок органу опіки та відсутність інших кандидатів.",
+      "telegram_message_id": 33,
+      "title": "Апеляція дозволила братові-військовому стати опікуном недієздатної сестри",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 9,
-      "ukraine": 4
+      "ukraine": 5
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 8,
       "ua_business": 2,
-      "ua_laws": 2
+      "ua_laws": 3
     },
-    "kyiv_share": 0.6923,
-    "total_36h": 13,
-    "ukraine_share": 0.3077,
+    "kyiv_share": 0.6429,
+    "total_36h": 14,
+    "ukraine_share": 0.3571,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -225,6 +237,7 @@
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/": "2026-12-13T19:32:34Z",
     "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy": "2026-12-15T20:41:40Z",
     "https://sud.ua/uk/news/sudova-praktyka/380326-cholovik-zaplatyv-advokatu-4-tysiachi-hryven-za-hodynu-shchob-oskarzhyty-vidmovu-u-vyizdi-za-kordon-sud-skorotyv-kompensatsiiu": "2026-12-14T16:11:48Z",
+    "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia": "2026-12-16T11:33:41Z",
     "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk": "2026-12-13T19:50:14Z",
     "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka": "2026-12-13T20:04:01Z",
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
