@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -15,7 +15,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T15:30:14Z",
+  "last_post_at": "2026-12-16T16:08:48Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -232,22 +232,34 @@
       "telegram_message_id": 37,
       "title": "Відбій повітряної тривоги в Києві",
       "url": "https://t.me/KyivCityOfficial/23665"
+    },
+    {
+      "id": "KyivCityOfficial/23664",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-16T16:08:48Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "16 грудня о 13:50 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
+      "telegram_message_id": 38,
+      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23664"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
+      "kyiv": 13,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 11,
+      "kyiv_utility": 12,
       "ua_business": 2,
       "ua_laws": 4
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 18,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6842,
+    "total_36h": 19,
+    "ukraine_share": 0.3158,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -277,6 +289,7 @@
     "KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
+    "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
@@ -318,6 +331,7 @@
     "https://t.me/KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
+    "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/suspilnenews": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
