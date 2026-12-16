@@ -10,12 +10,12 @@
       "morning_0655": true
     },
     "2026-12-16": {
-      "evening_2100": false,
+      "evening_2100": true,
       "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T18:30:53Z",
+  "last_post_at": "2026-12-16T19:28:46Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -280,22 +280,34 @@
       "telegram_message_id": 41,
       "title": "Туман і ожеледиця в Києві до 17 грудня: видимість 200–500 м",
       "url": "https://t.me/KyivCityOfficial/23663"
+    },
+    {
+      "id": "digest:2026-12-16:evening_2100",
+      "photo_source": "source_url",
+      "published_at": "2026-12-16T19:28:46Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Брюссель: переговори Зеленського; Естонія: 4,5 млн євро на залізницю; обмін полоненими: 1002 повернулися",
+      "telegram_message_id": 42,
+      "title": "Вечірній дайджест Києва — головне на 16.12",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
+      "kyiv": 16,
       "ukraine": 7
     },
     "by_rubric": {
-      "kyiv_digest": 1,
+      "kyiv_digest": 2,
       "kyiv_utility": 14,
       "ua_business": 3,
       "ua_laws": 4
     },
-    "kyiv_share": 0.6818,
-    "total_36h": 22,
-    "ukraine_share": 0.3182,
+    "kyiv_share": 0.6957,
+    "total_36h": 23,
+    "ukraine_share": 0.3043,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -304,7 +316,6 @@
     "KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
-    "KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
@@ -332,6 +343,7 @@
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
+    "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
     "https://epravda.com.ua/biznes/nadhodzhennya-podatku-na-dohodi-fizosib-zrosli-na-19-828736/": "2026-12-15T14:49:37Z",
     "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/": "2026-12-15T09:33:11Z",
@@ -349,7 +361,6 @@
     "https://t.me/KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "https://t.me/KyivCityOfficial/23573": "2026-12-13T19:36:39Z",
     "https://t.me/KyivCityOfficial/23574": "2026-12-13T19:36:31Z",
-    "https://t.me/KyivCityOfficial/23582": "2026-12-13T19:26:24Z",
     "https://t.me/KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "https://t.me/KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
@@ -374,7 +385,7 @@
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
-    "https://t.me/suspilnenews": "2026-12-16T05:30:00Z",
+    "https://t.me/suspilnenews": "2026-12-16T19:28:46Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80952": "2026-12-13T19:33:45Z",
@@ -425,6 +436,20 @@
     "https://t.me/suspilnenews/81111": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81112": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81113": "2026-12-16T05:30:00Z",
+    "https://t.me/suspilnenews/81146": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81147": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81148": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81149": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81150": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81151": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81152": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81153": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81160": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81161": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81162": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81163": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81164": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81165": "2026-12-16T19:28:46Z",
     "suspilnenews/80950": "2026-12-13T19:33:45Z",
     "suspilnenews/80951": "2026-12-13T19:33:45Z",
     "suspilnenews/80952": "2026-12-13T19:33:45Z",
@@ -474,6 +499,20 @@
     "suspilnenews/81110": "2026-12-16T05:30:00Z",
     "suspilnenews/81111": "2026-12-16T05:30:00Z",
     "suspilnenews/81112": "2026-12-16T05:30:00Z",
-    "suspilnenews/81113": "2026-12-16T05:30:00Z"
+    "suspilnenews/81113": "2026-12-16T05:30:00Z",
+    "suspilnenews/81146": "2026-12-16T19:28:46Z",
+    "suspilnenews/81147": "2026-12-16T19:28:46Z",
+    "suspilnenews/81148": "2026-12-16T19:28:46Z",
+    "suspilnenews/81149": "2026-12-16T19:28:46Z",
+    "suspilnenews/81150": "2026-12-16T19:28:46Z",
+    "suspilnenews/81151": "2026-12-16T19:28:46Z",
+    "suspilnenews/81152": "2026-12-16T19:28:46Z",
+    "suspilnenews/81153": "2026-12-16T19:28:46Z",
+    "suspilnenews/81160": "2026-12-16T19:28:46Z",
+    "suspilnenews/81161": "2026-12-16T19:28:46Z",
+    "suspilnenews/81162": "2026-12-16T19:28:46Z",
+    "suspilnenews/81163": "2026-12-16T19:28:46Z",
+    "suspilnenews/81164": "2026-12-16T19:28:46Z",
+    "suspilnenews/81165": "2026-12-16T19:28:46Z"
   }
 }
