@@ -14,54 +14,6 @@
   "last_post_at": "2026-12-15T20:41:40Z",
   "published_36h": [
     {
-      "id": "KyivCityOfficial/23593",
-      "photo_source": "generated",
-      "published_at": "2026-12-14T10:15:14Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "14 грудня о 09:55 у Києві оголошено ракетну загрозу, заклик до укриттів.",
-      "telegram_message_id": 13,
-      "title": "Ракетна загроза в Києві: негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23593"
-    },
-    {
-      "id": "KyivCityOfficial/23597",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-14T12:13:32Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "З 15 грудня 2026 року проїзд у комунальному транспорті Києва платний: уряд не надав механізму й коштів для безоплатної програми, пільги зберігаються.",
-      "telegram_message_id": 14,
-      "title": "З 15 грудня проїзд у Києві платний: безоплатний транспорт не запрацює",
-      "url": "https://t.me/KyivCityOfficial/23597"
-    },
-    {
-      "id": "KyivCityOfficial/23595",
-      "photo_source": "generated",
-      "published_at": "2026-12-14T14:27:25Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "14 грудня о 10:25 у Києві скасовано повітряну тривогу, оголошену о 09:55; загроза тривала 30 хвилин.",
-      "telegram_message_id": 15,
-      "title": "Відбій повітряної тривоги в Києві",
-      "url": "https://t.me/KyivCityOfficial/23595"
-    },
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/380326-cholovik-zaplatyv-advokatu-4-tysiachi-hryven-za-hodynu-shchob-oskarzhyty-vidmovu-u-vyizdi-za-kordon-sud-skorotyv-kompensatsiiu",
-      "photo_source": "source_url",
-      "published_at": "2026-12-14T16:11:48Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд зменшив компенсацію адвокатських витрат двом позивачам у справах проти прикордонників: із 80 тис. грн присуджено 24 тис. грн.",
-      "telegram_message_id": 16,
-      "title": "Суд зменшив компенсацію адвокатських витрат: із 80 тис. грн — 24 тис. грн",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/380326-cholovik-zaplatyv-advokatu-4-tysiachi-hryven-za-hodynu-shchob-oskarzhyty-vidmovu-u-vyizdi-za-kordon-sud-skorotyv-kompensatsiiu"
-    },
-    {
       "id": "KyivCityOfficial/23594",
       "photo_source": "generated",
       "published_at": "2026-12-14T17:57:09Z",
@@ -184,18 +136,18 @@
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
-      "ukraine": 5
+      "kyiv": 6,
+      "ukraine": 4
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 8,
+      "kyiv_utility": 5,
       "ua_business": 2,
-      "ua_laws": 3
+      "ua_laws": 2
     },
-    "kyiv_share": 0.6429,
-    "total_36h": 14,
-    "ukraine_share": 0.3571,
+    "kyiv_share": 0.6,
+    "total_36h": 10,
+    "ukraine_share": 0.4,
     "window_hours": 36
   },
   "schema_version": 1,
