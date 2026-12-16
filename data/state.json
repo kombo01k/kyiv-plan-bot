@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -15,7 +15,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T13:44:12Z",
+  "last_post_at": "2026-12-16T14:39:44Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -208,22 +208,34 @@
       "telegram_message_id": 35,
       "title": "Відбій повітряної тривоги в Києві",
       "url": "https://t.me/KyivCityOfficial/23655"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu",
+      "photo_source": "source_url",
+      "published_at": "2026-12-16T14:39:44Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд відмовив у скасуванні призову: ВЛК зафіксувала лише викривлення носової перегородки, попри скарги на ваду серця та гіпертонію.",
+      "telegram_message_id": 36,
+      "title": "Суд залишив чинним призов: ВЛК вказала лише викривлення перегородки носа",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 11,
-      "ukraine": 5
+      "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 10,
       "ua_business": 2,
-      "ua_laws": 3
+      "ua_laws": 4
     },
-    "kyiv_share": 0.6875,
-    "total_36h": 16,
-    "ukraine_share": 0.3125,
+    "kyiv_share": 0.6471,
+    "total_36h": 17,
+    "ukraine_share": 0.3529,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -264,6 +276,7 @@
     "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy": "2026-12-15T20:41:40Z",
     "https://sud.ua/uk/news/sudova-praktyka/380326-cholovik-zaplatyv-advokatu-4-tysiachi-hryven-za-hodynu-shchob-oskarzhyty-vidmovu-u-vyizdi-za-kordon-sud-skorotyv-kompensatsiiu": "2026-12-14T16:11:48Z",
     "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia": "2026-12-16T11:33:41Z",
+    "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
     "https://sud.ua/uk/news/ukraine/380276-vlk-cherez-rik-chy-mozhut-znovu-vidpravyty-na-medohliad-i-chy-treba-samomu-ity-do-ttsk": "2026-12-13T19:50:14Z",
     "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka": "2026-12-13T20:04:01Z",
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
