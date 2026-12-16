@@ -15,20 +15,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T08:44:11Z",
+  "last_post_at": "2026-12-16T09:41:07Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23592",
-      "photo_source": "source_url",
-      "published_at": "2026-12-14T20:46:40Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "З 15 до 20 грудня в Києві триватимуть сезонні ярмарки, локації на kyivcity.gov.ua; комунальні ринки працюють за трьома адресами.",
-      "telegram_message_id": 19,
-      "title": "Сезонні ярмарки в Києві: 15–20 грудня, три комунальні ринки",
-      "url": "https://t.me/KyivCityOfficial/23592"
-    },
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
       "photo_source": "source_url",
@@ -160,6 +148,18 @@
       "telegram_message_id": 30,
       "title": "Сніг у Києві: 2 792 фахівці керуючих компаній, 89 машин і 422 дорожники на розчищенні",
       "url": "https://t.me/KyivCityOfficial/23645"
+    },
+    {
+      "id": "KyivCityOfficial/23643",
+      "photo_source": "generated",
+      "published_at": "2026-12-16T09:41:07Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "16 грудня о 02:07 у Києві оголошено ракетну загрозу; заклик негайно пройти в укриття.",
+      "telegram_message_id": 31,
+      "title": "Ракетна загроза в Києві: негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23643"
     }
   ],
   "quota_stats": {
@@ -198,6 +198,7 @@
     "KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
+    "KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
     "KyivCityOfficial/23644": "2026-12-16T06:10:12Z",
     "KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
     "KyivCityOfficial/23653": "2026-12-16T07:30:45Z",
@@ -232,6 +233,7 @@
     "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "https://t.me/KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "https://t.me/KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
+    "https://t.me/KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
     "https://t.me/KyivCityOfficial/23644": "2026-12-16T06:10:12Z",
     "https://t.me/KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
     "https://t.me/KyivCityOfficial/23653": "2026-12-16T07:30:45Z",
