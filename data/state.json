@@ -15,7 +15,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T14:39:44Z",
+  "last_post_at": "2026-12-16T15:30:14Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -220,22 +220,34 @@
       "telegram_message_id": 36,
       "title": "Суд залишив чинним призов: ВЛК вказала лише викривлення перегородки носа",
       "url": "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu"
+    },
+    {
+      "id": "KyivCityOfficial/23665",
+      "photo_source": "generated",
+      "published_at": "2026-12-16T15:30:14Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "16 грудня о 10:54 у Києві скасовано повітряну тривогу, оголошену о 10:19; загроза тривала 35 хвилин.",
+      "telegram_message_id": 37,
+      "title": "Відбій повітряної тривоги в Києві",
+      "url": "https://t.me/KyivCityOfficial/23665"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
+      "kyiv": 12,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 10,
+      "kyiv_utility": 11,
       "ua_business": 2,
       "ua_laws": 4
     },
-    "kyiv_share": 0.6471,
-    "total_36h": 17,
-    "ukraine_share": 0.3529,
+    "kyiv_share": 0.6667,
+    "total_36h": 18,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -265,6 +277,7 @@
     "KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
+    "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "digest:2026-12-13:evening_2100": "2026-12-13T19:33:45Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
@@ -305,6 +318,7 @@
     "https://t.me/KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
+    "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/suspilnenews": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/80950": "2026-12-13T19:33:45Z",
     "https://t.me/suspilnenews/80951": "2026-12-13T19:33:45Z",
