@@ -15,7 +15,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T19:59:54Z",
+  "last_post_at": "2026-12-16T20:34:59Z",
   "published_36h": [
     {
       "id": "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/",
@@ -304,28 +304,38 @@
       "telegram_message_id": 43,
       "title": "Суд на Львівщині ув’язнив військового за самовільне залишення частини під час тривоги",
       "url": "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky",
+      "photo_source": "source_url",
+      "published_at": "2026-12-16T20:34:59Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд у США затвердив умови розлучення Оксани Баюл: донька залишається з батьком, чемпіонка отримає сотні тисяч доларів.",
+      "telegram_message_id": 44,
+      "title": "Розлучення Оксани Баюл: донька з батьком, чемпіонці — сотні тисяч доларів",
+      "url": "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 16,
-      "ukraine": 8
+      "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 14,
       "ua_business": 3,
-      "ua_laws": 5
+      "ua_laws": 6
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 24,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.64,
+    "total_36h": 25,
+    "ukraine_share": 0.36,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23571": "2026-12-13T20:03:18Z",
-    "KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
@@ -359,14 +369,12 @@
     "https://epravda.com.ua/energetika/rosiya-atakuvala-energetiku-pidpriyemstva-ta-porti-ukrajini-15-grudnya-828705/": "2026-12-15T09:33:05Z",
     "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/": "2026-12-16T17:09:32Z",
     "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy": "2026-12-15T20:41:40Z",
+    "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky": "2026-12-16T20:34:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/380326-cholovik-zaplatyv-advokatu-4-tysiachi-hryven-za-hodynu-shchob-oskarzhyty-vidmovu-u-vyizdi-za-kordon-sud-skorotyv-kompensatsiiu": "2026-12-14T16:11:48Z",
     "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia": "2026-12-16T11:33:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
-    "https://sud.ua/uk/news/ukraine/380278-u-tsentri-kamianskoho-stalasia-strilianyna-54-richnyi-cholovik-zahynuv-politsiia-shukaie-strilka": "2026-12-13T20:04:01Z",
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
-    "https://t.me/KyivCityOfficial/23571": "2026-12-13T20:03:18Z",
-    "https://t.me/KyivCityOfficial/23572": "2026-12-13T20:02:27Z",
     "https://t.me/KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
     "https://t.me/KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
