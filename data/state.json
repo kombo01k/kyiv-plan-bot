@@ -19,20 +19,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T16:01:58Z",
+  "last_post_at": "2026-12-17T17:58:20Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-16:morning_0655",
-      "photo_source": "source_url",
-      "published_at": "2026-12-16T05:30:00Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Київ: 12 постраждалих, 4 загиблих; транспорт: тролейбуси 37, 37-А; обмін полоненими 16.12",
-      "telegram_message_id": 27,
-      "title": "Ранковий дайджест Києва — головне",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "KyivCityOfficial/23644",
       "photo_source": "pillow_fallback",
@@ -380,28 +368,39 @@
       "telegram_message_id": 56,
       "title": "Землю під багатоповерхівками хочуть передати мешканцям безоплатно, але без права продажу",
       "url": "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky",
+      "photo_source": "source_url",
+      "published_at": "2026-12-17T17:58:20Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "У Реєстрі декларацій запустили автоматичне порівняння статків посадовців за різні роки та між різними особами.",
+      "telegram_message_id": 57,
+      "title": "Реєстр декларацій: автоматичне порівняння статків посадовців за різні роки",
+      "url": "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 22,
-      "ukraine": 8
+      "kyiv": 21,
+      "ukraine": 9
     },
     "by_rubric": {
-      "kyiv_digest": 3,
+      "kyiv_digest": 2,
       "kyiv_utility": 19,
       "ua_business": 3,
-      "ua_laws": 5
+      "ua_laws": 6
     },
-    "kyiv_share": 0.7333,
+    "kyiv_share": 0.7,
     "total_36h": 30,
-    "ukraine_share": 0.2667,
+    "ukraine_share": 0.3,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
-    "KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
@@ -446,8 +445,8 @@
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
+    "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
     "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
-    "https://t.me/KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "https://t.me/KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "https://t.me/KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
