@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T06:37:05Z",
+  "last_post_at": "2026-12-17T07:47:54Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy",
@@ -272,22 +272,34 @@
       "telegram_message_id": 46,
       "title": "Відбій повітряної тривоги в Києві",
       "url": "https://t.me/KyivCityOfficial/23670"
+    },
+    {
+      "id": "KyivCityOfficial/23671",
+      "photo_source": "generated",
+      "published_at": "2026-12-17T07:47:54Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "17 грудня о 9:00 — загальнонаціональна хвилина мовчання в пам’ять про загиблих у війні.",
+      "telegram_message_id": 47,
+      "title": "9:00 — загальнонаціональна хвилина мовчання",
+      "url": "https://t.me/KyivCityOfficial/23671"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
+      "kyiv": 16,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 12,
+      "kyiv_utility": 13,
       "ua_business": 1,
       "ua_laws": 5
     },
-    "kyiv_share": 0.7143,
-    "total_36h": 21,
-    "ukraine_share": 0.2857,
+    "kyiv_share": 0.7273,
+    "total_36h": 22,
+    "ukraine_share": 0.2727,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -317,6 +329,7 @@
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
     "KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
+    "KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
@@ -357,6 +370,7 @@
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
     "https://t.me/KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
+    "https://t.me/KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
     "https://t.me/suspilnenews": "2026-12-17T05:29:05Z",
     "https://t.me/suspilnenews/81006": "2026-12-14T19:13:13Z",
     "https://t.me/suspilnenews/81009": "2026-12-14T19:13:13Z",
