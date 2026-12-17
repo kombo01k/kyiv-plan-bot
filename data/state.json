@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T11:12:45Z",
+  "last_post_at": "2026-12-17T12:02:03Z",
   "published_36h": [
     {
       "id": "digest:2026-12-16:morning_0655",
@@ -320,22 +320,34 @@
       "telegram_message_id": 51,
       "title": "Бюджет Києва–2027: доходи понад 133 млрд грн, резервний фонд — 1,47 млрд",
       "url": "https://t.me/KyivCityOfficial/23674"
+    },
+    {
+      "id": "KyivCityOfficial/23673",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-17T12:02:03Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Київрада розгляне зміни до програми «Турбота. Назустріч киянам»: 20 000 грн на зарядні станції для родин з дітьми з інвалідністю підгрупи А та малозабезпечених, а також зимову реабілітацію.",
+      "telegram_message_id": 52,
+      "title": "Київрада розгляне зміни до програми «Турбота. Назустріч киянам»: 20 000 грн на зарядні станції та зимову реабілітацію",
+      "url": "https://t.me/KyivCityOfficial/23673"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
+      "kyiv": 20,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 16,
+      "kyiv_utility": 17,
       "ua_business": 2,
       "ua_laws": 4
     },
-    "kyiv_share": 0.76,
-    "total_36h": 25,
-    "ukraine_share": 0.24,
+    "kyiv_share": 0.7692,
+    "total_36h": 26,
+    "ukraine_share": 0.2308,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -364,6 +376,7 @@
     "KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
+    "KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
     "KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
@@ -406,6 +419,7 @@
     "https://t.me/KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "https://t.me/KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "https://t.me/KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
+    "https://t.me/KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "https://t.me/KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
     "https://t.me/KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
     "https://t.me/suspilnenews": "2026-12-17T05:29:05Z",
