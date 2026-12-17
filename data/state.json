@@ -12,10 +12,14 @@
     "2026-12-16": {
       "evening_2100": true,
       "morning_0655": true
+    },
+    "2026-12-17": {
+      "evening_2100": false,
+      "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-16T20:34:59Z",
+  "last_post_at": "2026-12-17T05:29:05Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23629",
@@ -256,22 +260,34 @@
       "telegram_message_id": 44,
       "title": "Розлучення Оксани Баюл: донька з батьком, чемпіонці — сотні тисяч доларів",
       "url": "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky"
+    },
+    {
+      "id": "digest:2026-12-17:morning_0655",
+      "photo_source": "source_url",
+      "published_at": "2026-12-17T05:29:05Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "ЄС: розблоковано кластери; Данія: 655 млн євро на ППО; центри супроводу військових з 2027",
+      "telegram_message_id": 45,
+      "title": "Ранковий дайджест Києва — головне",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
+      "kyiv": 15,
       "ukraine": 6
     },
     "by_rubric": {
-      "kyiv_digest": 2,
+      "kyiv_digest": 3,
       "kyiv_utility": 12,
       "ua_business": 1,
       "ua_laws": 5
     },
-    "kyiv_share": 0.7,
-    "total_36h": 20,
-    "ukraine_share": 0.3,
+    "kyiv_share": 0.7143,
+    "total_36h": 21,
+    "ukraine_share": 0.2857,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -304,6 +320,7 @@
     "digest:2026-12-14:morning_0655": "2026-12-14T05:32:02Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
+    "digest:2026-12-17:morning_0655": "2026-12-17T05:29:05Z",
     "https://epravda.com.ua/biznes/nadhodzhennya-podatku-na-dohodi-fizosib-zrosli-na-19-828736/": "2026-12-15T14:49:37Z",
     "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/": "2026-12-15T09:33:11Z",
     "https://epravda.com.ua/energetika/rosiya-atakuvala-energetiku-pidpriyemstva-ta-porti-ukrajini-15-grudnya-828705/": "2026-12-15T09:33:05Z",
@@ -339,7 +356,7 @@
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
-    "https://t.me/suspilnenews": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews": "2026-12-17T05:29:05Z",
     "https://t.me/suspilnenews/80970": "2026-12-14T05:32:02Z",
     "https://t.me/suspilnenews/80975": "2026-12-14T05:32:02Z",
     "https://t.me/suspilnenews/80976": "2026-12-14T05:32:02Z",
@@ -389,6 +406,18 @@
     "https://t.me/suspilnenews/81163": "2026-12-16T19:28:46Z",
     "https://t.me/suspilnenews/81164": "2026-12-16T19:28:46Z",
     "https://t.me/suspilnenews/81165": "2026-12-16T19:28:46Z",
+    "https://t.me/suspilnenews/81166": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81167": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81168": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81169": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81170": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81171": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81172": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81173": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81174": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81175": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81176": "2026-12-17T05:29:05Z",
+    "https://t.me/suspilnenews/81177": "2026-12-17T05:29:05Z",
     "suspilnenews/80970": "2026-12-14T05:32:02Z",
     "suspilnenews/80975": "2026-12-14T05:32:02Z",
     "suspilnenews/80976": "2026-12-14T05:32:02Z",
@@ -437,6 +466,18 @@
     "suspilnenews/81162": "2026-12-16T19:28:46Z",
     "suspilnenews/81163": "2026-12-16T19:28:46Z",
     "suspilnenews/81164": "2026-12-16T19:28:46Z",
-    "suspilnenews/81165": "2026-12-16T19:28:46Z"
+    "suspilnenews/81165": "2026-12-16T19:28:46Z",
+    "suspilnenews/81166": "2026-12-17T05:29:05Z",
+    "suspilnenews/81167": "2026-12-17T05:29:05Z",
+    "suspilnenews/81168": "2026-12-17T05:29:05Z",
+    "suspilnenews/81169": "2026-12-17T05:29:05Z",
+    "suspilnenews/81170": "2026-12-17T05:29:05Z",
+    "suspilnenews/81171": "2026-12-17T05:29:05Z",
+    "suspilnenews/81172": "2026-12-17T05:29:05Z",
+    "suspilnenews/81173": "2026-12-17T05:29:05Z",
+    "suspilnenews/81174": "2026-12-17T05:29:05Z",
+    "suspilnenews/81175": "2026-12-17T05:29:05Z",
+    "suspilnenews/81176": "2026-12-17T05:29:05Z",
+    "suspilnenews/81177": "2026-12-17T05:29:05Z"
   }
 }
