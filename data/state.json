@@ -19,20 +19,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T17:58:20Z",
+  "last_post_at": "2026-12-17T18:32:27Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23644",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-16T06:10:12Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "16 грудня о 02:19 у Києві скасовано повітряну тривогу, оголошену о 01:49; загроза тривала 30 хвилин.",
-      "telegram_message_id": 28,
-      "title": "Відбій повітряної тривоги в Києві",
-      "url": "https://t.me/KyivCityOfficial/23644"
-    },
     {
       "id": "KyivCityOfficial/23653",
       "photo_source": "pillow_fallback",
@@ -380,22 +368,34 @@
       "telegram_message_id": 57,
       "title": "Реєстр декларацій: автоматичне порівняння статків посадовців за різні роки",
       "url": "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky"
+    },
+    {
+      "id": "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu",
+      "photo_source": "source_url",
+      "published_at": "2026-12-17T18:32:27Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "У Швеції вчительку звільнили та оштрафували за заклеювання скотчем ротів шестирічним учням через шум у класі.",
+      "telegram_message_id": 58,
+      "title": "Швеція: вчительку звільнили за скотч на ротах шестирічних учнів",
+      "url": "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 21,
-      "ukraine": 9
+      "kyiv": 20,
+      "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 19,
+      "kyiv_utility": 18,
       "ua_business": 3,
-      "ua_laws": 6
+      "ua_laws": 7
     },
-    "kyiv_share": 0.7,
+    "kyiv_share": 0.6667,
     "total_36h": 30,
-    "ukraine_share": 0.3,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -438,6 +438,7 @@
     "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/": "2026-12-17T15:10:20Z",
     "https://epravda.com.ua/energetika/rosiya-atakuvala-energetiku-pidpriyemstva-ta-porti-ukrajini-15-grudnya-828705/": "2026-12-15T09:33:05Z",
     "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/": "2026-12-16T17:09:32Z",
+    "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu": "2026-12-17T18:32:27Z",
     "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy": "2026-12-15T20:41:40Z",
     "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky": "2026-12-16T20:34:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia": "2026-12-16T11:33:41Z",
