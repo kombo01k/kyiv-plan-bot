@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T14:19:50Z",
+  "last_post_at": "2026-12-17T15:10:20Z",
   "published_36h": [
     {
       "id": "digest:2026-12-16:morning_0655",
@@ -356,30 +356,40 @@
       "telegram_message_id": 54,
       "title": "Ракетна загроза в Києві: негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23667"
+    },
+    {
+      "id": "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-17T15:10:20Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "З 18 грудня 2026 року проїзд між Києвом і Броварами та Києвом і Бучею стає безоплатним; інші міжміські маршрути запустять найближчим часом.",
+      "telegram_message_id": 55,
+      "title": "З 18 грудня проїзд між Києвом та Броварами і Бучею буде безоплатним",
+      "url": "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 22,
-      "ukraine": 6
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 19,
-      "ua_business": 2,
+      "ua_business": 3,
       "ua_laws": 4
     },
-    "kyiv_share": 0.7857,
-    "total_36h": 28,
-    "ukraine_share": 0.2143,
+    "kyiv_share": 0.7586,
+    "total_36h": 29,
+    "ukraine_share": 0.2414,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
-    "KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
-    "KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
     "KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
@@ -413,6 +423,7 @@
     "https://epravda.com.ua/biznes/kijivstar-ta-bf-spilnota-sternenka-peredali-obladnannya-na-100-mln-grn-dlya-zahistu-neba-828800/": "2026-12-17T09:36:24Z",
     "https://epravda.com.ua/biznes/nadhodzhennya-podatku-na-dohodi-fizosib-zrosli-na-19-828736/": "2026-12-15T14:49:37Z",
     "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/": "2026-12-15T09:33:11Z",
+    "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/": "2026-12-17T15:10:20Z",
     "https://epravda.com.ua/energetika/rosiya-atakuvala-energetiku-pidpriyemstva-ta-porti-ukrajini-15-grudnya-828705/": "2026-12-15T09:33:05Z",
     "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/": "2026-12-16T17:09:32Z",
     "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy": "2026-12-15T20:41:40Z",
@@ -424,8 +435,6 @@
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
     "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "https://t.me/KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
-    "https://t.me/KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
-    "https://t.me/KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
     "https://t.me/KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "https://t.me/KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
