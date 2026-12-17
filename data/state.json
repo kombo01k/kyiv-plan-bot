@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T09:36:24Z",
+  "last_post_at": "2026-12-17T10:30:26Z",
   "published_36h": [
     {
       "id": "digest:2026-12-16:morning_0655",
@@ -296,28 +296,39 @@
       "telegram_message_id": 49,
       "title": "Київстар і фонд Стерненка передали 1171 дрон-перехоплювач на 100 млн грн",
       "url": "https://epravda.com.ua/biznes/kijivstar-ta-bf-spilnota-sternenka-peredali-obladnannya-na-100-mln-grn-dlya-zahistu-neba-828800/"
+    },
+    {
+      "id": "KyivCityOfficial/23675",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-17T10:30:26Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "17 грудня Київрада розгляне безоплатний проїзд у громадському транспорті Києва за держпрограмою «Державні маршрути підтримки»; ключова умова — компенсація від держави.",
+      "telegram_message_id": 50,
+      "title": "Київрада розгляне безоплатний проїзд у громадському транспорті за держпрограмою",
+      "url": "https://t.me/KyivCityOfficial/23675"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 17,
+      "kyiv": 18,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 14,
+      "kyiv_utility": 15,
       "ua_business": 2,
       "ua_laws": 4
     },
-    "kyiv_share": 0.7391,
-    "total_36h": 23,
-    "ukraine_share": 0.2609,
+    "kyiv_share": 0.75,
+    "total_36h": 24,
+    "ukraine_share": 0.25,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
-    "KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
     "KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
     "KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
@@ -341,6 +352,7 @@
     "KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
+    "KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
@@ -358,7 +370,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
     "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
-    "https://t.me/KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
     "https://t.me/KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "https://t.me/KyivCityOfficial/23595": "2026-12-14T14:27:25Z",
     "https://t.me/KyivCityOfficial/23596": "2026-12-14T14:27:14Z",
@@ -382,6 +393,7 @@
     "https://t.me/KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "https://t.me/KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "https://t.me/KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
+    "https://t.me/KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
     "https://t.me/suspilnenews": "2026-12-17T05:29:05Z",
     "https://t.me/suspilnenews/81006": "2026-12-14T19:13:13Z",
     "https://t.me/suspilnenews/81009": "2026-12-14T19:13:13Z",
