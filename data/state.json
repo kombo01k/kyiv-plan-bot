@@ -22,18 +22,6 @@
   "last_post_at": "2026-12-17T19:32:48Z",
   "published_36h": [
     {
-      "id": "KyivCityOfficial/23645",
-      "photo_source": "source_url",
-      "published_at": "2026-12-16T08:44:11Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "16 грудня 2026 року в Києві триває протиожеледна обробка й прибирання снігу: 2 792 двірники, 89 одиниць техніки «Київавтодору», 422 дорожники в 59 бригадах, 262 «зеленбудівці», 107 працівників КП «Плесо», 69 інспекторів.",
-      "telegram_message_id": 30,
-      "title": "Сніг у Києві: 2 792 фахівці керуючих компаній, 89 машин і 422 дорожники на розчищенні",
-      "url": "https://t.me/KyivCityOfficial/23645"
-    },
-    {
       "id": "KyivCityOfficial/23643",
       "photo_source": "generated",
       "published_at": "2026-12-16T09:41:07Z",
@@ -384,23 +372,22 @@
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 20,
+      "kyiv": 19,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 17,
+      "kyiv_utility": 16,
       "ua_business": 3,
       "ua_laws": 7
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 30,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6552,
+    "total_36h": 29,
+    "ukraine_share": 0.3448,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
@@ -447,7 +434,6 @@
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
-    "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "https://t.me/KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
     "https://t.me/KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
