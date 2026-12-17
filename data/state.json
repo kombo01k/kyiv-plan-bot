@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T10:30:26Z",
+  "last_post_at": "2026-12-17T11:12:45Z",
   "published_36h": [
     {
       "id": "digest:2026-12-16:morning_0655",
@@ -308,22 +308,34 @@
       "telegram_message_id": 50,
       "title": "Київрада розгляне безоплатний проїзд у громадському транспорті за держпрограмою",
       "url": "https://t.me/KyivCityOfficial/23675"
+    },
+    {
+      "id": "KyivCityOfficial/23674",
+      "photo_source": "generated",
+      "published_at": "2026-12-17T11:12:45Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Проєкт бюджету Києва на 2027 рік: доходи понад 133 млрд грн (+27 млрд до стартового 2026-го), видатки майже 131 млрд, резервний фонд 1,47 млрд, капітальні видатки 24,7 млрд.",
+      "telegram_message_id": 51,
+      "title": "Бюджет Києва–2027: доходи понад 133 млрд грн, резервний фонд — 1,47 млрд",
+      "url": "https://t.me/KyivCityOfficial/23674"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 18,
+      "kyiv": 19,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 15,
+      "kyiv_utility": 16,
       "ua_business": 2,
       "ua_laws": 4
     },
-    "kyiv_share": 0.75,
-    "total_36h": 24,
-    "ukraine_share": 0.25,
+    "kyiv_share": 0.76,
+    "total_36h": 25,
+    "ukraine_share": 0.24,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -352,6 +364,7 @@
     "KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
+    "KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
     "KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
@@ -393,6 +406,7 @@
     "https://t.me/KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "https://t.me/KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "https://t.me/KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
+    "https://t.me/KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
     "https://t.me/KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
     "https://t.me/suspilnenews": "2026-12-17T05:29:05Z",
     "https://t.me/suspilnenews/81006": "2026-12-14T19:13:13Z",
