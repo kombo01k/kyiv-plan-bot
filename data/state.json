@@ -22,18 +22,6 @@
   "last_post_at": "2026-12-17T19:32:48Z",
   "published_36h": [
     {
-      "id": "KyivCityOfficial/23643",
-      "photo_source": "generated",
-      "published_at": "2026-12-16T09:41:07Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "16 грудня о 02:07 у Києві оголошено ракетну загрозу; заклик негайно пройти в укриття.",
-      "telegram_message_id": 31,
-      "title": "Ракетна загроза в Києві: негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23643"
-    },
-    {
       "id": "KyivCityOfficial/23654",
       "photo_source": "generated",
       "published_at": "2026-12-16T10:38:05Z",
@@ -372,18 +360,18 @@
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
+      "kyiv": 18,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 16,
+      "kyiv_utility": 15,
       "ua_business": 3,
       "ua_laws": 7
     },
-    "kyiv_share": 0.6552,
-    "total_36h": 29,
-    "ukraine_share": 0.3448,
+    "kyiv_share": 0.6429,
+    "total_36h": 28,
+    "ukraine_share": 0.3571,
     "window_hours": 36
   },
   "schema_version": 1,
