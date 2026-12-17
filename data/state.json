@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T07:47:54Z",
+  "last_post_at": "2026-12-17T08:39:32Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy",
@@ -284,28 +284,38 @@
       "telegram_message_id": 47,
       "title": "9:00 — загальнонаціональна хвилина мовчання",
       "url": "https://t.me/KyivCityOfficial/23671"
+    },
+    {
+      "id": "KyivCityOfficial/23669",
+      "photo_source": "generated",
+      "published_at": "2026-12-17T08:39:32Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "17 грудня о 02:04 у Києві оголошено ракетну загрозу; заклик негайно пройти в укриття.",
+      "telegram_message_id": 48,
+      "title": "Ракетна загроза в Києві: негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23669"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 16,
+      "kyiv": 17,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 1,
       "ua_laws": 5
     },
-    "kyiv_share": 0.7273,
-    "total_36h": 22,
-    "ukraine_share": 0.2727,
+    "kyiv_share": 0.7391,
+    "total_36h": 23,
+    "ukraine_share": 0.2609,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
-    "KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
     "KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
@@ -328,6 +338,7 @@
     "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
+    "KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
@@ -345,8 +356,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
-    "https://t.me/KyivCityOfficial/23583": "2026-12-14T07:52:22Z",
-    "https://t.me/KyivCityOfficial/23591": "2026-12-14T07:52:11Z",
     "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "https://t.me/KyivCityOfficial/23593": "2026-12-14T10:15:14Z",
     "https://t.me/KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
@@ -369,6 +378,7 @@
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
+    "https://t.me/KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "https://t.me/KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "https://t.me/KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
     "https://t.me/suspilnenews": "2026-12-17T05:29:05Z",
