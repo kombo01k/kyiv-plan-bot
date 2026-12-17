@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T15:10:20Z",
+  "last_post_at": "2026-12-17T16:01:58Z",
   "published_36h": [
     {
       "id": "digest:2026-12-16:morning_0655",
@@ -368,22 +368,34 @@
       "telegram_message_id": 55,
       "title": "З 18 грудня проїзд між Києвом та Броварами і Бучею буде безоплатним",
       "url": "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi",
+      "photo_source": "source_url",
+      "published_at": "2026-12-17T16:01:58Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "У Раді зареєстровано законопроєкт про безоплатну передачу землі під багатоповерхівками співвласникам із забороною продажу.",
+      "telegram_message_id": 56,
+      "title": "Землю під багатоповерхівками хочуть передати мешканцям безоплатно, але без права продажу",
+      "url": "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 22,
-      "ukraine": 7
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 19,
       "ua_business": 3,
-      "ua_laws": 4
+      "ua_laws": 5
     },
-    "kyiv_share": 0.7586,
-    "total_36h": 29,
-    "ukraine_share": 0.2414,
+    "kyiv_share": 0.7333,
+    "total_36h": 30,
+    "ukraine_share": 0.2667,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -433,6 +445,7 @@
     "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
+    "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://t.me/KyivCityOfficial/23592": "2026-12-14T20:46:40Z",
     "https://t.me/KyivCityOfficial/23594": "2026-12-14T17:57:09Z",
     "https://t.me/KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
