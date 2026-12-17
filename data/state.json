@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -19,20 +19,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T05:29:05Z",
+  "last_post_at": "2026-12-17T06:37:05Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23629",
-      "photo_source": "generated",
-      "published_at": "2026-12-15T17:53:42Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "З 16 грудня 2026 року в Києві відновлюють тролейбуси №37 і 37-А на постійних маршрутах, тимчасовий автобус №37-Д закривають.",
-      "telegram_message_id": 25,
-      "title": "З 16 грудня тролейбуси №37 і 37-А повертаються на постійні маршрути",
-      "url": "https://t.me/KyivCityOfficial/23629"
-    },
     {
       "id": "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy",
       "photo_source": "source_url",
@@ -272,6 +260,18 @@
       "telegram_message_id": 45,
       "title": "Ранковий дайджест Києва — головне",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/23670",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-17T06:37:05Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "17 грудня о 02:13 у Києві скасовано повітряну тривогу, оголошену о 01:43; загроза тривала 30 хвилин.",
+      "telegram_message_id": 46,
+      "title": "Відбій повітряної тривоги в Києві",
+      "url": "https://t.me/KyivCityOfficial/23670"
     }
   ],
   "quota_stats": {
@@ -316,6 +316,7 @@
     "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
+    "KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "digest:2026-12-14:evening_2100": "2026-12-14T19:13:13Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
@@ -355,6 +356,7 @@
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
+    "https://t.me/KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "https://t.me/suspilnenews": "2026-12-17T05:29:05Z",
     "https://t.me/suspilnenews/81006": "2026-12-14T19:13:13Z",
     "https://t.me/suspilnenews/81009": "2026-12-14T19:13:13Z",
