@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-17T13:28:46Z",
+  "last_post_at": "2026-12-17T14:19:50Z",
   "published_36h": [
     {
       "id": "digest:2026-12-16:morning_0655",
@@ -344,22 +344,34 @@
       "telegram_message_id": 53,
       "title": "Туман у Києві 18 грудня: видимість 200–500 м, ожеледиця на дорогах",
       "url": "https://t.me/KyivCityOfficial/23676"
+    },
+    {
+      "id": "KyivCityOfficial/23667",
+      "photo_source": "generated",
+      "published_at": "2026-12-17T14:19:50Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "17 грудня о 02:04 у Києві оголошено ракетну загрозу; заклик негайно пройти в укриття.",
+      "telegram_message_id": 54,
+      "title": "Ракетна загроза в Києві: негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23667"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 21,
+      "kyiv": 22,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 18,
+      "kyiv_utility": 19,
       "ua_business": 2,
       "ua_laws": 4
     },
-    "kyiv_share": 0.7778,
-    "total_36h": 27,
-    "ukraine_share": 0.2222,
+    "kyiv_share": 0.7857,
+    "total_36h": 28,
+    "ukraine_share": 0.2143,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -384,9 +396,12 @@
     "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
+    "KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
+    "KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
     "KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
+    "KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
     "KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
     "KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
@@ -427,9 +442,12 @@
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
+    "https://t.me/KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
+    "https://t.me/KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
     "https://t.me/KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
     "https://t.me/KyivCityOfficial/23670": "2026-12-17T06:37:05Z",
     "https://t.me/KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
+    "https://t.me/KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
     "https://t.me/KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "https://t.me/KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
     "https://t.me/KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
