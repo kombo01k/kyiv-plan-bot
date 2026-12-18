@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T17:25:48Z",
+  "last_post_at": "2026-12-18T17:56:02Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-17:morning_0655",
-      "photo_source": "source_url",
-      "published_at": "2026-12-17T05:29:05Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "ЄС: розблоковано кластери; Данія: 655 млн євро на ППО; центри супроводу військових з 2027",
-      "telegram_message_id": 45,
-      "title": "Ранковий дайджест Києва — головне",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "KyivCityOfficial/23670",
       "photo_source": "pillow_fallback",
@@ -372,6 +360,18 @@
       "telegram_message_id": 73,
       "title": "Київ: 20–22 грудня обмежать рух Деміївською площею, тролейбус №42 змінить маршрут",
       "url": "https://t.me/KyivCityOfficial/23700"
+    },
+    {
+      "id": "KyivCityOfficial/23695",
+      "photo_source": "generated",
+      "published_at": "2026-12-18T17:56:02Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "У Києві почали монтаж другого з 22 литовських укриттів на проспекті Глушкова; до кінця року встановлять 5, ще 5 мобільних уже є.",
+      "telegram_message_id": 74,
+      "title": "У Києві встановлюють друге укриття від Литви: на проспекті Глушкова",
+      "url": "https://t.me/KyivCityOfficial/23695"
     }
   ],
   "quota_stats": {
@@ -380,8 +380,8 @@
       "ukraine": 9
     },
     "by_rubric": {
-      "kyiv_digest": 3,
-      "kyiv_utility": 17,
+      "kyiv_digest": 2,
+      "kyiv_utility": 18,
       "ua_business": 3,
       "ua_laws": 6
     },
@@ -392,7 +392,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
     "KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
     "KyivCityOfficial/23644": "2026-12-16T06:10:12Z",
     "KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
@@ -422,6 +421,7 @@
     "KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
     "KyivCityOfficial/23693": "2026-12-18T13:24:25Z",
+    "KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
     "KyivCityOfficial/23696": "2026-12-18T15:59:53Z",
     "KyivCityOfficial/23697": "2026-12-18T15:07:12Z",
     "KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
@@ -447,7 +447,6 @@
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
-    "https://t.me/KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
     "https://t.me/KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
     "https://t.me/KyivCityOfficial/23644": "2026-12-16T06:10:12Z",
     "https://t.me/KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
@@ -477,6 +476,7 @@
     "https://t.me/KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "https://t.me/KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
     "https://t.me/KyivCityOfficial/23693": "2026-12-18T13:24:25Z",
+    "https://t.me/KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
     "https://t.me/KyivCityOfficial/23696": "2026-12-18T15:59:53Z",
     "https://t.me/KyivCityOfficial/23697": "2026-12-18T15:07:12Z",
     "https://t.me/KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
