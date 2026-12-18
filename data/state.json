@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T17:56:02Z",
+  "last_post_at": "2026-12-18T18:30:25Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23670",
@@ -372,22 +372,34 @@
       "telegram_message_id": 74,
       "title": "У Києві встановлюють друге укриття від Литви: на проспекті Глушкова",
       "url": "https://t.me/KyivCityOfficial/23695"
+    },
+    {
+      "id": "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul",
+      "photo_source": "source_url",
+      "published_at": "2026-12-18T18:30:25Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Чергування у вихідні дозволені лише у виняткових випадках, не частіше разу на місяць, з відгулом протягом 10 днів.",
+      "telegram_message_id": 75,
+      "title": "Чергування у вихідні: не частіше разу на місяць і відгул протягом 10 днів",
+      "url": "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 20,
-      "ukraine": 9
+      "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 18,
       "ua_business": 3,
-      "ua_laws": 6
+      "ua_laws": 7
     },
-    "kyiv_share": 0.6897,
-    "total_36h": 29,
-    "ukraine_share": 0.3103,
+    "kyiv_share": 0.6667,
+    "total_36h": 30,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -437,6 +449,7 @@
     "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/": "2026-12-17T15:10:20Z",
     "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/": "2026-12-16T17:09:32Z",
     "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu": "2026-12-17T18:32:27Z",
+    "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
     "https://sud.ua/uk/news/publication/380709-serhii-koretskyi-ta-mykola-kalashnyk-ne-reahuiut-na-skarhy-biznesu-shchodo-shlahbaumu-v-mininfrastrukturi": "2026-12-18T08:38:45Z",
     "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy": "2026-12-15T20:41:40Z",
     "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky": "2026-12-16T20:34:59Z",
