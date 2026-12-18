@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T08:38:45Z",
+  "last_post_at": "2026-12-18T09:35:01Z",
   "published_36h": [
     {
       "id": "digest:2026-12-17:morning_0655",
@@ -252,22 +252,34 @@
       "telegram_message_id": 63,
       "title": "Бізнес скаржиться на «шлагбаум» у Мінінфраструктури: Корецький і Калашник не реагують",
       "url": "https://sud.ua/uk/news/publication/380709-serhii-koretskyi-ta-mykola-kalashnyk-ne-reahuiut-na-skarhy-biznesu-shchodo-shlahbaumu-v-mininfrastrukturi"
+    },
+    {
+      "id": "KyivCityOfficial/23684",
+      "photo_source": "generated",
+      "published_at": "2026-12-18T09:35:01Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "18 грудня о 06:18 у Києві скасовано повітряну тривогу, оголошену о 05:44 як дронову небезпеку; загроза тривала 34 хвилини.",
+      "telegram_message_id": 64,
+      "title": "Київ: відбій повітряної тривоги",
+      "url": "https://t.me/KyivCityOfficial/23684"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 13,
+      "kyiv": 14,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 10,
+      "kyiv_utility": 11,
       "ua_business": 2,
       "ua_laws": 4
     },
-    "kyiv_share": 0.6842,
-    "total_36h": 19,
-    "ukraine_share": 0.3158,
+    "kyiv_share": 0.7,
+    "total_36h": 20,
+    "ukraine_share": 0.3,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -300,6 +312,7 @@
     "KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
     "KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
     "KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
+    "KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
@@ -307,9 +320,7 @@
     "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
     "https://epravda.com.ua/biznes/kijivstar-ta-bf-spilnota-sternenka-peredali-obladnannya-na-100-mln-grn-dlya-zahistu-neba-828800/": "2026-12-17T09:36:24Z",
     "https://epravda.com.ua/biznes/nadhodzhennya-podatku-na-dohodi-fizosib-zrosli-na-19-828736/": "2026-12-15T14:49:37Z",
-    "https://epravda.com.ua/biznes/pereplata-dvoh-milyoniv-za-svitlofori-posadovcyu-vruchili-pidozru-828707/": "2026-12-15T09:33:11Z",
     "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/": "2026-12-17T15:10:20Z",
-    "https://epravda.com.ua/energetika/rosiya-atakuvala-energetiku-pidpriyemstva-ta-porti-ukrajini-15-grudnya-828705/": "2026-12-15T09:33:05Z",
     "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/": "2026-12-16T17:09:32Z",
     "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu": "2026-12-17T18:32:27Z",
     "https://sud.ua/uk/news/publication/380709-serhii-koretskyi-ta-mykola-kalashnyk-ne-reahuiut-na-skarhy-biznesu-shchodo-shlahbaumu-v-mininfrastrukturi": "2026-12-18T08:38:45Z",
@@ -349,6 +360,7 @@
     "https://t.me/KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
     "https://t.me/KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
     "https://t.me/KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
+    "https://t.me/KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "https://t.me/suspilnenews": "2026-12-18T05:26:33Z",
     "https://t.me/suspilnenews/81094": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81100": "2026-12-16T05:30:00Z",
