@@ -26,18 +26,6 @@
   "last_post_at": "2026-12-18T21:00:01Z",
   "published_36h": [
     {
-      "id": "https://epravda.com.ua/biznes/kijivstar-ta-bf-spilnota-sternenka-peredali-obladnannya-na-100-mln-grn-dlya-zahistu-neba-828800/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-17T09:36:24Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "Київстар і БФ «Спільнота Стерненка» за 12 днів зібрали 100 млн грн і закупили 1171 дрон-перехоплювач для 26 підрозділів ЗСУ, НГУ, ДПСУ, СБУ та ГУР.",
-      "telegram_message_id": 49,
-      "title": "Київстар і фонд Стерненка передали 1171 дрон-перехоплювач на 100 млн грн",
-      "url": "https://epravda.com.ua/biznes/kijivstar-ta-bf-spilnota-sternenka-peredali-obladnannya-na-100-mln-grn-dlya-zahistu-neba-828800/"
-    },
-    {
       "id": "KyivCityOfficial/23675",
       "photo_source": "pillow_fallback",
       "published_at": "2026-12-17T10:30:26Z",
@@ -377,17 +365,17 @@
   "quota_stats": {
     "by_region": {
       "kyiv": 19,
-      "ukraine": 10
+      "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 16,
-      "ua_business": 3,
+      "ua_business": 2,
       "ua_laws": 7
     },
-    "kyiv_share": 0.6552,
-    "total_36h": 29,
-    "ukraine_share": 0.3448,
+    "kyiv_share": 0.6786,
+    "total_36h": 28,
+    "ukraine_share": 0.3214,
     "window_hours": 36
   },
   "schema_version": 1,
