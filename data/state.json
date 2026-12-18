@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T12:02:52Z",
+  "last_post_at": "2026-12-18T13:24:25Z",
   "published_36h": [
     {
       "id": "digest:2026-12-17:morning_0655",
@@ -300,28 +300,39 @@
       "telegram_message_id": 67,
       "title": "Київ передав 19-му армійському корпусу ще 4 000 БпЛА: від початку 2026 року — майже 92 000",
       "url": "https://t.me/KyivCityOfficial/23690"
+    },
+    {
+      "id": "KyivCityOfficial/23693",
+      "photo_source": "generated",
+      "published_at": "2026-12-18T13:24:25Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Кличко анонсував зміни в роботі громадського транспорту Києва з 21 грудня, розгортання мобільних укриттів і додаткову підтримку медиків.",
+      "telegram_message_id": 68,
+      "title": "Кличко розповів про роботу транспорту Києва з наступного понеділка та мобільні укриття",
+      "url": "https://t.me/KyivCityOfficial/23693"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 16,
+      "kyiv": 17,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 2,
       "ua_laws": 5
     },
-    "kyiv_share": 0.6957,
-    "total_36h": 23,
-    "ukraine_share": 0.3043,
+    "kyiv_share": 0.7083,
+    "total_36h": 24,
+    "ukraine_share": 0.2917,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
-    "KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
     "KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
     "KyivCityOfficial/23644": "2026-12-16T06:10:12Z",
@@ -351,6 +362,7 @@
     "KyivCityOfficial/23683": "2026-12-18T10:31:10Z",
     "KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
+    "KyivCityOfficial/23693": "2026-12-18T13:24:25Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
@@ -371,7 +383,6 @@
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
     "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
-    "https://t.me/KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "https://t.me/KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
     "https://t.me/KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
     "https://t.me/KyivCityOfficial/23644": "2026-12-16T06:10:12Z",
@@ -401,6 +412,7 @@
     "https://t.me/KyivCityOfficial/23683": "2026-12-18T10:31:10Z",
     "https://t.me/KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "https://t.me/KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
+    "https://t.me/KyivCityOfficial/23693": "2026-12-18T13:24:25Z",
     "https://t.me/suspilnenews": "2026-12-18T05:26:33Z",
     "https://t.me/suspilnenews/81094": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81100": "2026-12-16T05:30:00Z",
