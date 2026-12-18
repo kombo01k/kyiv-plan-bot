@@ -22,90 +22,6 @@
   "last_post_at": "2026-12-17T19:32:48Z",
   "published_36h": [
     {
-      "id": "KyivCityOfficial/23654",
-      "photo_source": "generated",
-      "published_at": "2026-12-16T10:38:05Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "16 грудня о 10:19 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
-      "telegram_message_id": 32,
-      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23654"
-    },
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia",
-      "photo_source": "source_url",
-      "published_at": "2026-12-16T11:33:41Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Хмельницький апеляційний суд 16 грудня дозволив братові-військовому стати опікуном недієздатної сестри, врахувавши висновок органу опіки та відсутність інших кандидатів.",
-      "telegram_message_id": 33,
-      "title": "Апеляція дозволила братові-військовому стати опікуном недієздатної сестри",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia"
-    },
-    {
-      "id": "KyivCityOfficial/23656",
-      "photo_source": "source_url",
-      "published_at": "2026-12-16T12:36:39Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Кличко зустрівся з Американською торговельною палатою: Київ пропонує бізнесу компенсації за кредитами, знижки на оренду та податкові послаблення.",
-      "telegram_message_id": 34,
-      "title": "Київ пропонує бізнесу компенсації за кредитами, знижки на оренду та податкові послаблення",
-      "url": "https://t.me/KyivCityOfficial/23656"
-    },
-    {
-      "id": "KyivCityOfficial/23655",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-16T13:44:12Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "16 грудня о 10:54 у Києві скасовано повітряну тривогу, оголошену о 10:19; загроза тривала 35 хвилин.",
-      "telegram_message_id": 35,
-      "title": "Відбій повітряної тривоги в Києві",
-      "url": "https://t.me/KyivCityOfficial/23655"
-    },
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu",
-      "photo_source": "source_url",
-      "published_at": "2026-12-16T14:39:44Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд відмовив у скасуванні призову: ВЛК зафіксувала лише викривлення носової перегородки, попри скарги на ваду серця та гіпертонію.",
-      "telegram_message_id": 36,
-      "title": "Суд залишив чинним призов: ВЛК вказала лише викривлення перегородки носа",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu"
-    },
-    {
-      "id": "KyivCityOfficial/23665",
-      "photo_source": "generated",
-      "published_at": "2026-12-16T15:30:14Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "16 грудня о 10:54 у Києві скасовано повітряну тривогу, оголошену о 10:19; загроза тривала 35 хвилин.",
-      "telegram_message_id": 37,
-      "title": "Відбій повітряної тривоги в Києві",
-      "url": "https://t.me/KyivCityOfficial/23665"
-    },
-    {
-      "id": "KyivCityOfficial/23664",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-16T16:08:48Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "16 грудня о 13:50 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
-      "telegram_message_id": 38,
-      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23664"
-    },
-    {
       "id": "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/",
       "photo_source": "source_url",
       "published_at": "2026-12-16T17:09:32Z",
@@ -360,18 +276,18 @@
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 18,
-      "ukraine": 10
+      "kyiv": 13,
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 15,
+      "kyiv_utility": 10,
       "ua_business": 3,
-      "ua_laws": 7
+      "ua_laws": 5
     },
-    "kyiv_share": 0.6429,
-    "total_36h": 28,
-    "ukraine_share": 0.3571,
+    "kyiv_share": 0.619,
+    "total_36h": 21,
+    "ukraine_share": 0.381,
     "window_hours": 36
   },
   "schema_version": 1,
