@@ -23,32 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T19:19:52Z",
+  "last_post_at": "2026-12-18T21:00:01Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23671",
-      "photo_source": "generated",
-      "published_at": "2026-12-17T07:47:54Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "17 грудня о 9:00 — загальнонаціональна хвилина мовчання в пам’ять про загиблих у війні.",
-      "telegram_message_id": 47,
-      "title": "9:00 — загальнонаціональна хвилина мовчання",
-      "url": "https://t.me/KyivCityOfficial/23671"
-    },
-    {
-      "id": "KyivCityOfficial/23669",
-      "photo_source": "generated",
-      "published_at": "2026-12-17T08:39:32Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "17 грудня о 02:04 у Києві оголошено ракетну загрозу; заклик негайно пройти в укриття.",
-      "telegram_message_id": 48,
-      "title": "Ракетна загроза в Києві: негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23669"
-    },
     {
       "id": "https://epravda.com.ua/biznes/kijivstar-ta-bf-spilnota-sternenka-peredali-obladnannya-na-100-mln-grn-dlya-zahistu-neba-828800/",
       "photo_source": "source_url",
@@ -384,22 +360,34 @@
       "telegram_message_id": 76,
       "title": "Вечірній дайджест Києва — головне на 18 грудня",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/23702",
+      "photo_source": "generated",
+      "published_at": "2026-12-18T21:00:01Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Київводоканал локалізував пошкодження водопроводу 400 мм на вул. Івана Дзюби; тривають роботи та прочищення зливостоків на вул. Олександра Махова.",
+      "telegram_message_id": 78,
+      "title": "Київводоканал локалізував пошкодження водопроводу 400 мм на вул. Івана Дзюби",
+      "url": "https://t.me/KyivCityOfficial/23702"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 20,
+      "kyiv": 19,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 17,
+      "kyiv_utility": 16,
       "ua_business": 3,
       "ua_laws": 7
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 30,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6552,
+    "total_36h": 29,
+    "ukraine_share": 0.3448,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -439,6 +427,7 @@
     "KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
     "KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
     "KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
+    "KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
@@ -452,7 +441,6 @@
     "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu": "2026-12-17T18:32:27Z",
     "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
     "https://sud.ua/uk/news/publication/380709-serhii-koretskyi-ta-mykola-kalashnyk-ne-reahuiut-na-skarhy-biznesu-shchodo-shlahbaumu-v-mininfrastrukturi": "2026-12-18T08:38:45Z",
-    "https://sud.ua/uk/news/sport/380391-zirku-nfl-cherez-sud-poprosyly-dovesty-skilky-chasu-vin-provodyt-zi-svoimy-desiatma-ditmy": "2026-12-15T20:41:40Z",
     "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky": "2026-12-16T20:34:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia": "2026-12-16T11:33:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
@@ -496,6 +484,7 @@
     "https://t.me/KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
     "https://t.me/KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
     "https://t.me/KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
+    "https://t.me/KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81094": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81100": "2026-12-16T05:30:00Z",
