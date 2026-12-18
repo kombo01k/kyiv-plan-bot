@@ -23,32 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T06:10:17Z",
+  "last_post_at": "2026-12-18T07:36:24Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23663",
-      "photo_source": "source_url",
-      "published_at": "2026-12-16T18:30:53Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "16–17 грудня в Києві туман із видимістю 200–500 м та ожеледиця, I рівень небезпечності (жовтий).",
-      "telegram_message_id": 41,
-      "title": "Туман і ожеледиця в Києві до 17 грудня: видимість 200–500 м",
-      "url": "https://t.me/KyivCityOfficial/23663"
-    },
-    {
-      "id": "digest:2026-12-16:evening_2100",
-      "photo_source": "source_url",
-      "published_at": "2026-12-16T19:28:46Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Брюссель: переговори Зеленського; Естонія: 4,5 млн євро на залізницю; обмін полоненими: 1002 повернулися",
-      "telegram_message_id": 42,
-      "title": "Вечірній дайджест Києва — головне на 16.12",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy",
       "photo_source": "source_url",
@@ -276,28 +252,38 @@
       "telegram_message_id": 61,
       "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23680"
+    },
+    {
+      "id": "KyivCityOfficial/23681",
+      "photo_source": "generated",
+      "published_at": "2026-12-18T07:36:24Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "18 грудня о 06:18 у Києві скасовано повітряну тривогу, оголошену о 05:44 як дронову небезпеку; загроза тривала 34 хвилини.",
+      "telegram_message_id": 62,
+      "title": "Київ: відбій повітряної тривоги",
+      "url": "https://t.me/KyivCityOfficial/23681"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
+      "kyiv": 13,
       "ukraine": 7
     },
     "by_rubric": {
-      "kyiv_digest": 4,
+      "kyiv_digest": 3,
       "kyiv_utility": 10,
       "ua_business": 2,
       "ua_laws": 5
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 21,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.65,
+    "total_36h": 20,
+    "ukraine_share": 0.35,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
-    "KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
@@ -324,6 +310,8 @@
     "KyivCityOfficial/23676": "2026-12-17T13:28:46Z",
     "KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
+    "KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
+    "KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
@@ -344,8 +332,6 @@
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
-    "https://t.me/KyivCityOfficial/23598": "2026-12-15T07:12:19Z",
-    "https://t.me/KyivCityOfficial/23608": "2026-12-15T07:12:10Z",
     "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "https://t.me/KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "https://t.me/KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
@@ -372,6 +358,8 @@
     "https://t.me/KyivCityOfficial/23676": "2026-12-17T13:28:46Z",
     "https://t.me/KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "https://t.me/KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
+    "https://t.me/KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
+    "https://t.me/KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
     "https://t.me/suspilnenews": "2026-12-18T05:26:33Z",
     "https://t.me/suspilnenews/81094": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81100": "2026-12-16T05:30:00Z",
