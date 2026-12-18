@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T16:31:08Z",
+  "last_post_at": "2026-12-18T17:25:48Z",
   "published_36h": [
     {
       "id": "digest:2026-12-17:morning_0655",
@@ -360,22 +360,34 @@
       "telegram_message_id": 72,
       "title": "Позичила авто побратимам зниклого чоловіка — отримала 4 штрафи за швидкість",
       "url": "https://sud.ua/uk/news/sudova-praktyka/380741-zhinka-pozychyla-avtomobil-pobratymam-znykloho-bezvisty-cholovika-otrymala-chotyry-shtrafy-za-perevyshchennia-shvydkosti"
+    },
+    {
+      "id": "KyivCityOfficial/23700",
+      "photo_source": "generated",
+      "published_at": "2026-12-18T17:25:48Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "20–22 грудня обмеження руху на Деміївській площі та зміна маршруту тролейбуса №42; на вихідних — зміни для автобусів і тролейбуса №34 через ярмарки.",
+      "telegram_message_id": 73,
+      "title": "Київ: 20–22 грудня обмежать рух Деміївською площею, тролейбус №42 змінить маршрут",
+      "url": "https://t.me/KyivCityOfficial/23700"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
+      "kyiv": 20,
       "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 16,
+      "kyiv_utility": 17,
       "ua_business": 3,
       "ua_laws": 6
     },
-    "kyiv_share": 0.6786,
-    "total_36h": 28,
-    "ukraine_share": 0.3214,
+    "kyiv_share": 0.6897,
+    "total_36h": 29,
+    "ukraine_share": 0.3103,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -414,6 +426,7 @@
     "KyivCityOfficial/23697": "2026-12-18T15:07:12Z",
     "KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
     "KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
+    "KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
@@ -468,6 +481,7 @@
     "https://t.me/KyivCityOfficial/23697": "2026-12-18T15:07:12Z",
     "https://t.me/KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
     "https://t.me/KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
+    "https://t.me/KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
     "https://t.me/suspilnenews": "2026-12-18T05:26:33Z",
     "https://t.me/suspilnenews/81094": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81100": "2026-12-16T05:30:00Z",
