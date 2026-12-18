@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T11:26:30Z",
+  "last_post_at": "2026-12-18T12:02:52Z",
   "published_36h": [
     {
       "id": "digest:2026-12-17:morning_0655",
@@ -288,22 +288,34 @@
       "telegram_message_id": 66,
       "title": "Київрада звернулася до уряду та МОЗ через призупинення атестації медиків",
       "url": "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz"
+    },
+    {
+      "id": "KyivCityOfficial/23690",
+      "photo_source": "source_url",
+      "published_at": "2026-12-18T12:02:52Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Київ передав 19-му армійському корпусу 4 000 БпЛА; від початку року — майже 92 000 дронів, у бюджеті-2026 на оборону 6 млрд грн.",
+      "telegram_message_id": 67,
+      "title": "Київ передав 19-му армійському корпусу ще 4 000 БпЛА: від початку 2026 року — майже 92 000",
+      "url": "https://t.me/KyivCityOfficial/23690"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
+      "kyiv": 16,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 12,
+      "kyiv_utility": 13,
       "ua_business": 2,
       "ua_laws": 5
     },
-    "kyiv_share": 0.6818,
-    "total_36h": 22,
-    "ukraine_share": 0.3182,
+    "kyiv_share": 0.6957,
+    "total_36h": 23,
+    "ukraine_share": 0.3043,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -338,6 +350,7 @@
     "KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
     "KyivCityOfficial/23683": "2026-12-18T10:31:10Z",
     "KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
+    "KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
@@ -354,7 +367,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia": "2026-12-16T11:33:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
-    "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
@@ -388,6 +400,7 @@
     "https://t.me/KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
     "https://t.me/KyivCityOfficial/23683": "2026-12-18T10:31:10Z",
     "https://t.me/KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
+    "https://t.me/KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
     "https://t.me/suspilnenews": "2026-12-18T05:26:33Z",
     "https://t.me/suspilnenews/81094": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81100": "2026-12-16T05:30:00Z",
