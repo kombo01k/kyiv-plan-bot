@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T15:07:12Z",
+  "last_post_at": "2026-12-18T15:59:53Z",
   "published_36h": [
     {
       "id": "digest:2026-12-17:morning_0655",
@@ -336,22 +336,34 @@
       "telegram_message_id": 70,
       "title": "Туман у Києві 19 грудня: видимість 200–500 м, I рівень небезпеки",
       "url": "https://t.me/KyivCityOfficial/23697"
+    },
+    {
+      "id": "KyivCityOfficial/23696",
+      "photo_source": "generated",
+      "published_at": "2026-12-18T15:59:53Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "18 грудня о 06:18 у Києві скасовано повітряну тривогу, оголошену о 05:44 як дронову небезпеку; загроза тривала 34 хвилини.",
+      "telegram_message_id": 71,
+      "title": "Київ: відбій повітряної тривоги",
+      "url": "https://t.me/KyivCityOfficial/23696"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 18,
+      "kyiv": 19,
       "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 15,
+      "kyiv_utility": 16,
       "ua_business": 3,
       "ua_laws": 5
     },
-    "kyiv_share": 0.6923,
-    "total_36h": 26,
-    "ukraine_share": 0.3077,
+    "kyiv_share": 0.7037,
+    "total_36h": 27,
+    "ukraine_share": 0.2963,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -387,6 +399,7 @@
     "KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
     "KyivCityOfficial/23693": "2026-12-18T13:24:25Z",
+    "KyivCityOfficial/23696": "2026-12-18T15:59:53Z",
     "KyivCityOfficial/23697": "2026-12-18T15:07:12Z",
     "KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
     "KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
@@ -440,6 +453,7 @@
     "https://t.me/KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "https://t.me/KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
     "https://t.me/KyivCityOfficial/23693": "2026-12-18T13:24:25Z",
+    "https://t.me/KyivCityOfficial/23696": "2026-12-18T15:59:53Z",
     "https://t.me/KyivCityOfficial/23697": "2026-12-18T15:07:12Z",
     "https://t.me/KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
     "https://t.me/KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
