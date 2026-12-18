@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T10:31:10Z",
+  "last_post_at": "2026-12-18T11:26:30Z",
   "published_36h": [
     {
       "id": "digest:2026-12-17:morning_0655",
@@ -276,22 +276,34 @@
       "telegram_message_id": 65,
       "title": "Київ: дронова небезпека — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23683"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz",
+      "photo_source": "source_url",
+      "published_at": "2026-12-18T11:26:30Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Київрада звернулася до уряду та МОЗ через призупинену атестацію медиків: без неї неможливо підвищити кваліфікаційну категорію та зарплату.",
+      "telegram_message_id": 66,
+      "title": "Київрада звернулася до уряду та МОЗ через призупинення атестації медиків",
+      "url": "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 6
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 12,
       "ua_business": 2,
-      "ua_laws": 4
+      "ua_laws": 5
     },
-    "kyiv_share": 0.7143,
-    "total_36h": 21,
-    "ukraine_share": 0.2857,
+    "kyiv_share": 0.6818,
+    "total_36h": 22,
+    "ukraine_share": 0.3182,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -345,6 +357,7 @@
     "https://sud.ua/uk/news/ukraine/380413-odna-kvartyra-odna-tvaryna-na-kyivshchyni-miskrada-obmezhyla-zhyteliv-u-kilkosti-domashnikh-uliublentsiv": "2026-12-15T11:27:51Z",
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
+    "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
     "https://t.me/KyivCityOfficial/23610": "2026-12-15T16:26:49Z",
     "https://t.me/KyivCityOfficial/23620": "2026-12-15T12:59:51Z",
     "https://t.me/KyivCityOfficial/23629": "2026-12-15T17:53:42Z",
