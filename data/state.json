@@ -18,25 +18,13 @@
       "morning_0655": true
     },
     "2026-12-18": {
-      "evening_2100": false,
+      "evening_2100": true,
       "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-18T18:30:25Z",
+  "last_post_at": "2026-12-18T19:19:52Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23670",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-17T06:37:05Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "17 грудня о 02:13 у Києві скасовано повітряну тривогу, оголошену о 01:43; загроза тривала 30 хвилин.",
-      "telegram_message_id": 46,
-      "title": "Відбій повітряної тривоги в Києві",
-      "url": "https://t.me/KyivCityOfficial/23670"
-    },
     {
       "id": "KyivCityOfficial/23671",
       "photo_source": "generated",
@@ -384,6 +372,18 @@
       "telegram_message_id": 75,
       "title": "Чергування у вихідні: не частіше разу на місяць і відгул протягом 10 днів",
       "url": "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul"
+    },
+    {
+      "id": "digest:2026-12-18:evening_2100",
+      "photo_source": "source_url",
+      "published_at": "2026-12-18T19:19:52Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Київ: програма «Державні маршрути підтримки»; ЄС: транспортний безвіз на 2 роки; Залужний подав заяву про звільнення з посади посла у Британії.",
+      "telegram_message_id": 76,
+      "title": "Вечірній дайджест Києва — головне на 18 грудня",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
@@ -392,8 +392,8 @@
       "ukraine": 10
     },
     "by_rubric": {
-      "kyiv_digest": 2,
-      "kyiv_utility": 18,
+      "kyiv_digest": 3,
+      "kyiv_utility": 17,
       "ua_business": 3,
       "ua_laws": 7
     },
@@ -443,6 +443,7 @@
     "digest:2026-12-16:morning_0655": "2026-12-16T05:30:00Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
     "digest:2026-12-17:morning_0655": "2026-12-17T05:29:05Z",
+    "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
     "https://epravda.com.ua/biznes/kijivstar-ta-bf-spilnota-sternenka-peredali-obladnannya-na-100-mln-grn-dlya-zahistu-neba-828800/": "2026-12-17T09:36:24Z",
     "https://epravda.com.ua/biznes/prezident-doruchiv-virishiti-pitannya-iz-bezoplatnim-projizdom-u-privatnih-marshrutkah-u-kiyevi-828872/": "2026-12-18T14:15:10Z",
@@ -495,7 +496,7 @@
     "https://t.me/KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
     "https://t.me/KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
     "https://t.me/KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
-    "https://t.me/suspilnenews": "2026-12-18T05:26:33Z",
+    "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81094": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81100": "2026-12-16T05:30:00Z",
     "https://t.me/suspilnenews/81104": "2026-12-16T05:30:00Z",
@@ -555,6 +556,21 @@
     "https://t.me/suspilnenews/81219": "2026-12-18T05:26:33Z",
     "https://t.me/suspilnenews/81220": "2026-12-18T05:26:33Z",
     "https://t.me/suspilnenews/81221": "2026-12-18T05:26:33Z",
+    "https://t.me/suspilnenews/81233": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81234": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81235": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81236": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81237": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81238": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81239": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81240": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81241": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81242": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81243": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81244": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81245": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81246": "2026-12-18T19:19:52Z",
+    "https://t.me/suspilnenews/81247": "2026-12-18T19:19:52Z",
     "suspilnenews/81094": "2026-12-16T05:30:00Z",
     "suspilnenews/81100": "2026-12-16T05:30:00Z",
     "suspilnenews/81104": "2026-12-16T05:30:00Z",
@@ -613,6 +629,21 @@
     "suspilnenews/81218": "2026-12-18T05:26:33Z",
     "suspilnenews/81219": "2026-12-18T05:26:33Z",
     "suspilnenews/81220": "2026-12-18T05:26:33Z",
-    "suspilnenews/81221": "2026-12-18T05:26:33Z"
+    "suspilnenews/81221": "2026-12-18T05:26:33Z",
+    "suspilnenews/81233": "2026-12-18T19:19:52Z",
+    "suspilnenews/81234": "2026-12-18T19:19:52Z",
+    "suspilnenews/81235": "2026-12-18T19:19:52Z",
+    "suspilnenews/81236": "2026-12-18T19:19:52Z",
+    "suspilnenews/81237": "2026-12-18T19:19:52Z",
+    "suspilnenews/81238": "2026-12-18T19:19:52Z",
+    "suspilnenews/81239": "2026-12-18T19:19:52Z",
+    "suspilnenews/81240": "2026-12-18T19:19:52Z",
+    "suspilnenews/81241": "2026-12-18T19:19:52Z",
+    "suspilnenews/81242": "2026-12-18T19:19:52Z",
+    "suspilnenews/81243": "2026-12-18T19:19:52Z",
+    "suspilnenews/81244": "2026-12-18T19:19:52Z",
+    "suspilnenews/81245": "2026-12-18T19:19:52Z",
+    "suspilnenews/81246": "2026-12-18T19:19:52Z",
+    "suspilnenews/81247": "2026-12-18T19:19:52Z"
   }
 }
