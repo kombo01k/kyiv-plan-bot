@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T11:22:51Z",
+  "last_post_at": "2026-12-19T11:55:23Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -360,22 +360,34 @@
       "telegram_message_id": 88,
       "title": "Суд: троє неповнолітніх дітей на утриманні — потенційна підстава для відстрочки незалежно від біологічного батьківства",
       "url": "https://sud.ua/uk/news/sudova-praktyka/380796-cholovik-utrymuvav-trokh-ditei-ale-ttsk-vidmovyv-u-vidstrochtsi-cherez-nevsynovlenu-donku-shcho-vyrishyv-sud"
+    },
+    {
+      "id": "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T11:55:23Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "Індійський орган із захисту прав дітей пропонує обмежити алгоритми соцмереж і ШІ-чат-ботів для неповнолітніх замість повної заборони.",
+      "telegram_message_id": 89,
+      "title": "Індія пропонує обмежити алгоритми соцмереж і ШІ-чат-боти для дітей замість заборони",
+      "url": "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 13
+      "ukraine": 14
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
-      "ua_business": 1,
+      "ua_business": 2,
       "ua_laws": 12
     },
-    "kyiv_share": 0.5357,
-    "total_36h": 28,
-    "ukraine_share": 0.4643,
+    "kyiv_share": 0.5172,
+    "total_36h": 29,
+    "ukraine_share": 0.4828,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -424,12 +436,12 @@
     "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/": "2026-12-17T15:10:20Z",
     "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/": "2026-12-19T07:58:56Z",
     "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/": "2026-12-16T17:09:32Z",
+    "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/": "2026-12-19T11:55:23Z",
     "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu": "2026-12-17T18:32:27Z",
     "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
     "https://sud.ua/uk/news/publication/380709-serhii-koretskyi-ta-mykola-kalashnyk-ne-reahuiut-na-skarhy-biznesu-shchodo-shlahbaumu-v-mininfrastrukturi": "2026-12-18T08:38:45Z",
     "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky": "2026-12-16T20:34:59Z",
     "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener": "2026-12-19T10:56:39Z",
-    "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia": "2026-12-16T11:33:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
     "https://sud.ua/uk/news/sudova-praktyka/380741-zhinka-pozychyla-avtomobil-pobratymam-znykloho-bezvisty-cholovika-otrymala-chotyry-shtrafy-za-perevyshchennia-shvydkosti": "2026-12-18T16:31:08Z",
