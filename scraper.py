@@ -14,7 +14,7 @@ import feedparser
 import httpx
 from bs4 import BeautifulSoup
 
-from state_store import RETENTION_HOURS, parse_iso_utc, to_iso_utc, utc_now
+from state_store import KYIV_TZ, RETENTION_HOURS, parse_iso_utc, to_iso_utc, utc_now
 
 logger = logging.getLogger("kyiv_plan.scraper")
 
@@ -36,6 +36,31 @@ TRACKING_QUERY_PARAMS = {
 }
 
 BG_IMAGE_RE = re.compile(r"background-image\s*:\s*url\(['\"]?(https?://[^'\"\)]+)['\"]?\)", re.IGNORECASE)
+
+STALE_ALERT_MAX_AGE_MINUTES = 25
+
+_AIR_RAID_ALERT_RE = re.compile(
+    r"(?:повітрян\w+\s+тривог|відбій\s+повітрян\w+\s+тривог|ракетн\w+\s+(?:загроз|небезпек)|"
+    r"дрон\w+\s+(?:загроз|небезпек)|загроз\w+\s+(?:балістик|ударн\w+\s+бпла)|"
+    r"прямуйте\s+(?:до|в)\s+укрит|прой(?:діть|ти)\s+(?:до|в)\s+укрит|укрит\w+\s+цивільн\w+\s+захист)",
+    re.IGNORECASE,
+)
+_MINUTE_OF_SILENCE_RE = re.compile(
+    r"(?:загальнонаціональн\w+\s+хвилин\w+\s+мовчання|хвилин\w+\s+мовчання\s+о\s+0?9[:.]00|"
+    r"щоденн\w+\s+хвилин\w+\s+мовчання|0?9[:.]00\s*[—–-]\s*(?:загальнонаціональн\w+\s+)?хвилин\w+\s+мовчання)",
+    re.IGNORECASE,
+)
+_DOMESTIC_CRIME_RE = re.compile(
+    r"(?:стрілянин\w*|застрели\w+|заріза\w+|ножов\w+\s+поранен|убивств\w*|вбивств\w*|"
+    r"поліція\s+(?:шукає|розшукує)\s+стрілка|розбійн\w+\s+напад|зґвалтуван\w+|"
+    r"смертельн\w+\s+дтп|наркопритон|затримали\s+закладчик)",
+    re.IGNORECASE,
+)
+_KYIV_MENTION_RE = re.compile(r"(?:київ|києв|столиц|київщин)", re.IGNORECASE)
+_LEGAL_POLICY_EXEMPT_RE = re.compile(
+    r"(?:законопроєкт|верховн\w+\s+суд|кпк|кку|кримінальн\w+\s+кодекс|зміни\s+до\s+закону|постанова\s+кму)",
+    re.IGNORECASE,
+)
 
 SOURCES: dict[str, dict[str, str]] = {
     "kyiv_utility": {
@@ -356,15 +381,104 @@ def validate_image_url(client: httpx.Client, image_url: str | None, referer: str
         return False
 
 
+def is_junk_or_stale_item(
+    item: dict[str, Any],
+    *,
+    now: datetime | None = None,
+    max_alert_age_minutes: int = STALE_ALERT_MAX_AGE_MINUTES,
+) -> tuple[bool, str]:
+    """Pre-LLM noise filter: stale air-raid alerts (>25m), off-hour ritual posts, off-topic domestic crime."""
+    now_utc = now.astimezone(timezone.utc) if now else utc_now()
+    now_kyiv = now_utc.astimezone(KYIV_TZ)
+    rubric = str(item.get("rubric") or "")
+    text = f"{item.get('title') or ''}\n{item.get('raw_text') or ''}".strip()
+
+    # 1. Operational air-raid alerts / all-clear older than 25 minutes
+    if rubric in ("kyiv_utility", "kyiv_digest") and len(text) < 700 and _AIR_RAID_ALERT_RE.search(text):
+        pub_dt = parse_iso_utc(item.get("published_at"))
+        if pub_dt is not None:
+            age_min = (now_utc - pub_dt).total_seconds() / 60.0
+            if age_min > max_alert_age_minutes:
+                return True, f"stale_air_raid_alert ({age_min:.0f}m > {max_alert_age_minutes}m)"
+
+    # 2. Daily ritual 09:00 minute-of-silence notices outside 08:45-09:15 Kyiv window
+    if _MINUTE_OF_SILENCE_RE.search(text):
+        hm = (now_kyiv.hour, now_kyiv.minute)
+        if not ((8, 45) <= hm <= (9, 15)):
+            return True, f"off_hour_minute_of_silence ({now_kyiv.strftime('%H:%M')} Kyiv)"
+
+    # 3. Off-topic domestic crime blotter outside Kyiv (unless legal/policy precedent)
+    if rubric in ("ua_laws", "ua_business") and _DOMESTIC_CRIME_RE.search(text):
+        if not _KYIV_MENTION_RE.search(text) and not _LEGAL_POLICY_EXEMPT_RE.search(text):
+            return True, "off_topic_domestic_crime_outside_kyiv"
+
+    return False, ""
+
+
+def filter_junk_items(
+    items: list[dict[str, Any]],
+    *,
+    now: datetime | None = None,
+) -> tuple[list[dict[str, Any]], list[tuple[dict[str, Any], str]]]:
+    """Split scraped items into (clean_items, rejected_with_reason)."""
+    kept: list[dict[str, Any]] = []
+    rejected: list[tuple[dict[str, Any], str]] = []
+    for item in items:
+        is_junk, reason = is_junk_or_stale_item(item, now=now)
+        if is_junk:
+            rejected.append((item, reason))
+        else:
+            kept.append(item)
+    return kept, rejected
+
+
+def resolve_item_photo(
+    item: dict[str, Any],
+    *,
+    client: httpx.Client | None = None,
+) -> dict[str, Any]:
+    """
+    Lazy photo resolution & HTTP validation for a single selected candidate.
+    Avoids N+1 network requests across all scraped items.
+    """
+    if item.get("_photo_resolved"):
+        return item
+
+    def _run(http_client: httpx.Client) -> None:
+        rubric = str(item.get("rubric") or "")
+        cfg = SOURCES.get(rubric, {})
+        if not item.get("image_url") and cfg.get("type") == "rss" and item.get("url"):
+            item["image_url"] = extract_og_image(http_client, str(item["url"]))
+        if item.get("image_url"):
+            is_valid = validate_image_url(http_client, str(item["image_url"]), referer=item.get("url"))
+            item["has_valid_photo"] = is_valid
+            if not is_valid:
+                item["image_url"] = None
+        else:
+            item["has_valid_photo"] = False
+        item["_photo_resolved"] = True
+
+    if client is not None:
+        _run(client)
+    else:
+        timeout = httpx.Timeout(12.0, connect=5.0)
+        with httpx.Client(headers={"User-Agent": USER_AGENT}, follow_redirects=True, timeout=timeout) as local_client:
+            _run(local_client)
+    return item
+
+
 def scrape_sources(
     *,
     rubrics: list[str],
     seen_urls: dict[str, str],
-    validate_photos: bool = True,
+    validate_photos: bool = False,
     max_items_per_source: int = 15,
     now: datetime | None = None,
 ) -> tuple[list[dict[str, Any]], list[str]]:
-    """Fetch and normalize unseen items from requested rubrics, isolating source errors."""
+    """
+    Fetch, normalize, and pre-filter unseen items from requested rubrics.
+    Photo validation is lazy by default (validate_photos=False) to prevent N+1 HTTP calls.
+    """
     items: list[dict[str, Any]] = []
     errors: list[str] = []
 
@@ -390,20 +504,21 @@ def scrape_sources(
                     for it in parsed_items
                     if it["url"] not in seen_urls and it["item_id"] not in seen_urls
                 ]
+                clean_unseen, dropped = filter_junk_items(unseen, now=now)
+                if dropped:
+                    logger.info(
+                        "Pre-filtered %d junk/stale items from %s: %s",
+                        len(dropped),
+                        cfg["source"],
+                        ", ".join(f"{it['item_id']}({reason})" for it, reason in dropped[:5]),
+                    )
 
-                for it in unseen:
+                for it in clean_unseen:
                     if validate_photos:
-                        if not it["image_url"] and cfg["type"] == "rss":
-                            it["image_url"] = extract_og_image(client, it["url"])
-                        if it["image_url"]:
-                            it["has_valid_photo"] = validate_image_url(
-                                client, it["image_url"], referer=it["url"]
-                            )
-                            if not it["has_valid_photo"]:
-                                it["image_url"] = None
+                        resolve_item_photo(it, client=client)
                     items.append(it)
 
-                logger.info("Scraped %s (%s): %d unseen items", cfg["source"], rubric, len(unseen))
+                logger.info("Scraped %s (%s): %d clean unseen items", cfg["source"], rubric, len(clean_unseen))
             except Exception as exc:
                 msg = f"{cfg['source']} ({rubric}): {type(exc).__name__}: {exc}"
                 logger.warning("Source scrape failed: %s", msg)

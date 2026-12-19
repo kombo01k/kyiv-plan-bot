@@ -112,6 +112,47 @@ class TestStateStoreAndQuotas(unittest.TestCase):
             ordered_after = store.prioritize_candidates(candidates)
             self.assertEqual(ordered_after[0]["rubric"], "kyiv_utility")
 
+    def test_round_robin_prioritization_prevents_rubric_starvation(self) -> None:
+        now = datetime(2026, 12, 13, 12, 0, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            store = StateStore(Path(tmp) / "state.json")
+            store.load(now=now)
+            candidates = [
+                {"item_id": "k1", "rubric": "kyiv_utility", "published_at": to_iso_utc(now - timedelta(minutes=1))},
+                {"item_id": "k2", "rubric": "kyiv_utility", "published_at": to_iso_utc(now - timedelta(minutes=2))},
+                {"item_id": "k3", "rubric": "kyiv_utility", "published_at": to_iso_utc(now - timedelta(minutes=3))},
+                {"item_id": "l1", "rubric": "ua_laws", "published_at": to_iso_utc(now - timedelta(minutes=4))},
+                {"item_id": "l2", "rubric": "ua_laws", "published_at": to_iso_utc(now - timedelta(minutes=5))},
+                {"item_id": "b1", "rubric": "ua_business", "published_at": to_iso_utc(now - timedelta(minutes=6))},
+            ]
+            ordered = store.prioritize_candidates(candidates)
+            first_three_rubrics = [c["rubric"] for c in ordered[:3]]
+            # Top-priority rubric goes first (kyiv_utility), followed by distinct rubrics round-robin
+            self.assertEqual(first_three_rubrics[0], "kyiv_utility")
+            self.assertEqual(set(first_three_rubrics), {"kyiv_utility", "ua_laws", "ua_business"})
+            self.assertEqual([c["item_id"] for c in ordered[:3]], ["k1", "l1", "b1"])
+            self.assertEqual(ordered[3]["item_id"], "k2")
+
+    def test_digest_record_does_not_mark_channel_root_url_seen(self) -> None:
+        now = datetime(2026, 12, 13, 6, 55, tzinfo=KYIV_TZ)
+        with tempfile.TemporaryDirectory() as tmp:
+            store = StateStore(Path(tmp) / "state.json")
+            store.load(now=now)
+            store.record_publication(
+                item_id="digest:2026-12-13:morning_0655",
+                source="suspilnenews",
+                rubric="kyiv_digest",
+                url="https://t.me/suspilnenews",
+                title="Ранковий дайджест",
+                summary="Коротко",
+                telegram_message_id=101,
+                photo_source="source_url",
+                digest_slot="morning_0655",
+                now=now,
+            )
+            self.assertIn("digest:2026-12-13:morning_0655", store.state["seen_urls"])
+            self.assertNotIn("https://t.me/suspilnenews", store.state["seen_urls"])
+
     def test_digest_schedule_and_quiet_hours(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             store = StateStore(Path(tmp) / "state.json")
@@ -196,6 +237,35 @@ class TestPromptsFormattingAndLimits(unittest.TestCase):
         self.assertIn("«Київ Цифровий»", caption)
         self.assertIn('href="https://t.me/KyivCityOfficial/23582"', caption)
         self.assertNotIn("<i>", caption)
+
+    def test_utf16_visible_length_and_nested_tag_guards(self) -> None:
+        # Supplementary-plane emoji 🏙 counts as 2 UTF-16 code units in Telegram
+        self.assertEqual(prompts.visible_length("🏙 Київ"), 2 + 1 + 4)
+        self.assertEqual(prompts.visible_length("<b>🏙</b> <code>123</code>"), 2 + 1 + 3)
+
+        # Nested <blockquote> and any tag inside <code> must fail validation
+        ok_bq, errs_bq = prompts.validate_telegram_html("<blockquote>outer <blockquote>inner</blockquote></blockquote>")
+        self.assertFalse(ok_bq)
+        self.assertTrue(any("Nested <blockquote>" in e for e in errs_bq))
+
+        ok_code, errs_code = prompts.validate_telegram_html("<code><b>№16</b></code>")
+        self.assertFalse(ok_code)
+        self.assertTrue(any("inside <code>" in e for e in errs_code))
+
+        # assemble_caption_html must strip any embedded <blockquote> inside takeaway_html before wrapping
+        caption = prompts.assemble_caption_html(
+            headline="Оновлення графіка метро",
+            body_html="<u>Поїзди курсують кожні <b>4 хв</b></u> на <code>червоній гілці</code>.",
+            takeaway_html="Важливо: <blockquote><u>плануйте поїздку завчасно</u></blockquote>.",
+            source_name="@KyivCityOfficial",
+            source_url="https://t.me/KyivCityOfficial/99999",
+            rubric="kyiv_utility",
+            header_emoji="",
+        )
+        ok, errs = prompts.validate_telegram_html(caption)
+        self.assertTrue(ok, f"Unexpected HTML errors: {errs}")
+        self.assertEqual(caption.count("<blockquote>"), 1)
+        self.assertEqual(caption.count("</blockquote>"), 1)
 
     def test_second_pass_compression_triggered_above_850(self) -> None:
         fake_llm = MagicMock()
@@ -298,6 +368,116 @@ class TestScrapersAndMedia(unittest.TestCase):
         with Image.open(io.BytesIO(photo.data)) as img:
             self.assertEqual(img.size, (1280, 720))
             self.assertEqual(img.format, "JPEG")
+
+    def test_pre_llm_junk_filter(self) -> None:
+        now_day = datetime(2026, 12, 13, 14, 0, tzinfo=KYIV_TZ)
+
+        stale_siren = {
+            "item_id": "KyivCityOfficial/1",
+            "rubric": "kyiv_utility",
+            "title": "Відбій повітряної тривоги в Києві",
+            "raw_text": "Увага! Відбій повітряної тривоги в місті Києві. Слідкуйте за повідомленнями.",
+            "published_at": to_iso_utc(now_day - timedelta(minutes=40)),
+        }
+        fresh_siren = {
+            **stale_siren,
+            "item_id": "KyivCityOfficial/2",
+            "published_at": to_iso_utc(now_day - timedelta(minutes=10)),
+        }
+        off_hour_silence = {
+            "item_id": "KyivCityOfficial/3",
+            "rubric": "kyiv_utility",
+            "title": "9:00 – загальнонаціональна хвилина мовчання",
+            "raw_text": "Щоденна загальнонаціональна хвилина мовчання о 9:00.",
+            "published_at": to_iso_utc(now_day - timedelta(minutes=5)),
+        }
+        crime_outside_kyiv = {
+            "item_id": "https://sud.ua/crime",
+            "rubric": "ua_laws",
+            "title": "Стрілянина в центрі Кам’янського: 54-річний чоловік загинув",
+            "raw_text": "У центрі Кам’янського застрелили чоловіка, поліція шукає стрілка.",
+            "published_at": to_iso_utc(now_day - timedelta(minutes=15)),
+        }
+        valid_law = {
+            "item_id": "https://sud.ua/law",
+            "rubric": "ua_laws",
+            "title": "Нові ліміти для ФОП на 2027 рік",
+            "raw_text": "Законопроєкт пропонує оновити річні ліміти доходів підприємців 1–3 групи.",
+            "published_at": to_iso_utc(now_day - timedelta(minutes=15)),
+        }
+
+        kept, rejected = scraper.filter_junk_items(
+            [stale_siren, fresh_siren, off_hour_silence, crime_outside_kyiv, valid_law],
+            now=now_day,
+        )
+        self.assertEqual([it["item_id"] for it in kept], ["KyivCityOfficial/2", "https://sud.ua/law"])
+        self.assertEqual(len(rejected), 3)
+
+    def test_lazy_photo_validation_skips_http_during_scrape(self) -> None:
+        now = datetime(2026, 12, 13, 12, 0, tzinfo=timezone.utc)
+        rss_xml = b"""<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0"><channel><title>sud.ua</title>
+          <item>
+            <title>New tax rules for small business in 2027</title>
+            <link>https://sud.ua/uk/news/555</link>
+            <pubDate>Sun, 13 Dec 2026 11:30:00 GMT</pubDate>
+            <description>Detailed explanation of tax threshold changes for entrepreneurs in Ukraine.</description>
+          </item>
+        </channel></rss>"""
+
+        fake_resp = MagicMock()
+        fake_resp.status_code = 200
+        fake_resp.content = rss_xml
+        fake_resp.raise_for_status.return_value = None
+
+        mock_client = MagicMock()
+        mock_client.get.return_value = fake_resp
+        mock_cm = MagicMock()
+        mock_cm.__enter__.return_value = mock_client
+        mock_cm.__exit__.return_value = False
+
+        with (
+            patch("scraper.httpx.Client", return_value=mock_cm),
+            patch("scraper.extract_og_image") as mock_og,
+            patch("scraper.validate_image_url") as mock_val,
+        ):
+            items, errors = scraper.scrape_sources(
+                rubrics=["ua_laws"],
+                seen_urls={},
+                validate_photos=False,
+                now=now,
+            )
+            self.assertEqual(errors, [])
+            self.assertEqual(len(items), 1)
+            mock_og.assert_not_called()
+            mock_val.assert_not_called()
+
+            # Now resolve photo lazily for the single chosen item
+            mock_og.return_value = "https://sud.ua/img/og.jpg"
+            mock_val.return_value = True
+            resolved = scraper.resolve_item_photo(items[0], client=mock_client)
+            self.assertTrue(resolved["has_valid_photo"])
+            self.assertEqual(resolved["image_url"], "https://sud.ua/img/og.jpg")
+            mock_og.assert_called_once()
+            mock_val.assert_called_once()
+
+    def test_pollinations_flat_error_banner_rejected_and_pixel_wrap(self) -> None:
+        # Solid single-color 1280x720 image mimics a flat error banner and must be rejected
+        flat_img = Image.new("RGB", (1280, 720), (240, 240, 240))
+        buf = io.BytesIO()
+        flat_img.save(buf, format="JPEG", quality=95)
+        with self.assertRaises(ValueError):
+            media._validate_generated_image_bytes(buf.getvalue(), "image/jpeg")
+
+        # Very long uppercase Cyrillic headline must wrap cleanly inside 1120px without errors
+        card = media.render_pillow_fallback_card(
+            headline="НАДЗВИЧАЙНОДОВГИЙ ЗАГОЛОВОК ПРО ОНОВЛЕННЯ ГРАФІКУ КОМУНАЛЬНОГО ТРАНСПОРТУ СТОЛИЦІ НА ВИХІДНІ ДНІ",
+            rubric="ua_laws",
+            source_label="sud.ua",
+        )
+        self.assertEqual(card.photo_source, "pillow_fallback")
+        with Image.open(io.BytesIO(card.data)) as img:
+            self.assertEqual(img.size, (1280, 720))
 
 
 class TestEndToEndDryRun(unittest.TestCase):
@@ -410,6 +590,73 @@ class TestEndToEndDryRun(unittest.TestCase):
         self.assertEqual(result["message_id"], 4242)
         self.assertEqual(mock_client.post.call_count, 2)
         mock_sleep.assert_called_once()
+
+    def test_four_consecutive_429_raises_runtime_error_and_supports_draft_thread(self) -> None:
+        photo = media.render_pillow_fallback_card(
+            headline="Тест 4x429 і предмодерації",
+            rubric="kyiv_utility",
+            source_label="@KyivCityOfficial",
+        )
+        pub = bot.TelegramPublisher(
+            "123:FAKE_TOKEN",
+            "@kyiv_plan",
+            draft_chat_id="-100999888777",
+            message_thread_id=42,
+        )
+
+        resp_429 = MagicMock()
+        resp_429.status_code = 429
+        resp_429.json.return_value = {"ok": False, "parameters": {"retry_after": 0.01}}
+
+        mock_client = MagicMock()
+        mock_client.post.return_value = resp_429
+        mock_cm = MagicMock()
+        mock_cm.__enter__.return_value = mock_client
+        mock_cm.__exit__.return_value = False
+
+        with patch("bot.httpx.Client", return_value=mock_cm), patch("bot.time.sleep") as mock_sleep:
+            with self.assertRaises(RuntimeError) as ctx:
+                pub.send_photo(photo, "<b>Тест</b>", attempts=4)
+
+        self.assertIn("429", str(ctx.exception))
+        self.assertEqual(mock_client.post.call_count, 4)
+        # Should sleep only between attempts (3 times for 4 attempts), not after the final failure
+        self.assertEqual(mock_sleep.call_count, 3)
+        sent_data = mock_client.post.call_args.kwargs["data"]
+        self.assertEqual(sent_data["chat_id"], "-100999888777")
+        self.assertEqual(sent_data["message_thread_id"], 42)
+
+    def test_process_digest_rejects_empty_body_and_validates_html(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            store = StateStore(Path(tmp) / "state.json")
+            store.load()
+            fake_items = [
+                {
+                    "item_id": "suspilnenews/1",
+                    "source": "suspilnenews",
+                    "source_label": "@suspilnenews",
+                    "rubric": "kyiv_digest",
+                    "region": "kyiv",
+                    "url": "https://t.me/suspilnenews/1",
+                    "title": "Новина",
+                    "raw_text": "Детальна новина дня для дайджесту Києва.",
+                    "published_at": to_iso_utc(datetime.now(timezone.utc) - timedelta(minutes=10)),
+                    "image_url": None,
+                    "has_valid_photo": False,
+                }
+            ]
+            mock_llm = MagicMock()
+            mock_llm.complete_json.side_effect = [
+                {"headline": "Дайджест", "body_html": "", "takeaway_html": "Висновок"},
+                {"verdict": "APPROVE", "issues": []},
+            ]
+            res = bot.process_digest_batch(
+                items=fake_items,
+                digest_slot="morning_0655",
+                store=store,
+                llm=mock_llm,
+            )
+            self.assertIsNone(res)
 
 
 if __name__ == "__main__":

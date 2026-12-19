@@ -62,8 +62,11 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHANNEL_ID: ${{ secrets.TG_CHANNEL_ID }}
+          TG_DRAFT_CHAT_ID: ${{ secrets.TG_DRAFT_CHAT_ID }}
+          TG_MESSAGE_THREAD_ID: ${{ vars.TG_MESSAGE_THREAD_ID || '' }}
           ADMIN_ID: ${{ secrets.ADMIN_ID }}
           IMAGE_GEN_PROVIDER: ${{ vars.IMAGE_GEN_PROVIDER || 'pollinations' }}
+          IMAGE_GEN_MODEL: ${{ vars.IMAGE_GEN_MODEL || '' }}
           IMAGE_GEN_API_KEY: ${{ secrets.IMAGE_GEN_API_KEY }}
           MIN_POST_INTERVAL_MINUTES: ${{ vars.MIN_POST_INTERVAL_MINUTES || '25' }}
           MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '22' }}
@@ -88,8 +91,20 @@ jobs:
           git add data/state.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(state): update state.json [skip ci]"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
+            PUSHED=false
+            for attempt in 1 2 3; do
+              if git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+                PUSHED=true
+                break
+              fi
+              echo "State push attempt ${attempt}/3 failed; retrying in 3s..."
+              git rebase --abort 2>/dev/null || true
+              sleep 3
+            done
+            if [ "${PUSHED}" != "true" ]; then
+              echo "Failed to push updated data/state.json after 3 attempts."
+              exit 1
+            fi
           else
             echo "No changes in data/state.json to commit."
           fi

@@ -283,7 +283,11 @@ class StateStore:
             }
         )
         self.state["last_post_at"] = ts_str
-        self.mark_seen(url, item_id, now=now_utc)
+        if digest_slot:
+            # Never store a channel root URL (e.g. https://t.me/suspilnenews) in seen_urls
+            self.mark_seen(item_id, now=now_utc)
+        else:
+            self.mark_seen(url, item_id, now=now_utc)
 
         if digest_slot:
             kyiv_day = now_utc.astimezone(KYIV_TZ).strftime("%Y-%m-%d")
@@ -434,15 +438,35 @@ class StateStore:
         return round(2.0 * region_deficit + 1.5 * rubric_deficit + streak_penalty, 4)
 
     def prioritize_candidates(self, candidates: list[dict[str, Any]]) -> list[dict[str, Any]]:
-        """Sort candidate news items by quota deficit first, then recency."""
-        def sort_key(item: dict[str, Any]) -> tuple[float, float]:
-            rubric = item.get("rubric", "kyiv_utility")
-            score = self.rubric_priority_score(rubric)
-            ts = parse_iso_utc(item.get("published_at"))
-            epoch = ts.timestamp() if ts else 0.0
-            return (score, epoch)
+        """
+        Prioritize rubrics by 75/25 quota deficit + anti-streak, then interleave candidates
+        round-robin across rubrics (freshest first within each rubric) to prevent starvation.
+        """
+        buckets: dict[str, list[dict[str, Any]]] = {}
+        for item in candidates:
+            rubric = str(item.get("rubric", "kyiv_utility"))
+            buckets.setdefault(rubric, []).append(item)
 
-        return sorted(candidates, key=sort_key, reverse=True)
+        def _recency(it: dict[str, Any]) -> float:
+            ts = parse_iso_utc(it.get("published_at"))
+            return ts.timestamp() if ts else 0.0
+
+        for rubric_items in buckets.values():
+            rubric_items.sort(key=_recency, reverse=True)
+
+        ordered_rubrics = sorted(
+            buckets.keys(),
+            key=lambda r: (self.rubric_priority_score(r), _recency(buckets[r][0])),
+            reverse=True,
+        )
+
+        interleaved: list[dict[str, Any]] = []
+        max_len = max((len(v) for v in buckets.values()), default=0)
+        for idx in range(max_len):
+            for rubric in ordered_rubrics:
+                if idx < len(buckets[rubric]):
+                    interleaved.append(buckets[rubric][idx])
+        return interleaved
 
     def can_send_alert(self, now: datetime | None = None, cooldown_minutes: int = 60) -> bool:
         now_utc = now.astimezone(timezone.utc) if now else utc_now()

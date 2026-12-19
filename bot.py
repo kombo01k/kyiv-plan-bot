@@ -30,7 +30,7 @@ from prompts import (
     validate_telegram_html,
     visible_length,
 )
-from scraper import scrape_sources
+from scraper import resolve_item_photo, scrape_sources
 from state_store import KYIV_TZ, StateCorruptionError, StateStore, utc_now
 
 logging.basicConfig(
@@ -77,7 +77,12 @@ class DeepSeekJSONClient:
         if not api_key:
             raise ValueError("DEEPSEEK_API_KEY is required")
         self.model = model
-        self.client = OpenAI(api_key=api_key, base_url=base_url)
+        self.client = OpenAI(
+            api_key=api_key,
+            base_url=base_url,
+            timeout=45.0,
+            max_retries=0,
+        )
 
     def complete_json(
         self,
@@ -118,9 +123,19 @@ class DeepSeekJSONClient:
 class TelegramPublisher:
     """Telegram Bot API publisher strictly using sendPhoto (parse_mode=HTML) + InputFile."""
 
-    def __init__(self, bot_token: str, channel_id: str, admin_id: str | None = None) -> None:
+    def __init__(
+        self,
+        bot_token: str,
+        channel_id: str,
+        admin_id: str | None = None,
+        draft_chat_id: str | None = None,
+        message_thread_id: int | None = None,
+    ) -> None:
         self.bot_token = bot_token
         self.channel_id = channel_id
+        self.draft_chat_id = (draft_chat_id or "").strip() or None
+        self.target_chat_id = self.draft_chat_id or channel_id
+        self.message_thread_id = message_thread_id
         self.admin_id = (admin_id or "").strip() or None
         self.api_base = f"https://api.telegram.org/bot{bot_token}"
 
@@ -139,15 +154,17 @@ class TelegramPublisher:
         if vis_len > TELEGRAM_CAPTION_LIMIT:
             raise ValueError(f"Caption visible length {vis_len} exceeds 1024 limit")
 
-        if not self.bot_token or not self.channel_id:
-            raise ValueError("TG_BOT_TOKEN and TG_CHANNEL_ID are required for live publishing")
+        if not self.bot_token or not self.target_chat_id:
+            raise ValueError("TG_BOT_TOKEN and TG_CHANNEL_ID (or TG_DRAFT_CHAT_ID) are required for live publishing")
 
         url = f"{self.api_base}/sendPhoto"
-        data = {
-            "chat_id": self.channel_id,
+        data: dict[str, Any] = {
+            "chat_id": self.target_chat_id,
             "caption": caption_html,
             "parse_mode": "HTML",
         }
+        if self.message_thread_id is not None:
+            data["message_thread_id"] = self.message_thread_id
         files = {
             "photo": (photo.filename, photo.data, photo.mime_type),
         }
@@ -160,9 +177,14 @@ class TelegramPublisher:
                     if resp.status_code == 429:
                         payload = resp.json()
                         retry_after = float(payload.get("parameters", {}).get("retry_after", 5))
-                        sleep_sec = retry_after + random.uniform(0.5, 1.5)
-                        logger.warning("Telegram 429 rate limit: sleeping %.1fs", sleep_sec)
-                        time.sleep(sleep_sec)
+                        last_exc = RuntimeError(
+                            f"Telegram 429 Too Many Requests after attempt {attempt}/{attempts} "
+                            f"(retry_after={retry_after}s)"
+                        )
+                        if attempt < attempts:
+                            sleep_sec = retry_after + random.uniform(0.5, 1.5)
+                            logger.warning("Telegram 429 rate limit: sleeping %.1fs", sleep_sec)
+                            time.sleep(sleep_sec)
                         continue
 
                     if resp.status_code in (401, 403):
@@ -186,7 +208,9 @@ class TelegramPublisher:
                     return {
                         "ok": True,
                         "message_id": message_id,
-                        "chat_id": self.channel_id,
+                        "chat_id": self.target_chat_id,
+                        "is_draft": bool(self.draft_chat_id),
+                        "message_thread_id": self.message_thread_id,
                         "photo_source": photo.photo_source,
                     }
                 except (PermissionError, ValueError):
@@ -295,7 +319,8 @@ def process_single_candidate(
     store: StateStore,
     llm: DeepSeekJSONClient,
 ) -> dict[str, Any] | None:
-    """Run Editor -> Fact-Checker -> 850-char Compression Guard -> HTML Formatter on one item."""
+    """Run lazy photo check -> Editor -> Fact-Checker -> 850-char Compression Guard -> HTML Formatter."""
+    resolve_item_photo(item)
     editor_out = llm.complete_json(
         build_editor_messages(item=item, published_36h=store.get_published_context_for_llm()),
         temperature=0.3,
@@ -379,7 +404,12 @@ def process_digest_batch(
         return None
 
     kyiv_date = utc_now().astimezone(KYIV_TZ).strftime("%d.%m.%Y")
-    photo_item = next((it for it in items if it.get("has_valid_photo") and it.get("image_url")), None)
+    photo_item: dict[str, Any] | None = None
+    for it in items:
+        resolve_item_photo(it)
+        if it.get("has_valid_photo") and it.get("image_url"):
+            photo_item = it
+            break
     has_photo = photo_item is not None
 
     editor_out = llm.complete_json(
@@ -410,6 +440,10 @@ def process_digest_batch(
     body_html = str(fact_out.get("revised_body_html") or editor_out.get("body_html") or "").strip()
     takeaway_html = str(fact_out.get("revised_takeaway_html") or editor_out.get("takeaway_html") or "").strip()
 
+    if not body_html:
+        logger.warning("Digest rejected: empty body_html from LLM")
+        return None
+
     anchor = items[0]
     headline, body_html, takeaway_html, caption_html = _ensure_within_850_chars(
         llm=llm,
@@ -421,6 +455,10 @@ def process_digest_batch(
         rubric="kyiv_digest",
         header_emoji=editor_out.get("header_emoji"),
     )
+
+    ok, html_errors = validate_telegram_html(caption_html)
+    if not ok:
+        raise ValueError(f"Formatted digest caption failed HTML validation: {html_errors}")
 
     sanitized_prompt = None
     if not has_photo:
@@ -467,12 +505,26 @@ def run_pipeline(
 
     tg_token = _get_env("TG_BOT_TOKEN", "TELEGRAM_BOT_TOKEN")
     tg_channel = _get_env("TG_CHANNEL_ID", "TELEGRAM_CHANNEL_ID", default="@kyiv_plan")
+    tg_draft_chat_id = _get_env("TG_DRAFT_CHAT_ID")
+    tg_thread_raw = _get_env("TG_MESSAGE_THREAD_ID")
+    tg_thread_id: int | None = None
+    if tg_thread_raw:
+        try:
+            tg_thread_id = int(tg_thread_raw)
+        except ValueError:
+            logger.warning("Invalid TG_MESSAGE_THREAD_ID ignored: %r", tg_thread_raw)
     admin_id = _get_env("ADMIN_ID")
     deepseek_key = _get_env("DEEPSEEK_API_KEY")
     deepseek_url = _get_env("DEEPSEEK_BASE_URL", default="https://api.deepseek.com")
     deepseek_model = _get_env("DEEPSEEK_MODEL", default="deepseek-chat")
 
-    publisher = TelegramPublisher(tg_token, tg_channel, admin_id)
+    publisher = TelegramPublisher(
+        tg_token,
+        tg_channel,
+        admin_id,
+        draft_chat_id=tg_draft_chat_id,
+        message_thread_id=tg_thread_id,
+    )
     store = StateStore(state_path)
 
     try:
@@ -494,8 +546,7 @@ def run_pipeline(
     )
     logger.info("Schedule decision: mode=%s should_run=%s (%s)", decision.mode, decision.should_run, decision.reason)
     if not decision.should_run:
-        if not dry_run:
-            store.save()
+        # Avoid touching state.json on skip so quiet hours do not produce noisy git commits
         return 0
 
     if not deepseek_key:
@@ -508,7 +559,7 @@ def run_pipeline(
     items, scrape_errors = scrape_sources(
         rubrics=rubrics,
         seen_urls=store.state.get("seen_urls", {}),
-        validate_photos=True,
+        validate_photos=False,
     )
 
     if len(scrape_errors) == len(rubrics):
@@ -570,8 +621,10 @@ def run_pipeline(
 
     if dry_run:
         logger.info(
-            "[DRY-RUN] Would publish to %s | rubric=%s | visible_chars=%d | photo_source=%s (%d bytes)",
-            tg_channel,
+            "[DRY-RUN] Would publish to %s (draft=%s, thread=%s) | rubric=%s | visible_chars=%d | photo_source=%s (%d bytes)",
+            publisher.target_chat_id,
+            bool(publisher.draft_chat_id),
+            publisher.message_thread_id,
             target_item["rubric"],
             ready_post["visible_chars"],
             photo.photo_source,

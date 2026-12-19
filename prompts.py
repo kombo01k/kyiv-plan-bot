@@ -56,7 +56,16 @@ class _TelegramHTMLValidator(HTMLParser):
         if tag_lower not in ALLOWED_HTML_TAGS:
             self.errors.append(f"Disallowed HTML tag <{tag_lower}>")
             return
+        if "code" in self.stack:
+            self.errors.append(f"Nested tag <{tag_lower}> is not allowed inside <code>")
+            return
+        if tag_lower == "blockquote" and "blockquote" in self.stack:
+            self.errors.append("Nested <blockquote> is not allowed")
+            return
         if tag_lower == "a":
+            if "a" in self.stack:
+                self.errors.append("Nested <a> is not allowed")
+                return
             hrefs = [v for k, v in attrs if k.lower() == "href" and v]
             if not hrefs or not hrefs[0].startswith(("http://", "https://")):
                 self.errors.append("Anchor <a> missing valid http(s) href")
@@ -91,7 +100,9 @@ def strip_html_to_visible_text(markup: str) -> str:
 
 
 def visible_length(markup: str) -> int:
-    return len(strip_html_to_visible_text(markup))
+    """Count visible caption length in UTF-16 code units, matching Telegram Bot API limits."""
+    text = strip_html_to_visible_text(markup)
+    return len(text.encode("utf-16-le")) // 2
 
 
 def validate_telegram_html(markup: str) -> tuple[bool, list[str]]:
@@ -250,10 +261,11 @@ def assemble_caption_html(
 
     parts = [header_line, sanitize_llm_html_fragment(body_html, bullet_marker=marker)]
     if takeaway_html and takeaway_html.strip():
-        clean_takeaway = sanitize_llm_html_fragment(takeaway_html, bullet_marker=marker)
-        if not clean_takeaway.lower().startswith("<blockquote>"):
-            clean_takeaway = f"<blockquote>{clean_takeaway}</blockquote>"
-        parts.append(clean_takeaway)
+        stripped_takeaway = re.sub(r"</?blockquote>", "", takeaway_html, flags=re.IGNORECASE).strip()
+        clean_takeaway = sanitize_llm_html_fragment(stripped_takeaway, bullet_marker=marker)
+        clean_takeaway = re.sub(r"</?blockquote>", "", clean_takeaway, flags=re.IGNORECASE).strip()
+        if clean_takeaway:
+            parts.append(f"<blockquote>{clean_takeaway}</blockquote>")
 
     safe_source_name = escape_text(source_name)
     safe_source_url = escape_href(source_url)

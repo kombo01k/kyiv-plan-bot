@@ -6,7 +6,6 @@ import base64
 import io
 import logging
 import os
-import textwrap
 import time
 from dataclasses import dataclass
 from datetime import datetime
@@ -15,7 +14,7 @@ from typing import Any
 from urllib.parse import quote
 
 import httpx
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageStat
 
 from prompts import BRAND_NAME, ensure_safe_image_prompt
 from state_store import KYIV_TZ, utc_now
@@ -25,6 +24,11 @@ logger = logging.getLogger("kyiv_plan.media")
 MAX_TELEGRAM_PHOTO_BYTES = 10 * 1024 * 1024
 MAX_TELEGRAM_DIM_SUM = 10000
 MAX_TELEGRAM_ASPECT_RATIO = 20.0
+MIN_GENERATED_IMAGE_BYTES = 12_000
+MIN_GENERATED_WIDTH = 400
+MIN_GENERATED_HEIGHT = 240
+MIN_GENERATED_LUMA_STDDEV = 8.0
+MAX_POLLINATIONS_PROMPT_CHARS = 700
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -165,6 +169,31 @@ def download_source_image(image_url: str, referer: str | None = None) -> Prepare
         )
 
 
+def _validate_generated_image_bytes(raw_bytes: bytes, content_type: str = "") -> bytes:
+    """
+    Guard against generator error banners (e.g. pollinations.ai returning HTML, tiny JPEGs,
+    or flat solid-color rate-limit placeholders) before accepting a generated image.
+    """
+    ctype = (content_type or "").lower()
+    if ctype and not ctype.startswith("image/") and "octet-stream" not in ctype:
+        raise ValueError(f"Generator returned non-image content-type: {ctype}")
+    if not raw_bytes or len(raw_bytes) < MIN_GENERATED_IMAGE_BYTES:
+        raise ValueError(
+            f"Generated payload suspiciously small ({len(raw_bytes) if raw_bytes else 0} bytes < {MIN_GENERATED_IMAGE_BYTES})"
+        )
+
+    with Image.open(io.BytesIO(raw_bytes)) as img:
+        img.load()
+        width, height = img.size
+        if width < MIN_GENERATED_WIDTH or height < MIN_GENERATED_HEIGHT:
+            raise ValueError(f"Generated image dimensions too small: {width}x{height}")
+        luma_stddev = ImageStat.Stat(img.convert("L")).stddev[0]
+        if luma_stddev < MIN_GENERATED_LUMA_STDDEV:
+            raise ValueError(f"Generated image looks like a flat error banner (stddev={luma_stddev:.2f})")
+
+    return normalize_image_bytes_for_telegram(raw_bytes)
+
+
 def _prompt_json_to_text(prompt_json: dict[str, str]) -> str:
     return (
         f"{prompt_json['subject']}. "
@@ -181,7 +210,7 @@ def generate_image_from_prompt(
     provider: str | None = None,
     api_key: str | None = None,
 ) -> PreparedPhoto:
-    """Generate a 16:9 image from sanitized image_prompt_json with retry."""
+    """Generate a 16:9 image from sanitized image_prompt_json with retry and error-banner protection."""
     active_provider = (provider or os.getenv("IMAGE_GEN_PROVIDER", "pollinations")).strip().lower()
     active_key = api_key if api_key is not None else os.getenv("IMAGE_GEN_API_KEY", "").strip()
     prompt_text = _prompt_json_to_text(prompt_json)
@@ -210,11 +239,15 @@ def generate_image_from_prompt(
                     first = payload["data"][0]
                     if first.get("b64_json"):
                         raw = base64.b64decode(first["b64_json"])
+                        ctype = "image/png"
                     elif first.get("url"):
-                        raw = client.get(first["url"]).content
+                        img_resp = client.get(first["url"])
+                        img_resp.raise_for_status()
+                        raw = img_resp.content
+                        ctype = img_resp.headers.get("content-type", "")
                     else:
                         raise RuntimeError("Image provider returned neither b64_json nor url")
-                    normalized = normalize_image_bytes_for_telegram(raw)
+                    normalized = _validate_generated_image_bytes(raw, ctype)
                     return PreparedPhoto(
                         data=normalized,
                         filename="kyiv_plan_generated.jpg",
@@ -223,15 +256,18 @@ def generate_image_from_prompt(
                     )
 
             if active_provider == "pollinations":
-                encoded = quote(prompt_text, safe="")
+                bounded_prompt = prompt_text[:MAX_POLLINATIONS_PROMPT_CHARS]
+                encoded = quote(bounded_prompt, safe="")
                 url = f"https://image.pollinations.ai/prompt/{encoded}?width=1280&height=720&nologo=true"
                 headers = {"User-Agent": USER_AGENT}
                 if active_key:
                     headers["Authorization"] = f"Bearer {active_key}"
-                with httpx.Client(headers=headers, follow_redirects=True, timeout=httpx.Timeout(40.0, connect=8.0)) as client:
+                with httpx.Client(headers=headers, follow_redirects=True, timeout=httpx.Timeout(25.0, connect=6.0)) as client:
                     resp = client.get(url)
                     resp.raise_for_status()
-                    normalized = normalize_image_bytes_for_telegram(resp.content)
+                    normalized = _validate_generated_image_bytes(
+                        resp.content, resp.headers.get("content-type", "")
+                    )
                     return PreparedPhoto(
                         data=normalized,
                         filename="kyiv_plan_generated.jpg",
@@ -250,6 +286,64 @@ def generate_image_from_prompt(
     raise last_exc
 
 
+def _wrap_text_by_pixel_width(
+    draw: ImageDraw.ImageDraw,
+    text: str,
+    font: ImageFont.FreeTypeFont | ImageFont.ImageFont,
+    max_width_px: int,
+    max_lines: int = 4,
+) -> list[str]:
+    """Wrap text accurately using rendered pixel width via textbbox (never overflowing canvas margins)."""
+    words = " ".join((text or "").split()).split(" ")
+    words = [w for w in words if w]
+    if not words:
+        return []
+
+    def _px_width(s: str) -> int:
+        bbox = draw.textbbox((0, 0), s, font=font)
+        return int(bbox[2] - bbox[0])
+
+    def _fit_with_ellipsis(s: str) -> str:
+        trimmed = s.rstrip(".,:;—–- ")
+        while trimmed and _px_width(trimmed + "…") > max_width_px:
+            trimmed = trimmed[:-1].rstrip(".,:;—–- ")
+        return (trimmed + "…") if trimmed else "…"
+
+    lines: list[str] = []
+    current = ""
+    idx = 0
+    truncated = False
+
+    while idx < len(words):
+        word = words[idx]
+        candidate = f"{current} {word}".strip() if current else word
+        if _px_width(candidate) <= max_width_px:
+            current = candidate
+            idx += 1
+        elif current:
+            lines.append(current)
+            current = ""
+            if len(lines) == max_lines:
+                truncated = True
+                break
+        else:
+            # Single word wider than max_width_px — break cleanly by character width
+            lines.append(_fit_with_ellipsis(word))
+            idx += 1
+            if len(lines) == max_lines and idx < len(words):
+                truncated = True
+                break
+
+    if current and len(lines) < max_lines:
+        lines.append(current)
+    elif current and len(lines) >= max_lines:
+        truncated = True
+
+    if truncated and lines:
+        lines[-1] = _fit_with_ellipsis(lines[-1])
+    return lines[:max_lines]
+
+
 def render_pillow_fallback_card(
     *,
     headline: str,
@@ -257,7 +351,10 @@ def render_pillow_fallback_card(
     source_label: str,
     now: datetime | None = None,
 ) -> PreparedPhoto:
-    """Render a crisp 1280x720 Kyiv.PLAN editorial card via Pillow when no photo or generator is available."""
+    """
+    Render a crisp 1280x720 Kyiv.PLAN editorial card via Pillow with pixel-accurate wrapping
+    and Telegram-safe layout (bottom-right corner kept clear for timestamp/view overlays).
+    """
     width, height = 1280, 720
     palette = RUBRIC_CARD_PALETTE.get(rubric, RUBRIC_CARD_PALETTE["kyiv_utility"])
     top_rgb = palette["top_rgb"]
@@ -275,42 +372,54 @@ def render_pillow_fallback_card(
         b = int(top_rgb[2] + (bottom_rgb[2] - top_rgb[2]) * t)
         draw.line([(0, y), (width, y)], fill=(r, g, b))
 
-    # Subtle geometric accent bar on the left & top decorative line
+    # Subtle geometric accent bar on the left & divider line above footer
     draw.rectangle([(0, 0), (18, height)], fill=accent_rgb)
-    draw.rectangle([(80, 620), (1200, 623)], fill=(255, 255, 255))
+    draw.rectangle([(80, 616), (1200, 619)], fill=(255, 255, 255))
 
     badge_font = _load_font(28, bold=True)
     headline_font = _load_font(54, bold=True)
     footer_font = _load_font(28, bold=False)
     brand_font = _load_font(34, bold=True)
 
-    # Rubric badge pill
+    # Top-left: rubric badge pill
     badge_text = palette["badge"]
     badge_bbox = draw.textbbox((0, 0), badge_text, font=badge_font)
     badge_w = badge_bbox[2] - badge_bbox[0] + 44
     badge_h = badge_bbox[3] - badge_bbox[1] + 24
-    draw.rounded_rectangle([(80, 74), (80 + badge_w, 74 + badge_h)], radius=12, fill=accent_rgb)
-    draw.text((102, 84), badge_text, fill=(12, 20, 32), font=badge_font)
+    draw.rounded_rectangle([(80, 72), (80 + badge_w, 72 + badge_h)], radius=12, fill=accent_rgb)
+    draw.text((102, 82), badge_text, fill=(12, 20, 32), font=badge_font)
 
-    # Wrapped headline (up to 4 clean lines)
-    clean_headline = " ".join((headline or BRAND_NAME).split())
-    lines = textwrap.wrap(clean_headline, width=32)[:4]
-    if len(lines) == 4 and len(clean_headline) > sum(len(l) for l in lines) + 4:
-        lines[-1] = lines[-1].rstrip(".,:; ") + "…"
+    # Top-right: Kyiv date & time (kept out of Telegram's bottom-right timestamp overlay)
+    now_kyiv = (now or utc_now()).astimezone(KYIV_TZ)
+    date_str = now_kyiv.strftime("%d.%m.%Y • %H:%M")
+    date_bbox = draw.textbbox((0, 0), date_str, font=footer_font)
+    date_w = date_bbox[2] - date_bbox[0]
+    draw.text((1200 - date_w, 84), date_str, fill=(203, 213, 225), font=footer_font)
 
+    # Pixel-accurate wrapped headline (up to 4 lines within 1120px content width)
+    lines = _wrap_text_by_pixel_width(
+        draw,
+        headline or BRAND_NAME,
+        headline_font,
+        max_width_px=1120,
+        max_lines=4,
+    )
     y_cursor = 188
     for line in lines:
         draw.text((80, y_cursor), line, fill=(248, 250, 252), font=headline_font)
-        y_cursor += 78
+        y_cursor += 80
 
-    # Footer: Kyiv.PLAN brand + date + source
-    now_kyiv = (now or utc_now()).astimezone(KYIV_TZ)
-    date_str = now_kyiv.strftime("%d.%m.%Y • %H:%M")
-    draw.text((80, 646), BRAND_NAME, fill=accent_rgb, font=brand_font)
-    meta_text = f"{date_str}  |  {source_label}"
-    meta_bbox = draw.textbbox((0, 0), meta_text, font=footer_font)
-    meta_w = meta_bbox[2] - meta_bbox[0]
-    draw.text((1200 - meta_w, 650), meta_text, fill=(203, 213, 225), font=footer_font)
+    # Bottom-left only: brand + source (bottom-right x>900 kept empty for Telegram safe zone)
+    draw.text((80, 642), BRAND_NAME, fill=accent_rgb, font=brand_font)
+    brand_bbox = draw.textbbox((0, 0), BRAND_NAME, font=brand_font)
+    brand_w = brand_bbox[2] - brand_bbox[0]
+    source_x = 80 + brand_w + 26
+    source_max_w = max(120, 880 - source_x)
+    source_lines = _wrap_text_by_pixel_width(
+        draw, f"•  {source_label}", footer_font, max_width_px=source_max_w, max_lines=1
+    )
+    if source_lines:
+        draw.text((source_x, 647), source_lines[0], fill=(203, 213, 225), font=footer_font)
 
     buf = io.BytesIO()
     img.save(buf, format="JPEG", quality=90, optimize=True)
