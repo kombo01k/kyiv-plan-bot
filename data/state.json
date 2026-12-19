@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T16:59:37Z",
+  "last_post_at": "2026-12-19T17:24:53Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -480,22 +480,34 @@
       "telegram_message_id": 98,
       "title": "Німеччина депортувала найбільшу за п’ять років групу українців",
       "url": "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv"
+    },
+    {
+      "id": "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T17:24:53Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Samsung використала фото Дуа Ліпи на коробках телевізорів; компанії загрожує позов на 15 млн доларів, суд врахував її партнерство з Apple.",
+      "telegram_message_id": 99,
+      "title": "Samsung використала фото Дуа Ліпи на коробках телевізорів: компанії загрожує позов на 15 млн доларів",
+      "url": "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 17,
-      "ukraine": 21
+      "ukraine": 22
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 15,
       "ua_business": 2,
-      "ua_laws": 19
+      "ua_laws": 20
     },
-    "kyiv_share": 0.4474,
-    "total_36h": 38,
-    "ukraine_share": 0.5526,
+    "kyiv_share": 0.4359,
+    "total_36h": 39,
+    "ukraine_share": 0.5641,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -541,10 +553,10 @@
     "https://epravda.com.ua/biznes/prezident-doruchiv-virishiti-pitannya-iz-bezoplatnim-projizdom-u-privatnih-marshrutkah-u-kiyevi-828872/": "2026-12-18T14:15:10Z",
     "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/": "2026-12-17T15:10:20Z",
     "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/": "2026-12-19T07:58:56Z",
-    "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/": "2026-12-16T17:09:32Z",
     "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/": "2026-12-19T11:55:23Z",
     "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu": "2026-12-17T18:32:27Z",
     "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
+    "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv": "2026-12-19T17:24:53Z",
     "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv": "2026-12-19T16:59:37Z",
     "https://sud.ua/uk/news/publication/380709-serhii-koretskyi-ta-mykola-kalashnyk-ne-reahuiut-na-skarhy-biznesu-shchodo-shlahbaumu-v-mininfrastrukturi": "2026-12-18T08:38:45Z",
     "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky": "2026-12-16T20:34:59Z",
