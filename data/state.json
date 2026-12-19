@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T12:26:19Z",
+  "last_post_at": "2026-12-19T13:15:16Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -384,28 +384,39 @@
       "telegram_message_id": 90,
       "title": "Кабмін тимчасово спростив вимоги до зберігання пестицидів: до 300 тонн в одному приміщенні до 2027 року",
       "url": "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T13:15:16Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "У Франківську матір школярки оштрафували за те, що її дитина вистрілила з рогатки в учительку під час уроку.",
+      "telegram_message_id": 91,
+      "title": "Франківськ: матір школярки оштрафували за постріл з рогатки в учительку",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 15
+      "ukraine": 16
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
       "ua_business": 2,
-      "ua_laws": 13
+      "ua_laws": 14
     },
-    "kyiv_share": 0.5,
-    "total_36h": 30,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.4839,
+    "total_36h": 31,
+    "ukraine_share": 0.5161,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
-    "KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
     "KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
@@ -459,6 +470,7 @@
     "https://sud.ua/uk/news/sudova-praktyka/380741-zhinka-pozychyla-avtomobil-pobratymam-znykloho-bezvisty-cholovika-otrymala-chotyry-shtrafy-za-perevyshchennia-shvydkosti": "2026-12-18T16:31:08Z",
     "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo": "2026-12-19T09:03:34Z",
     "https://sud.ua/uk/news/sudova-praktyka/380796-cholovik-utrymuvav-trokh-ditei-ale-ttsk-vidmovyv-u-vidstrochtsi-cherez-nevsynovlenu-donku-shcho-vyrishyv-sud": "2026-12-19T11:22:51Z",
+    "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky": "2026-12-19T13:15:16Z",
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
@@ -469,7 +481,6 @@
     "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku": "2026-12-19T12:26:19Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
-    "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
     "https://t.me/KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
