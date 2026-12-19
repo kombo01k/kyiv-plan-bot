@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T10:26:10Z",
+  "last_post_at": "2026-12-19T10:56:39Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -336,27 +336,38 @@
       "telegram_message_id": 86,
       "title": "Україна відкрила всі шість переговорних кластерів щодо вступу до ЄС",
       "url": "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T10:56:39Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Пітер Ф’юрі на запрошення Усика прибув до України та приєднався до підготовки Даніеля Лапіна перед боєм із Ніколою Чіріані.",
+      "telegram_message_id": 87,
+      "title": "Дядько Тайсона Ф’юрі прибув до України: приєднався до підготовки Даніеля Лапіна",
+      "url": "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 11
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
       "ua_business": 1,
-      "ua_laws": 10
+      "ua_laws": 11
     },
-    "kyiv_share": 0.5769,
-    "total_36h": 26,
-    "ukraine_share": 0.4231,
+    "kyiv_share": 0.5556,
+    "total_36h": 27,
+    "ukraine_share": 0.4444,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
     "KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
@@ -405,6 +416,7 @@
     "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
     "https://sud.ua/uk/news/publication/380709-serhii-koretskyi-ta-mykola-kalashnyk-ne-reahuiut-na-skarhy-biznesu-shchodo-shlahbaumu-v-mininfrastrukturi": "2026-12-18T08:38:45Z",
     "https://sud.ua/uk/news/sport/380493-donka-zalyshylasia-z-batkom-a-oksana-baiul-otrymaie-sotni-tysiach-dolariv-u-ssha-rozkryly-umovy-rozluchennia-olimpiiskoi-chempionky": "2026-12-16T20:34:59Z",
+    "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener": "2026-12-19T10:56:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/380514-raionnyi-sud-vyznav-zhinku-nediiezdatnoiu-ale-ne-dozvolyv-bratovi-viiskovomu-staty-opikunom-apeliatsiia-vypravyla-rishennia": "2026-12-16T11:33:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
@@ -418,7 +430,6 @@
     "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy": "2026-12-19T09:58:42Z",
     "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
-    "https://t.me/KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
     "https://t.me/KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
