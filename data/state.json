@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T09:58:42Z",
+  "last_post_at": "2026-12-19T10:26:10Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -324,22 +324,34 @@
       "telegram_message_id": 85,
       "title": "Кабмін змінив порядок міжнародної технічної допомоги: іноземні виконавці зможуть делегувати звітування",
       "url": "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T10:26:10Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Україна відкрила всі шість переговорних кластерів щодо вступу до ЄС, про що 19 грудня повідомив Зеленський.",
+      "telegram_message_id": 86,
+      "title": "Україна відкрила всі шість переговорних кластерів щодо вступу до ЄС",
+      "url": "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 10
+      "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
       "ua_business": 1,
-      "ua_laws": 9
+      "ua_laws": 10
     },
-    "kyiv_share": 0.6,
-    "total_36h": 25,
-    "ukraine_share": 0.4,
+    "kyiv_share": 0.5769,
+    "total_36h": 26,
+    "ukraine_share": 0.4231,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -404,6 +416,7 @@
     "https://sud.ua/uk/news/ukraine/380759-kliient-spilkuvavsia-z-advokatom-rosiiskoiu-a-potim-poskarzhyvsia-shcho-toi-ne-hovoryv-ukrainskoiu-porushennia-pidtverdylosia": "2026-12-19T07:59:31Z",
     "https://sud.ua/uk/news/ukraine/380767-splatit-za-broniuvannia-vakansii-i-robota-vasha-ukraintsiv-poperedyly-pro-shakhraistvo-z-pratsevlashtuvanniam-za-kordonom": "2026-12-19T06:34:48Z",
     "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy": "2026-12-19T09:58:42Z",
+    "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
