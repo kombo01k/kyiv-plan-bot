@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T07:59:31Z",
+  "last_post_at": "2026-12-19T08:28:17Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -288,22 +288,34 @@
       "telegram_message_id": 82,
       "title": "Перевірка підтвердила: адвокат порушив мовний закон у розмові з клієнтом",
       "url": "https://sud.ua/uk/news/ukraine/380759-kliient-spilkuvavsia-z-advokatom-rosiiskoiu-a-potim-poskarzhyvsia-shcho-toi-ne-hovoryv-ukrainskoiu-porushennia-pidtverdylosia"
+    },
+    {
+      "id": "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T08:28:17Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Теракт у Києві: загинули троє військових і цивільний, підозру оголосили 66-річному агенту РФ, який залишив територію України.",
+      "telegram_message_id": 83,
+      "title": "Теракт у Києві: загинули троє військових і цивільний, підозру оголосили 66-річному чоловіку",
+      "url": "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 7
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
       "ua_business": 1,
-      "ua_laws": 6
+      "ua_laws": 7
     },
-    "kyiv_share": 0.6818,
-    "total_36h": 22,
-    "ukraine_share": 0.3182,
+    "kyiv_share": 0.6522,
+    "total_36h": 23,
+    "ukraine_share": 0.3478,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -368,6 +380,7 @@
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
     "https://sud.ua/uk/news/ukraine/380759-kliient-spilkuvavsia-z-advokatom-rosiiskoiu-a-potim-poskarzhyvsia-shcho-toi-ne-hovoryv-ukrainskoiu-porushennia-pidtverdylosia": "2026-12-19T07:59:31Z",
     "https://sud.ua/uk/news/ukraine/380767-splatit-za-broniuvannia-vakansii-i-robota-vasha-ukraintsiv-poperedyly-pro-shakhraistvo-z-pratsevlashtuvanniam-za-kordonom": "2026-12-19T06:34:48Z",
+    "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
     "https://t.me/KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
     "https://t.me/KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
