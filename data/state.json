@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T15:56:30Z",
+  "last_post_at": "2026-12-19T16:24:38Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -456,28 +456,39 @@
       "telegram_message_id": 96,
       "title": "Дмитро Окіпняк очолив Департамент військової освіти і науки Міноборони",
       "url": "https://sud.ua/uk/news/ukraine/380821-dmytro-okipniak-ocholyv-departament-viiskovoi-osvity-i-nauky-minoborony"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/380817-prykordonnytsia-ne-ziavlialasia-na-sluzhbu-ale-otrymuvala-hroshove-zabezpechennia-sud-vynis-vyrok",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T16:24:38Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд виніс вирок прикордонниці, яка не з’являлася на службу, але отримувала грошове забезпечення; відсутність приховували фіктивними записами в журналі бойових дій.",
+      "telegram_message_id": 97,
+      "title": "Прикордонниця не з’являлася на службу, але отримувала виплати — вирок суду",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/380817-prykordonnytsia-ne-ziavlialasia-na-sluzhbu-ale-otrymuvala-hroshove-zabezpechennia-sud-vynis-vyrok"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 17,
-      "ukraine": 19
+      "ukraine": 20
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 15,
       "ua_business": 2,
-      "ua_laws": 17
+      "ua_laws": 18
     },
-    "kyiv_share": 0.4722,
-    "total_36h": 36,
-    "ukraine_share": 0.5278,
+    "kyiv_share": 0.4595,
+    "total_36h": 37,
+    "ukraine_share": 0.5405,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
-    "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
     "KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
@@ -531,6 +542,7 @@
     "https://sud.ua/uk/news/sudova-praktyka/380796-cholovik-utrymuvav-trokh-ditei-ale-ttsk-vidmovyv-u-vidstrochtsi-cherez-nevsynovlenu-donku-shcho-vyrishyv-sud": "2026-12-19T11:22:51Z",
     "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky": "2026-12-19T13:15:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/380809-u-kharkovi-dvoie-maistriv-obmaniuvaly-pensioneriv-pid-chas-remontu-kompiuteriv-i-televizoriv-sud-vynis-vyrok": "2026-12-19T14:56:10Z",
+    "https://sud.ua/uk/news/sudova-praktyka/380817-prykordonnytsia-ne-ziavlialasia-na-sluzhbu-ale-otrymuvala-hroshove-zabezpechennia-sud-vynis-vyrok": "2026-12-19T16:24:38Z",
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
@@ -543,7 +555,6 @@
     "https://sud.ua/uk/news/ukraine/380821-dmytro-okipniak-ocholyv-departament-viiskovoi-osvity-i-nauky-minoborony": "2026-12-19T15:56:30Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
-    "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
     "https://t.me/KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "https://t.me/KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
