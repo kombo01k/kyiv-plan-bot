@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T13:15:16Z",
+  "last_post_at": "2026-12-19T13:57:51Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -396,27 +396,38 @@
       "telegram_message_id": 91,
       "title": "Франківськ: матір школярки оштрафували за постріл з рогатки в учительку",
       "url": "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky"
+    },
+    {
+      "id": "KyivCityOfficial/23709",
+      "photo_source": "generated",
+      "published_at": "2026-12-19T13:57:51Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "19 грудня о 13:50 у Києві скасовано повітряну тривогу, оголошену о 13:16 як дронову небезпеку; загроза тривала 34 хвилини.",
+      "telegram_message_id": 92,
+      "title": "Київ: оголошено відбій повітряної тривоги",
+      "url": "https://t.me/KyivCityOfficial/23709"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
+      "kyiv": 16,
       "ukraine": 16
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 2,
       "ua_laws": 14
     },
-    "kyiv_share": 0.4839,
-    "total_36h": 31,
-    "ukraine_share": 0.5161,
+    "kyiv_share": 0.5,
+    "total_36h": 32,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
@@ -449,6 +460,7 @@
     "KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
     "KyivCityOfficial/23707": "2026-12-19T07:39:01Z",
+    "KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "digest:2026-12-16:evening_2100": "2026-12-16T19:28:46Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
     "digest:2026-12-17:morning_0655": "2026-12-17T05:29:05Z",
@@ -480,7 +492,6 @@
     "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
     "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku": "2026-12-19T12:26:19Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
-    "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "https://t.me/KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
     "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
@@ -513,6 +524,7 @@
     "https://t.me/KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "https://t.me/KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
     "https://t.me/KyivCityOfficial/23707": "2026-12-19T07:39:01Z",
+    "https://t.me/KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81146": "2026-12-16T19:28:46Z",
     "https://t.me/suspilnenews/81147": "2026-12-16T19:28:46Z",
