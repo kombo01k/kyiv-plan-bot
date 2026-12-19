@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T15:22:56Z",
+  "last_post_at": "2026-12-19T15:56:30Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -444,29 +444,40 @@
       "telegram_message_id": 95,
       "title": "Дитина народилася після зникнення батька-військового безвісти: що каже роз’яснення щодо виплат",
       "url": "https://sud.ua/uk/news/ukraine/380811-dytyna-narodylasia-pislia-znyknennia-batka-viiskovoho-bezvisty-chy-maie-vona-pravo-na-ioho-hroshove-zabezpechennia"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380821-dmytro-okipniak-ocholyv-departament-viiskovoi-osvity-i-nauky-minoborony",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T15:56:30Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Дмитро Окіпняк очолив Департамент військової освіти і науки Міноборони після конкурсного відбору.",
+      "telegram_message_id": 96,
+      "title": "Дмитро Окіпняк очолив Департамент військової освіти і науки Міноборони",
+      "url": "https://sud.ua/uk/news/ukraine/380821-dmytro-okipniak-ocholyv-departament-viiskovoi-osvity-i-nauky-minoborony"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 17,
-      "ukraine": 18
+      "ukraine": 19
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 15,
       "ua_business": 2,
-      "ua_laws": 16
+      "ua_laws": 17
     },
-    "kyiv_share": 0.4857,
-    "total_36h": 35,
-    "ukraine_share": 0.5143,
+    "kyiv_share": 0.4722,
+    "total_36h": 36,
+    "ukraine_share": 0.5278,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
-    "KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
     "KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
@@ -529,10 +540,10 @@
     "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
     "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku": "2026-12-19T12:26:19Z",
     "https://sud.ua/uk/news/ukraine/380811-dytyna-narodylasia-pislia-znyknennia-batka-viiskovoho-bezvisty-chy-maie-vona-pravo-na-ioho-hroshove-zabezpechennia": "2026-12-19T15:22:56Z",
+    "https://sud.ua/uk/news/ukraine/380821-dmytro-okipniak-ocholyv-departament-viiskovoi-osvity-i-nauky-minoborony": "2026-12-19T15:56:30Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
-    "https://t.me/KyivCityOfficial/23665": "2026-12-16T15:30:14Z",
     "https://t.me/KyivCityOfficial/23666": "2026-12-16T17:57:17Z",
     "https://t.me/KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "https://t.me/KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
