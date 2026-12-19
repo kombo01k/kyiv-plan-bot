@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T11:55:23Z",
+  "last_post_at": "2026-12-19T12:26:19Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -372,22 +372,34 @@
       "telegram_message_id": 89,
       "title": "Індія пропонує обмежити алгоритми соцмереж і ШІ-чат-боти для дітей замість заборони",
       "url": "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T12:26:19Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Кабмін до 2027 року дозволив зберігати до 300 тонн пестицидів в одному приміщенні через атаки на склади.",
+      "telegram_message_id": 90,
+      "title": "Кабмін тимчасово спростив вимоги до зберігання пестицидів: до 300 тонн в одному приміщенні до 2027 року",
+      "url": "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 14
+      "ukraine": 15
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
       "ua_business": 2,
-      "ua_laws": 12
+      "ua_laws": 13
     },
-    "kyiv_share": 0.5172,
-    "total_36h": 29,
-    "ukraine_share": 0.4828,
+    "kyiv_share": 0.5,
+    "total_36h": 30,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -454,6 +466,7 @@
     "https://sud.ua/uk/news/ukraine/380767-splatit-za-broniuvannia-vakansii-i-robota-vasha-ukraintsiv-poperedyly-pro-shakhraistvo-z-pratsevlashtuvanniam-za-kordonom": "2026-12-19T06:34:48Z",
     "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy": "2026-12-19T09:58:42Z",
     "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
+    "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku": "2026-12-19T12:26:19Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
