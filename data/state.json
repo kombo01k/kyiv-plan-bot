@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T14:56:10Z",
+  "last_post_at": "2026-12-19T15:22:56Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -432,22 +432,34 @@
       "telegram_message_id": 94,
       "title": "Харків: двоє «майстрів» обманювали пенсіонерів під час ремонту техніки — вирок суду",
       "url": "https://sud.ua/uk/news/sudova-praktyka/380809-u-kharkovi-dvoie-maistriv-obmaniuvaly-pensioneriv-pid-chas-remontu-kompiuteriv-i-televizoriv-sud-vynis-vyrok"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380811-dytyna-narodylasia-pislia-znyknennia-batka-viiskovoho-bezvisty-chy-maie-vona-pravo-na-ioho-hroshove-zabezpechennia",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T15:22:56Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Дитина, народжена після зникнення батька-військового безвісти, має право на його грошове забезпечення: виплати за особистим розпорядженням або порівну між спадкоємцями.",
+      "telegram_message_id": 95,
+      "title": "Дитина народилася після зникнення батька-військового безвісти: що каже роз’яснення щодо виплат",
+      "url": "https://sud.ua/uk/news/ukraine/380811-dytyna-narodylasia-pislia-znyknennia-batka-viiskovoho-bezvisty-chy-maie-vona-pravo-na-ioho-hroshove-zabezpechennia"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 17,
-      "ukraine": 17
+      "ukraine": 18
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 15,
       "ua_business": 2,
-      "ua_laws": 15
+      "ua_laws": 16
     },
-    "kyiv_share": 0.5,
-    "total_36h": 34,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.4857,
+    "total_36h": 35,
+    "ukraine_share": 0.5143,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -516,6 +528,7 @@
     "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy": "2026-12-19T09:58:42Z",
     "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
     "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku": "2026-12-19T12:26:19Z",
+    "https://sud.ua/uk/news/ukraine/380811-dytyna-narodylasia-pislia-znyknennia-batka-viiskovoho-bezvisty-chy-maie-vona-pravo-na-ioho-hroshove-zabezpechennia": "2026-12-19T15:22:56Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23663": "2026-12-16T18:30:53Z",
     "https://t.me/KyivCityOfficial/23664": "2026-12-16T16:08:48Z",
