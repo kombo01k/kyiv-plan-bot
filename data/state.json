@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-19T08:28:17Z",
+  "last_post_at": "2026-12-19T09:03:34Z",
   "published_36h": [
     {
       "id": "digest:2026-12-18:morning_0655",
@@ -300,28 +300,39 @@
       "telegram_message_id": 83,
       "title": "Теракт у Києві: загинули троє військових і цивільний, підозру оголосили 66-річному чоловіку",
       "url": "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo",
+      "photo_source": "source_url",
+      "published_at": "2026-12-19T09:03:34Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Донька загиблого військового через 5 місяців після похорону влаштувала весілля за 100 м від могили та подала до суду позов про визнання батьківства; дружина померлого заперечує, доказів не надала.",
+      "telegram_message_id": 84,
+      "title": "Донька загиблого військового через 5 місяців після похорону влаштувала весілля за 100 метрів від могили батька, а згодом пішла до суду визнавати батьківство",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 8
+      "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
       "ua_business": 1,
-      "ua_laws": 7
+      "ua_laws": 8
     },
-    "kyiv_share": 0.6522,
-    "total_36h": 23,
-    "ukraine_share": 0.3478,
+    "kyiv_share": 0.625,
+    "total_36h": 24,
+    "ukraine_share": 0.375,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
-    "KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
     "KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
@@ -375,6 +386,7 @@
     "https://sud.ua/uk/news/sudova-praktyka/380529-cholovik-skarzhyvsia-na-vadu-sertsia-ta-hipertoniiu-ale-vlk-vkazala-lyshe-vykryvlennia-nosovoi-perehorodky-chomu-sud-vidmovyv-u-skasuvanni-pryzovu": "2026-12-16T14:39:44Z",
     "https://sud.ua/uk/news/sudova-praktyka/380577-na-lvivshchyni-sud-uviaznyv-viiskovoho-iakyi-zalyshyv-chastynu-pid-chas-povitrianoi-tryvohy": "2026-12-16T19:59:54Z",
     "https://sud.ua/uk/news/sudova-praktyka/380741-zhinka-pozychyla-avtomobil-pobratymam-znykloho-bezvisty-cholovika-otrymala-chotyry-shtrafy-za-perevyshchennia-shvydkosti": "2026-12-18T16:31:08Z",
+    "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo": "2026-12-19T09:03:34Z",
     "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi": "2026-12-17T16:01:58Z",
     "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
@@ -382,7 +394,6 @@
     "https://sud.ua/uk/news/ukraine/380767-splatit-za-broniuvannia-vakansii-i-robota-vasha-ukraintsiv-poperedyly-pro-shakhraistvo-z-pratsevlashtuvanniam-za-kordonom": "2026-12-19T06:34:48Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23643": "2026-12-16T09:41:07Z",
-    "https://t.me/KyivCityOfficial/23645": "2026-12-16T08:44:11Z",
     "https://t.me/KyivCityOfficial/23654": "2026-12-16T10:38:05Z",
     "https://t.me/KyivCityOfficial/23655": "2026-12-16T13:44:12Z",
     "https://t.me/KyivCityOfficial/23656": "2026-12-16T12:36:39Z",
