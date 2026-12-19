@@ -26,90 +26,6 @@
   "last_post_at": "2026-12-18T21:00:01Z",
   "published_36h": [
     {
-      "id": "KyivCityOfficial/23675",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-17T10:30:26Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "17 грудня Київрада розгляне безоплатний проїзд у громадському транспорті Києва за держпрограмою «Державні маршрути підтримки»; ключова умова — компенсація від держави.",
-      "telegram_message_id": 50,
-      "title": "Київрада розгляне безоплатний проїзд у громадському транспорті за держпрограмою",
-      "url": "https://t.me/KyivCityOfficial/23675"
-    },
-    {
-      "id": "KyivCityOfficial/23674",
-      "photo_source": "generated",
-      "published_at": "2026-12-17T11:12:45Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Проєкт бюджету Києва на 2027 рік: доходи понад 133 млрд грн (+27 млрд до стартового 2026-го), видатки майже 131 млрд, резервний фонд 1,47 млрд, капітальні видатки 24,7 млрд.",
-      "telegram_message_id": 51,
-      "title": "Бюджет Києва–2027: доходи понад 133 млрд грн, резервний фонд — 1,47 млрд",
-      "url": "https://t.me/KyivCityOfficial/23674"
-    },
-    {
-      "id": "KyivCityOfficial/23673",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-17T12:02:03Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Київрада розгляне зміни до програми «Турбота. Назустріч киянам»: 20 000 грн на зарядні станції для родин з дітьми з інвалідністю підгрупи А та малозабезпечених, а також зимову реабілітацію.",
-      "telegram_message_id": 52,
-      "title": "Київрада розгляне зміни до програми «Турбота. Назустріч киянам»: 20 000 грн на зарядні станції та зимову реабілітацію",
-      "url": "https://t.me/KyivCityOfficial/23673"
-    },
-    {
-      "id": "KyivCityOfficial/23676",
-      "photo_source": "source_url",
-      "published_at": "2026-12-17T13:28:46Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "18 грудня в Києві туман із видимістю 200–500 м (I рівень небезпечності), вночі та вранці ожеледиця, 1–3° тепла; водіям і пішоходам — заходи безпеки.",
-      "telegram_message_id": 53,
-      "title": "Туман у Києві 18 грудня: видимість 200–500 м, ожеледиця на дорогах",
-      "url": "https://t.me/KyivCityOfficial/23676"
-    },
-    {
-      "id": "KyivCityOfficial/23667",
-      "photo_source": "generated",
-      "published_at": "2026-12-17T14:19:50Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "17 грудня о 02:04 у Києві оголошено ракетну загрозу; заклик негайно пройти в укриття.",
-      "telegram_message_id": 54,
-      "title": "Ракетна загроза в Києві: негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23667"
-    },
-    {
-      "id": "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-17T15:10:20Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "З 18 грудня 2026 року проїзд між Києвом і Броварами та Києвом і Бучею стає безоплатним; інші міжміські маршрути запустять найближчим часом.",
-      "telegram_message_id": 55,
-      "title": "З 18 грудня проїзд між Києвом та Броварами і Бучею буде безоплатним",
-      "url": "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi",
-      "photo_source": "source_url",
-      "published_at": "2026-12-17T16:01:58Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "У Раді зареєстровано законопроєкт про безоплатну передачу землі під багатоповерхівками співвласникам із забороною продажу.",
-      "telegram_message_id": 56,
-      "title": "Землю під багатоповерхівками хочуть передати мешканцям безоплатно, але без права продажу",
-      "url": "https://sud.ua/uk/news/ukraine/380638-zemliu-pid-bahatopoverkhivkamy-khochut-bezoplatno-peredavaty-meshkantsiam-ale-prodavaty-ii-bude-ne-mozhna-shcho-proponuiut-u-radi"
-    },
-    {
       "id": "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky",
       "photo_source": "source_url",
       "published_at": "2026-12-17T17:58:20Z",
@@ -364,18 +280,18 @@
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
-      "ukraine": 9
+      "kyiv": 14,
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 16,
-      "ua_business": 2,
-      "ua_laws": 7
+      "kyiv_utility": 11,
+      "ua_business": 1,
+      "ua_laws": 6
     },
-    "kyiv_share": 0.6786,
-    "total_36h": 28,
-    "ukraine_share": 0.3214,
+    "kyiv_share": 0.6667,
+    "total_36h": 21,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
