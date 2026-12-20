@@ -22,12 +22,12 @@
       "morning_0655": true
     },
     "2026-12-20": {
-      "evening_2100": false,
+      "evening_2100": true,
       "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T18:35:51Z",
+  "last_post_at": "2026-12-20T19:30:42Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23707",
@@ -484,22 +484,34 @@
       "telegram_message_id": 118,
       "title": "НБУ за тиждень продав $1,59 млрд на міжбанку",
       "url": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/"
+    },
+    {
+      "id": "digest:2026-12-20:evening_2100",
+      "photo_source": "source_url",
+      "published_at": "2026-12-20T19:30:42Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Київ: двоє постраждалих; IRIS-T з Німеччини; 10 млрд грн на інфраструктуру",
+      "telegram_message_id": 119,
+      "title": "Вечірній дайджест Києва — головне",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
+      "kyiv": 12,
       "ukraine": 27
     },
     "by_rubric": {
-      "kyiv_digest": 1,
+      "kyiv_digest": 2,
       "kyiv_utility": 10,
       "ua_business": 4,
       "ua_laws": 23
     },
-    "kyiv_share": 0.2895,
-    "total_36h": 38,
-    "ukraine_share": 0.7105,
+    "kyiv_share": 0.3077,
+    "total_36h": 39,
+    "ukraine_share": 0.6923,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -534,6 +546,7 @@
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
+    "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "https://epravda.com.ua/biznes/prezident-doruchiv-virishiti-pitannya-iz-bezoplatnim-projizdom-u-privatnih-marshrutkah-u-kiyevi-828872/": "2026-12-18T14:15:10Z",
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
@@ -648,6 +661,21 @@
     "https://t.me/suspilnenews/81304": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81305": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81306": "2026-12-20T05:07:10Z",
+    "https://t.me/suspilnenews/81325": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81326": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81327": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81328": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81329": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81330": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81331": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81332": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81333": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81334": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81335": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81336": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81337": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81338": "2026-12-20T19:30:42Z",
+    "https://t.me/suspilnenews/81339": "2026-12-20T19:30:42Z",
     "suspilnenews/81201": "2026-12-17T19:32:48Z",
     "suspilnenews/81202": "2026-12-17T19:32:48Z",
     "suspilnenews/81203": "2026-12-17T19:32:48Z",
@@ -698,6 +726,21 @@
     "suspilnenews/81303": "2026-12-20T05:07:10Z",
     "suspilnenews/81304": "2026-12-20T05:07:10Z",
     "suspilnenews/81305": "2026-12-20T05:07:10Z",
-    "suspilnenews/81306": "2026-12-20T05:07:10Z"
+    "suspilnenews/81306": "2026-12-20T05:07:10Z",
+    "suspilnenews/81325": "2026-12-20T19:30:42Z",
+    "suspilnenews/81326": "2026-12-20T19:30:42Z",
+    "suspilnenews/81327": "2026-12-20T19:30:42Z",
+    "suspilnenews/81328": "2026-12-20T19:30:42Z",
+    "suspilnenews/81329": "2026-12-20T19:30:42Z",
+    "suspilnenews/81330": "2026-12-20T19:30:42Z",
+    "suspilnenews/81331": "2026-12-20T19:30:42Z",
+    "suspilnenews/81332": "2026-12-20T19:30:42Z",
+    "suspilnenews/81333": "2026-12-20T19:30:42Z",
+    "suspilnenews/81334": "2026-12-20T19:30:42Z",
+    "suspilnenews/81335": "2026-12-20T19:30:42Z",
+    "suspilnenews/81336": "2026-12-20T19:30:42Z",
+    "suspilnenews/81337": "2026-12-20T19:30:42Z",
+    "suspilnenews/81338": "2026-12-20T19:30:42Z",
+    "suspilnenews/81339": "2026-12-20T19:30:42Z"
   }
 }
