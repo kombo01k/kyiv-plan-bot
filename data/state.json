@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T16:48:40Z",
+  "last_post_at": "2026-12-20T17:40:45Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23706",
@@ -484,27 +484,38 @@
       "telegram_message_id": 116,
       "title": "Україна очікує майже 10 млрд євро від ЄС наступного тижня — Зеленський",
       "url": "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu",
+      "photo_source": "source_url",
+      "published_at": "2026-12-20T17:40:45Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Відкриття ФОП працівником не вимагає повідомлення роботодавця чи бухгалтерії, якщо інше не передбачено трудовим договором (ст. 21 КЗпП).",
+      "telegram_message_id": 117,
+      "title": "Працівник відкрив ФОП: чи потрібно повідомляти роботодавця та бухгалтерію",
+      "url": "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 12,
-      "ukraine": 26
+      "ukraine": 27
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 11,
       "ua_business": 3,
-      "ua_laws": 23
+      "ua_laws": 24
     },
-    "kyiv_share": 0.3158,
-    "total_36h": 38,
-    "ukraine_share": 0.6842,
+    "kyiv_share": 0.3077,
+    "total_36h": 39,
+    "ukraine_share": 0.6923,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
     "KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
     "KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
@@ -567,10 +578,10 @@
     "https://sud.ua/uk/news/ukraine/380822-stari-trudovi-knyzhky-mozhut-zbilshyty-pensiiu-iaki-dokumenty-potribno-zberehty": "2026-12-19T17:52:14Z",
     "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy": "2026-12-20T06:35:10Z",
     "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym": "2026-12-20T14:20:45Z",
+    "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu": "2026-12-20T17:40:45Z",
     "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky": "2026-12-20T15:59:16Z",
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
-    "https://t.me/KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "https://t.me/KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
     "https://t.me/KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
     "https://t.me/KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
