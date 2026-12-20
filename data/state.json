@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T12:26:11Z",
+  "last_post_at": "2026-12-20T13:20:29Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23706",
@@ -424,22 +424,34 @@
       "telegram_message_id": 111,
       "title": "Туман у Києві 21 грудня: видимість 200–500 м, I рівень небезпеки",
       "url": "https://t.me/KyivCityOfficial/23728"
+    },
+    {
+      "id": "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-20T13:20:29Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "З 21 грудня безоплатний проїзд у Києві не поширюється на маршрутки та міську кільцеву електричку.",
+      "telegram_message_id": 112,
+      "title": "З 21 грудня безоплатний проїзд у Києві не поширюватиметься на маршрутки та електричку",
+      "url": "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 11,
-      "ukraine": 22
+      "ukraine": 23
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 10,
-      "ua_business": 2,
+      "ua_business": 3,
       "ua_laws": 20
     },
-    "kyiv_share": 0.3333,
-    "total_36h": 33,
-    "ukraine_share": 0.6667,
+    "kyiv_share": 0.3235,
+    "total_36h": 34,
+    "ukraine_share": 0.6765,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -483,6 +495,7 @@
     "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/": "2026-12-17T15:10:20Z",
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
     "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/": "2026-12-19T07:58:56Z",
+    "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
     "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/": "2026-12-19T11:55:23Z",
     "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu": "2026-12-17T18:32:27Z",
     "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
