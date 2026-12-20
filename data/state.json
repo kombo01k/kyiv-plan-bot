@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T05:57:00Z",
+  "last_post_at": "2026-12-20T06:35:10Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul",
-      "photo_source": "source_url",
-      "published_at": "2026-12-18T18:30:25Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Чергування у вихідні дозволені лише у виняткових випадках, не частіше разу на місяць, з відгулом протягом 10 днів.",
-      "telegram_message_id": 75,
-      "title": "Чергування у вихідні: не частіше разу на місяць і відгул протягом 10 днів",
-      "url": "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul"
-    },
     {
       "id": "digest:2026-12-18:evening_2100",
       "photo_source": "source_url",
@@ -352,6 +340,18 @@
       "telegram_message_id": 102,
       "title": "Різдвяний супермісяць над Україною: рідкісне явище в ніч на 24 грудня",
       "url": "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy",
+      "photo_source": "source_url",
+      "published_at": "2026-12-20T06:35:10Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 2027 року платіжні термінали для ФОПів залишаються добровільними: нові вимоги не зобов’язують усіх підприємців встановлювати обладнання.",
+      "telegram_message_id": 103,
+      "title": "Платіжний термінал для ФОПів: встановлення залишається добровільним",
+      "url": "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy"
     }
   ],
   "quota_stats": {
@@ -435,6 +435,7 @@
     "https://sud.ua/uk/news/ukraine/380811-dytyna-narodylasia-pislia-znyknennia-batka-viiskovoho-bezvisty-chy-maie-vona-pravo-na-ioho-hroshove-zabezpechennia": "2026-12-19T15:22:56Z",
     "https://sud.ua/uk/news/ukraine/380821-dmytro-okipniak-ocholyv-departament-viiskovoi-osvity-i-nauky-minoborony": "2026-12-19T15:56:30Z",
     "https://sud.ua/uk/news/ukraine/380822-stari-trudovi-knyzhky-mozhut-zbilshyty-pensiiu-iaki-dokumenty-potribno-zberehty": "2026-12-19T17:52:14Z",
+    "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy": "2026-12-20T06:35:10Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "https://t.me/KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
