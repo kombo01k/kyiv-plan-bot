@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T13:20:29Z",
+  "last_post_at": "2026-12-20T14:20:45Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23706",
@@ -436,30 +436,38 @@
       "telegram_message_id": 112,
       "title": "З 21 грудня безоплатний проїзд у Києві не поширюватиметься на маршрутки та електричку",
       "url": "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym",
+      "photo_source": "source_url",
+      "published_at": "2026-12-20T14:20:45Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Після сплати штрафу ТЦК розшук у «Резерв+» може не зникнути: потрібно перевірити зарахування платежу та звернутися до ТЦК із заявою про зняття статусу.",
+      "telegram_message_id": 113,
+      "title": "Сплатили штраф ТЦК, а розшук у «Резерв+» не зник: що робити",
+      "url": "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 11,
-      "ukraine": 23
+      "ukraine": 24
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 10,
       "ua_business": 3,
-      "ua_laws": 20
+      "ua_laws": 21
     },
-    "kyiv_share": 0.3235,
-    "total_36h": 34,
-    "ukraine_share": 0.6765,
+    "kyiv_share": 0.3143,
+    "total_36h": 35,
+    "ukraine_share": 0.6857,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
-    "KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
-    "KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
-    "KyivCityOfficial/23676": "2026-12-17T13:28:46Z",
     "KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
     "KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
@@ -523,11 +531,8 @@
     "https://sud.ua/uk/news/ukraine/380821-dmytro-okipniak-ocholyv-departament-viiskovoi-osvity-i-nauky-minoborony": "2026-12-19T15:56:30Z",
     "https://sud.ua/uk/news/ukraine/380822-stari-trudovi-knyzhky-mozhut-zbilshyty-pensiiu-iaki-dokumenty-potribno-zberehty": "2026-12-19T17:52:14Z",
     "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy": "2026-12-20T06:35:10Z",
+    "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym": "2026-12-20T14:20:45Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
-    "https://t.me/KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
-    "https://t.me/KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
-    "https://t.me/KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
-    "https://t.me/KyivCityOfficial/23676": "2026-12-17T13:28:46Z",
     "https://t.me/KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "https://t.me/KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
     "https://t.me/KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
