@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T07:40:43Z",
+  "last_post_at": "2026-12-20T08:30:55Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23702",
@@ -352,22 +352,34 @@
       "telegram_message_id": 104,
       "title": "Київ: відбій повітряної тривоги",
       "url": "https://t.me/KyivCityOfficial/23721"
+    },
+    {
+      "id": "KyivCityOfficial/23723",
+      "photo_source": "generated",
+      "published_at": "2026-12-20T08:30:55Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "20 грудня в Голосіївському районі Києва медики надали допомогу одному постраждалому на місці без госпіталізації.",
+      "telegram_message_id": 105,
+      "title": "Голосіївський район: медики надали допомогу одному постраждалому на місці",
+      "url": "https://t.me/KyivCityOfficial/23723"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 7,
+      "kyiv": 8,
       "ukraine": 20
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 6,
+      "kyiv_utility": 7,
       "ua_business": 1,
       "ua_laws": 19
     },
-    "kyiv_share": 0.2593,
-    "total_36h": 27,
-    "ukraine_share": 0.7407,
+    "kyiv_share": 0.2857,
+    "total_36h": 28,
+    "ukraine_share": 0.7143,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -375,7 +387,6 @@
     "KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
     "KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
-    "KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
     "KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
     "KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
@@ -402,6 +413,7 @@
     "KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
     "KyivCityOfficial/23721": "2026-12-20T07:40:43Z",
+    "KyivCityOfficial/23723": "2026-12-20T08:30:55Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
@@ -440,7 +452,6 @@
     "https://t.me/KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "https://t.me/KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
     "https://t.me/KyivCityOfficial/23669": "2026-12-17T08:39:32Z",
-    "https://t.me/KyivCityOfficial/23671": "2026-12-17T07:47:54Z",
     "https://t.me/KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
     "https://t.me/KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "https://t.me/KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
@@ -467,6 +478,7 @@
     "https://t.me/KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "https://t.me/KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
     "https://t.me/KyivCityOfficial/23721": "2026-12-20T07:40:43Z",
+    "https://t.me/KyivCityOfficial/23723": "2026-12-20T08:30:55Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81201": "2026-12-17T19:32:48Z",
     "https://t.me/suspilnenews/81202": "2026-12-17T19:32:48Z",
