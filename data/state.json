@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T11:54:59Z",
+  "last_post_at": "2026-12-20T12:26:11Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23706",
@@ -412,22 +412,34 @@
       "telegram_message_id": 110,
       "title": "Подільський район: уламки БпЛА впали в річку, постраждалих немає",
       "url": "https://t.me/KyivCityOfficial/23727"
+    },
+    {
+      "id": "KyivCityOfficial/23728",
+      "photo_source": "source_url",
+      "published_at": "2026-12-20T12:26:11Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "21 грудня вночі та вранці в Києві туман із видимістю 200–500 м, I рівень небезпеки; рекомендації водіям і пішоходам.",
+      "telegram_message_id": 111,
+      "title": "Туман у Києві 21 грудня: видимість 200–500 м, I рівень небезпеки",
+      "url": "https://t.me/KyivCityOfficial/23728"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 10,
+      "kyiv": 11,
       "ukraine": 22
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 9,
+      "kyiv_utility": 10,
       "ua_business": 2,
       "ua_laws": 20
     },
-    "kyiv_share": 0.3125,
-    "total_36h": 32,
-    "ukraine_share": 0.6875,
+    "kyiv_share": 0.3333,
+    "total_36h": 33,
+    "ukraine_share": 0.6667,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -435,7 +447,6 @@
     "KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
     "KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
-    "KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "KyivCityOfficial/23676": "2026-12-17T13:28:46Z",
     "KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
@@ -463,6 +474,7 @@
     "KyivCityOfficial/23724": "2026-12-20T10:26:41Z",
     "KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
+    "KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
@@ -502,7 +514,6 @@
     "https://t.me/KyivCityOfficial/23667": "2026-12-17T14:19:50Z",
     "https://t.me/KyivCityOfficial/23668": "2026-12-17T14:19:39Z",
     "https://t.me/KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
-    "https://t.me/KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "https://t.me/KyivCityOfficial/23676": "2026-12-17T13:28:46Z",
     "https://t.me/KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "https://t.me/KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
@@ -530,6 +541,7 @@
     "https://t.me/KyivCityOfficial/23724": "2026-12-20T10:26:41Z",
     "https://t.me/KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "https://t.me/KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
+    "https://t.me/KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81201": "2026-12-17T19:32:48Z",
     "https://t.me/suspilnenews/81202": "2026-12-17T19:32:48Z",
