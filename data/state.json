@@ -27,32 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T17:40:45Z",
+  "last_post_at": "2026-12-20T18:35:51Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23706",
-      "photo_source": "generated",
-      "published_at": "2026-12-19T05:58:02Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "18 грудня о 06:18 у Києві скасовано повітряну тривогу, оголошену о 05:44 як дронову небезпеку; загроза тривала 34 хвилини.",
-      "telegram_message_id": 79,
-      "title": "Київ: відбій повітряної тривоги",
-      "url": "https://t.me/KyivCityOfficial/23706"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380767-splatit-za-broniuvannia-vakansii-i-robota-vasha-ukraintsiv-poperedyly-pro-shakhraistvo-z-pratsevlashtuvanniam-za-kordonom",
-      "photo_source": "source_url",
-      "published_at": "2026-12-19T06:34:48Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Шахраї виманюють гроші за «бронювання вакансії» при працевлаштуванні українців за кордоном; легальні роботодавці не беруть плату за доступ до вакансії.",
-      "telegram_message_id": 80,
-      "title": "Українців попередили про шахрайство з працевлаштуванням за кордоном: оплата за «бронювання вакансії»",
-      "url": "https://sud.ua/uk/news/ukraine/380767-splatit-za-broniuvannia-vakansii-i-robota-vasha-ukraintsiv-poperedyly-pro-shakhraistvo-z-pratsevlashtuvanniam-za-kordonom"
-    },
     {
       "id": "KyivCityOfficial/23707",
       "photo_source": "pillow_fallback",
@@ -496,22 +472,34 @@
       "telegram_message_id": 117,
       "title": "Працівник відкрив ФОП: чи потрібно повідомляти роботодавця та бухгалтерію",
       "url": "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu"
+    },
+    {
+      "id": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-20T18:35:51Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "НБУ з 14 по 18 грудня продав $1,59 млрд на міжбанку і купив $0,8 млн — чистий продаж понад $1,5 млрд за тиждень.",
+      "telegram_message_id": 118,
+      "title": "НБУ за тиждень продав $1,59 млрд на міжбанку",
+      "url": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
+      "kyiv": 11,
       "ukraine": 27
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 11,
-      "ua_business": 3,
-      "ua_laws": 24
+      "kyiv_utility": 10,
+      "ua_business": 4,
+      "ua_laws": 23
     },
-    "kyiv_share": 0.3077,
-    "total_36h": 39,
-    "ukraine_share": 0.6923,
+    "kyiv_share": 0.2895,
+    "total_36h": 38,
+    "ukraine_share": 0.7105,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -549,10 +537,10 @@
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "https://epravda.com.ua/biznes/prezident-doruchiv-virishiti-pitannya-iz-bezoplatnim-projizdom-u-privatnih-marshrutkah-u-kiyevi-828872/": "2026-12-18T14:15:10Z",
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
+    "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
     "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/": "2026-12-19T07:58:56Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
     "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/": "2026-12-19T11:55:23Z",
-    "https://sud.ua/uk/news/abroad/380655-zakleila-skotchem-roty-shestyrichnym-ditiam-bo-halasuvaly-u-shvetsii-vchytelku-zvilnyly-ta-zmusyly-platyty-kompensatsiiu": "2026-12-17T18:32:27Z",
     "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
     "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv": "2026-12-19T17:24:53Z",
     "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv": "2026-12-19T16:59:37Z",
@@ -566,7 +554,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380809-u-kharkovi-dvoie-maistriv-obmaniuvaly-pensioneriv-pid-chas-remontu-kompiuteriv-i-televizoriv-sud-vynis-vyrok": "2026-12-19T14:56:10Z",
     "https://sud.ua/uk/news/sudova-praktyka/380817-prykordonnytsia-ne-ziavlialasia-na-sluzhbu-ale-otrymuvala-hroshove-zabezpechennia-sud-vynis-vyrok": "2026-12-19T16:24:38Z",
     "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
-    "https://sud.ua/uk/news/ukraine/380645-u-reiestri-deklaratsii-teper-mozhna-avtomatychno-porivniuvaty-statky-posadovtsiv-za-rizni-roky": "2026-12-17T17:58:20Z",
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
     "https://sud.ua/uk/news/ukraine/380759-kliient-spilkuvavsia-z-advokatom-rosiiskoiu-a-potim-poskarzhyvsia-shcho-toi-ne-hovoryv-ukrainskoiu-porushennia-pidtverdylosia": "2026-12-19T07:59:31Z",
     "https://sud.ua/uk/news/ukraine/380767-splatit-za-broniuvannia-vakansii-i-robota-vasha-ukraintsiv-poperedyly-pro-shakhraistvo-z-pratsevlashtuvanniam-za-kordonom": "2026-12-19T06:34:48Z",
