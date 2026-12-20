@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T14:20:45Z",
+  "last_post_at": "2026-12-20T15:07:20Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23706",
@@ -448,22 +448,34 @@
       "telegram_message_id": 113,
       "title": "Сплатили штраф ТЦК, а розшук у «Резерв+» не зник: що робити",
       "url": "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym"
+    },
+    {
+      "id": "KyivCityOfficial/23729",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-20T15:07:20Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "20 грудня внаслідок атак на Київ двоє постраждалих, серед них 15-річна дівчина — допомога амбулаторна; раніше в Голосіївському районі уламки БпЛА пошкодили авто, один постраждалий без госпіталізації.",
+      "telegram_message_id": 114,
+      "title": "Атаки на Київ: двоє постраждалих за день, серед них 15-річна дівчина",
+      "url": "https://t.me/KyivCityOfficial/23729"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
+      "kyiv": 12,
       "ukraine": 24
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 10,
+      "kyiv_utility": 11,
       "ua_business": 3,
       "ua_laws": 21
     },
-    "kyiv_share": 0.3143,
-    "total_36h": 35,
-    "ukraine_share": 0.6857,
+    "kyiv_share": 0.3333,
+    "total_36h": 36,
+    "ukraine_share": 0.6667,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -495,6 +507,7 @@
     "KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
     "KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
+    "KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
@@ -560,6 +573,7 @@
     "https://t.me/KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "https://t.me/KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
     "https://t.me/KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
+    "https://t.me/KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81201": "2026-12-17T19:32:48Z",
     "https://t.me/suspilnenews/81202": "2026-12-17T19:32:48Z",
