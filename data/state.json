@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T10:26:53Z",
+  "last_post_at": "2026-12-20T10:57:07Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23706",
@@ -388,22 +388,34 @@
       "telegram_message_id": 108,
       "title": "Українців у Німеччині просять підтвердити доходи та нерухомість через «Дію»",
       "url": "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu"
+    },
+    {
+      "id": "KyivCityOfficial/23726",
+      "photo_source": "generated",
+      "published_at": "2026-12-20T10:57:07Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "20 грудня о 10:42 у Києві скасовано повітряну тривогу, оголошену о 10:08 як дронову небезпеку; загроза тривала 34 хвилини.",
+      "telegram_message_id": 109,
+      "title": "Київ: відбій повітряної тривоги",
+      "url": "https://t.me/KyivCityOfficial/23726"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 8,
+      "kyiv": 9,
       "ukraine": 22
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 7,
+      "kyiv_utility": 8,
       "ua_business": 2,
       "ua_laws": 20
     },
-    "kyiv_share": 0.2667,
-    "total_36h": 30,
-    "ukraine_share": 0.7333,
+    "kyiv_share": 0.2903,
+    "total_36h": 31,
+    "ukraine_share": 0.7097,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -413,7 +425,6 @@
     "KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
     "KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
-    "KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
     "KyivCityOfficial/23676": "2026-12-17T13:28:46Z",
     "KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
@@ -439,6 +450,7 @@
     "KyivCityOfficial/23722": "2026-12-20T09:25:07Z",
     "KyivCityOfficial/23723": "2026-12-20T08:30:55Z",
     "KyivCityOfficial/23724": "2026-12-20T10:26:41Z",
+    "KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "digest:2026-12-17:evening_2100": "2026-12-17T19:32:48Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
@@ -480,7 +492,6 @@
     "https://t.me/KyivCityOfficial/23672": "2026-12-17T14:19:37Z",
     "https://t.me/KyivCityOfficial/23673": "2026-12-17T12:02:03Z",
     "https://t.me/KyivCityOfficial/23674": "2026-12-17T11:12:45Z",
-    "https://t.me/KyivCityOfficial/23675": "2026-12-17T10:30:26Z",
     "https://t.me/KyivCityOfficial/23676": "2026-12-17T13:28:46Z",
     "https://t.me/KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "https://t.me/KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
@@ -506,6 +517,7 @@
     "https://t.me/KyivCityOfficial/23722": "2026-12-20T09:25:07Z",
     "https://t.me/KyivCityOfficial/23723": "2026-12-20T08:30:55Z",
     "https://t.me/KyivCityOfficial/23724": "2026-12-20T10:26:41Z",
+    "https://t.me/KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81201": "2026-12-17T19:32:48Z",
     "https://t.me/suspilnenews/81202": "2026-12-17T19:32:48Z",
