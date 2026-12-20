@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-13": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-20T15:07:20Z",
+  "last_post_at": "2026-12-20T15:59:16Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23706",
@@ -460,22 +460,34 @@
       "telegram_message_id": 114,
       "title": "Атаки на Київ: двоє постраждалих за день, серед них 15-річна дівчина",
       "url": "https://t.me/KyivCityOfficial/23729"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky",
+      "photo_source": "source_url",
+      "published_at": "2026-12-20T15:59:16Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Українці, які працювали після пенсійного віку без своєчасного оформлення пенсії, ризикують втратити виплати за минулі роки.",
+      "telegram_message_id": 115,
+      "title": "Пенсія за минулі роки: хто ризикує втратити виплати, якщо працював після пенсійного віку",
+      "url": "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 12,
-      "ukraine": 24
+      "ukraine": 25
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 11,
       "ua_business": 3,
-      "ua_laws": 21
+      "ua_laws": 22
     },
-    "kyiv_share": 0.3333,
-    "total_36h": 36,
-    "ukraine_share": 0.6667,
+    "kyiv_share": 0.3243,
+    "total_36h": 37,
+    "ukraine_share": 0.6757,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -513,7 +525,6 @@
     "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "https://epravda.com.ua/biznes/prezident-doruchiv-virishiti-pitannya-iz-bezoplatnim-projizdom-u-privatnih-marshrutkah-u-kiyevi-828872/": "2026-12-18T14:15:10Z",
-    "https://epravda.com.ua/biznes/vid-18-grudnya-z-kiyeva-mozhna-bude-distatisya-bezoplatno-do-brovariv-ta-buchi-828826/": "2026-12-17T15:10:20Z",
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
     "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/": "2026-12-19T07:58:56Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
@@ -545,6 +556,7 @@
     "https://sud.ua/uk/news/ukraine/380822-stari-trudovi-knyzhky-mozhut-zbilshyty-pensiiu-iaki-dokumenty-potribno-zberehty": "2026-12-19T17:52:14Z",
     "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy": "2026-12-20T06:35:10Z",
     "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym": "2026-12-20T14:20:45Z",
+    "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky": "2026-12-20T15:59:16Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23677": "2026-12-17T17:07:18Z",
     "https://t.me/KyivCityOfficial/23680": "2026-12-18T06:10:17Z",
