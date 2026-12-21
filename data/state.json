@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-14": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T15:37:02Z",
+  "last_post_at": "2026-12-21T16:34:14Z",
   "published_36h": [
     {
       "id": "digest:2026-12-20:morning_0655",
@@ -400,28 +400,39 @@
       "telegram_message_id": 131,
       "title": "Лівий берег Києва: через витік на Будівельників знизився тиск води, бригада на місці",
       "url": "https://t.me/KyivCityOfficial/23735"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu",
+      "photo_source": "source_url",
+      "published_at": "2026-12-21T16:34:14Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 21 грудня в Україні призупинено іспити з державної мови через відновлення конкурсів на держслужбу; дата відкриття реєстрації невідома.",
+      "telegram_message_id": 132,
+      "title": "Іспити з державної мови призупиняють із 21 грудня: коли відкриють реєстрацію",
+      "url": "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 16
+      "ukraine": 17
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 12,
       "ua_business": 4,
-      "ua_laws": 12
+      "ua_laws": 13
     },
-    "kyiv_share": 0.4839,
-    "total_36h": 31,
-    "ukraine_share": 0.5161,
+    "kyiv_share": 0.4688,
+    "total_36h": 32,
+    "ukraine_share": 0.5312,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
-    "KyivCityOfficial/23696": "2026-12-18T15:59:53Z",
     "KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
     "KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
@@ -462,7 +473,6 @@
     "https://sud.ua/uk/news/publication/380891-odesytka-vidbulasia-shtrafom-595-hrn-za-dvi-ihrovi-hranaty-a-viiskovyi-zaplatyt-17-tysiach-za-saliut-iak-sudy-karaiut-za-pirotekhniku": "2026-12-21T12:08:14Z",
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener": "2026-12-19T10:56:39Z",
-    "https://sud.ua/uk/news/sudova-praktyka/380741-zhinka-pozychyla-avtomobil-pobratymam-znykloho-bezvisty-cholovika-otrymala-chotyry-shtrafy-za-perevyshchennia-shvydkosti": "2026-12-18T16:31:08Z",
     "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo": "2026-12-19T09:03:34Z",
     "https://sud.ua/uk/news/sudova-praktyka/380796-cholovik-utrymuvav-trokh-ditei-ale-ttsk-vidmovyv-u-vidstrochtsi-cherez-nevsynovlenu-donku-shcho-vyrishyv-sud": "2026-12-19T11:22:51Z",
     "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky": "2026-12-19T13:15:16Z",
@@ -483,9 +493,9 @@
     "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu": "2026-12-20T17:40:45Z",
     "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky": "2026-12-20T15:59:16Z",
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
+    "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
-    "https://t.me/KyivCityOfficial/23696": "2026-12-18T15:59:53Z",
     "https://t.me/KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
     "https://t.me/KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "https://t.me/KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
