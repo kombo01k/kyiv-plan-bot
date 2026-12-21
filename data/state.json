@@ -27,32 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T04:48:57Z",
+  "last_post_at": "2026-12-21T05:44:59Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv",
-      "photo_source": "source_url",
-      "published_at": "2026-12-19T16:59:37Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Німеччина депортувала найбільшу за п’ять років групу українців; причина не пов’язана з ухиленням від військової служби чи дезертирством.",
-      "telegram_message_id": 98,
-      "title": "Німеччина депортувала найбільшу за п’ять років групу українців",
-      "url": "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv"
-    },
-    {
-      "id": "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv",
-      "photo_source": "source_url",
-      "published_at": "2026-12-19T17:24:53Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Samsung використала фото Дуа Ліпи на коробках телевізорів; компанії загрожує позов на 15 млн доларів, суд врахував її партнерство з Apple.",
-      "telegram_message_id": 99,
-      "title": "Samsung використала фото Дуа Ліпи на коробках телевізорів: компанії загрожує позов на 15 млн доларів",
-      "url": "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/380822-stari-trudovi-knyzhky-mozhut-zbilshyty-pensiiu-iaki-dokumenty-potribno-zberehty",
       "photo_source": "source_url",
@@ -316,22 +292,34 @@
       "telegram_message_id": 121,
       "title": "Ранковий дайджест Києва — головне на 21.12",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn",
+      "photo_source": "source_url",
+      "published_at": "2026-12-21T05:44:59Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд присудив жінці понад 35 тис. грн після відмови від заселення в номер у Карпатах за 24 тис. грн через невідповідність умов; готель пов’язував повернення коштів із видаленням негативного відгуку.",
+      "telegram_message_id": 122,
+      "title": "Суд присудив понад 35 тис. грн за номер у Карпатах, який не відповідав умовам",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 10,
-      "ukraine": 14
+      "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 7,
       "ua_business": 3,
-      "ua_laws": 11
+      "ua_laws": 10
     },
-    "kyiv_share": 0.4167,
-    "total_36h": 24,
-    "ukraine_share": 0.5833,
+    "kyiv_share": 0.4348,
+    "total_36h": 23,
+    "ukraine_share": 0.5652,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -364,7 +352,6 @@
     "KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
-    "digest:2026-12-18:morning_0655": "2026-12-18T05:26:33Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
@@ -387,6 +374,7 @@
     "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky": "2026-12-19T13:15:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/380809-u-kharkovi-dvoie-maistriv-obmaniuvaly-pensioneriv-pid-chas-remontu-kompiuteriv-i-televizoriv-sud-vynis-vyrok": "2026-12-19T14:56:10Z",
     "https://sud.ua/uk/news/sudova-praktyka/380817-prykordonnytsia-ne-ziavlialasia-na-sluzhbu-ale-otrymuvala-hroshove-zabezpechennia-sud-vynis-vyrok": "2026-12-19T16:24:38Z",
+    "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
     "https://sud.ua/uk/news/ukraine/380711-medyky-ne-mozhut-pidvyshchuvaty-kvalifikatsiinu-katehoriiu-cherez-pryzupynennia-atestatsii-kyivrada-zvernulasia-do-uriadu-ta-moz": "2026-12-18T11:26:30Z",
     "https://sud.ua/uk/news/ukraine/380759-kliient-spilkuvavsia-z-advokatom-rosiiskoiu-a-potim-poskarzhyvsia-shcho-toi-ne-hovoryv-ukrainskoiu-porushennia-pidtverdylosia": "2026-12-19T07:59:31Z",
@@ -431,12 +419,6 @@
     "https://t.me/KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "https://t.me/KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
-    "https://t.me/suspilnenews/81216": "2026-12-18T05:26:33Z",
-    "https://t.me/suspilnenews/81217": "2026-12-18T05:26:33Z",
-    "https://t.me/suspilnenews/81218": "2026-12-18T05:26:33Z",
-    "https://t.me/suspilnenews/81219": "2026-12-18T05:26:33Z",
-    "https://t.me/suspilnenews/81220": "2026-12-18T05:26:33Z",
-    "https://t.me/suspilnenews/81221": "2026-12-18T05:26:33Z",
     "https://t.me/suspilnenews/81233": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81234": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81235": "2026-12-18T19:19:52Z",
@@ -493,12 +475,6 @@
     "https://t.me/suspilnenews/81351": "2026-12-21T04:48:57Z",
     "https://t.me/suspilnenews/81352": "2026-12-21T04:48:57Z",
     "https://t.me/suspilnenews/81353": "2026-12-21T04:48:57Z",
-    "suspilnenews/81216": "2026-12-18T05:26:33Z",
-    "suspilnenews/81217": "2026-12-18T05:26:33Z",
-    "suspilnenews/81218": "2026-12-18T05:26:33Z",
-    "suspilnenews/81219": "2026-12-18T05:26:33Z",
-    "suspilnenews/81220": "2026-12-18T05:26:33Z",
-    "suspilnenews/81221": "2026-12-18T05:26:33Z",
     "suspilnenews/81233": "2026-12-18T19:19:52Z",
     "suspilnenews/81234": "2026-12-18T19:19:52Z",
     "suspilnenews/81235": "2026-12-18T19:19:52Z",
