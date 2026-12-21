@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T13:32:08Z",
+  "last_post_at": "2026-12-21T14:40:49Z",
   "published_36h": [
     {
       "id": "digest:2026-12-20:morning_0655",
@@ -376,22 +376,34 @@
       "telegram_message_id": 129,
       "title": "Єврокомісія оновила рекомендації: українцям у ЄС можуть перевіряти документи, зокрема «Резерв+»",
       "url": "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi",
+      "photo_source": "source_url",
+      "published_at": "2026-12-21T14:40:49Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суддя Наталія Панченко знову претендує на посаду члена ВРП; Етична рада питала про родинне майно, кредити чоловіка та судові справи родичів.",
+      "telegram_message_id": 130,
+      "title": "Суддя Панченко знову претендує на посаду члена ВРП: Етична рада питала про майно та справи родичів",
+      "url": "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 14,
-      "ukraine": 15
+      "ukraine": 16
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 11,
       "ua_business": 4,
-      "ua_laws": 11
+      "ua_laws": 12
     },
-    "kyiv_share": 0.4828,
-    "total_36h": 29,
-    "ukraine_share": 0.5172,
+    "kyiv_share": 0.4667,
+    "total_36h": 30,
+    "ukraine_share": 0.5333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -426,7 +438,6 @@
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
     "https://epravda.com.ua/biznes/milyarder-abramovich-lobiyuvav-platformu-dlya-obhodu-sankciy-rosiyanami-zmi-828923/": "2026-12-21T11:14:52Z",
-    "https://epravda.com.ua/biznes/prezident-doruchiv-virishiti-pitannya-iz-bezoplatnim-projizdom-u-privatnih-marshrutkah-u-kiyevi-828872/": "2026-12-18T14:15:10Z",
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
     "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/": "2026-12-19T07:58:56Z",
@@ -439,6 +450,7 @@
     "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok": "2026-12-20T20:32:27Z",
     "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-": "2026-12-21T13:32:08Z",
     "https://sud.ua/uk/news/publication/380891-odesytka-vidbulasia-shtrafom-595-hrn-za-dvi-ihrovi-hranaty-a-viiskovyi-zaplatyt-17-tysiach-za-saliut-iak-sudy-karaiut-za-pirotekhniku": "2026-12-21T12:08:14Z",
+    "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener": "2026-12-19T10:56:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/380741-zhinka-pozychyla-avtomobil-pobratymam-znykloho-bezvisty-cholovika-otrymala-chotyry-shtrafy-za-perevyshchennia-shvydkosti": "2026-12-18T16:31:08Z",
     "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo": "2026-12-19T09:03:34Z",
