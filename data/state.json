@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-14": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T06:55:49Z",
+  "last_post_at": "2026-12-21T08:17:07Z",
   "published_36h": [
     {
       "id": "digest:2026-12-20:morning_0655",
@@ -304,28 +304,38 @@
       "telegram_message_id": 123,
       "title": "9:00 — загальнонаціональна хвилина мовчання: Київ зупиняється",
       "url": "https://t.me/KyivCityOfficial/23719"
+    },
+    {
+      "id": "KyivCityOfficial/23731",
+      "photo_source": "generated",
+      "published_at": "2026-12-21T08:17:07Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "21 грудня на лівому березі Києва впав тиск води через витік на вул. Будівельників; тролейбуси №50, 50-К, 29 змінили маршрути.",
+      "telegram_message_id": 124,
+      "title": "Лівий берег Києва: тиск води впав через витік на Будівельників, тролейбуси змінили маршрут",
+      "url": "https://t.me/KyivCityOfficial/23731"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
+      "kyiv": 12,
       "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 8,
+      "kyiv_utility": 9,
       "ua_business": 3,
       "ua_laws": 9
     },
-    "kyiv_share": 0.4783,
-    "total_36h": 23,
-    "ukraine_share": 0.5217,
+    "kyiv_share": 0.5,
+    "total_36h": 24,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
-    "KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
     "KyivCityOfficial/23683": "2026-12-18T10:31:10Z",
     "KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
@@ -351,6 +361,7 @@
     "KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
     "KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
+    "KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
@@ -391,8 +402,6 @@
     "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky": "2026-12-20T15:59:16Z",
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
-    "https://t.me/KyivCityOfficial/23681": "2026-12-18T07:36:24Z",
-    "https://t.me/KyivCityOfficial/23682": "2026-12-18T07:36:11Z",
     "https://t.me/KyivCityOfficial/23683": "2026-12-18T10:31:10Z",
     "https://t.me/KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "https://t.me/KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
@@ -418,6 +427,7 @@
     "https://t.me/KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
     "https://t.me/KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "https://t.me/KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
+    "https://t.me/KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81233": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81234": "2026-12-18T19:19:52Z",
