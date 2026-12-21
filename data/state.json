@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T09:28:41Z",
+  "last_post_at": "2026-12-21T10:24:29Z",
   "published_36h": [
     {
       "id": "digest:2026-12-20:morning_0655",
@@ -328,28 +328,39 @@
       "telegram_message_id": 125,
       "title": "Туман у Києві до кінця дня: видимість 200–500 м, I рівень небезпеки",
       "url": "https://t.me/KyivCityOfficial/23732"
+    },
+    {
+      "id": "KyivCityOfficial/23734",
+      "photo_source": "source_url",
+      "published_at": "2026-12-21T10:24:29Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Із 22 до 27 грудня в Києві тривають сезонні ярмарки, локації на kyivcity.gov.ua; комунальні ринки працюють за вказаними адресами.",
+      "telegram_message_id": 126,
+      "title": "Сезонні ярмарки в Києві: 22–27 грудня, локації на kyivcity.gov.ua",
+      "url": "https://t.me/KyivCityOfficial/23734"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 13,
+      "kyiv": 14,
       "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 10,
+      "kyiv_utility": 11,
       "ua_business": 3,
       "ua_laws": 9
     },
-    "kyiv_share": 0.52,
-    "total_36h": 25,
-    "ukraine_share": 0.48,
+    "kyiv_share": 0.5385,
+    "total_36h": 26,
+    "ukraine_share": 0.4615,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23683": "2026-12-18T10:31:10Z",
-    "KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
     "KyivCityOfficial/23693": "2026-12-18T13:24:25Z",
     "KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
@@ -375,6 +386,7 @@
     "KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
+    "KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
@@ -415,7 +427,6 @@
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23683": "2026-12-18T10:31:10Z",
-    "https://t.me/KyivCityOfficial/23684": "2026-12-18T09:35:01Z",
     "https://t.me/KyivCityOfficial/23690": "2026-12-18T12:02:52Z",
     "https://t.me/KyivCityOfficial/23693": "2026-12-18T13:24:25Z",
     "https://t.me/KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
@@ -441,6 +452,7 @@
     "https://t.me/KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "https://t.me/KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "https://t.me/KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
+    "https://t.me/KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81233": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81234": "2026-12-18T19:19:52Z",
