@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T08:17:07Z",
+  "last_post_at": "2026-12-21T09:28:41Z",
   "published_36h": [
     {
       "id": "digest:2026-12-20:morning_0655",
@@ -316,22 +316,34 @@
       "telegram_message_id": 124,
       "title": "Лівий берег Києва: тиск води впав через витік на Будівельників, тролейбуси змінили маршрут",
       "url": "https://t.me/KyivCityOfficial/23731"
+    },
+    {
+      "id": "KyivCityOfficial/23732",
+      "photo_source": "source_url",
+      "published_at": "2026-12-21T09:28:41Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "21 грудня в Києві до кінця дня туман із видимістю 200–500 м, I рівень небезпеки; рекомендації водіям і пішоходам.",
+      "telegram_message_id": 125,
+      "title": "Туман у Києві до кінця дня: видимість 200–500 м, I рівень небезпеки",
+      "url": "https://t.me/KyivCityOfficial/23732"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
+      "kyiv": 13,
       "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 9,
+      "kyiv_utility": 10,
       "ua_business": 3,
       "ua_laws": 9
     },
-    "kyiv_share": 0.5,
-    "total_36h": 24,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.52,
+    "total_36h": 25,
+    "ukraine_share": 0.48,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -362,6 +374,7 @@
     "KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
+    "KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
@@ -377,7 +390,6 @@
     "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv": "2026-12-19T16:59:37Z",
     "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu": "2026-12-20T10:26:53Z",
     "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok": "2026-12-20T20:32:27Z",
-    "https://sud.ua/uk/news/publication/380709-serhii-koretskyi-ta-mykola-kalashnyk-ne-reahuiut-na-skarhy-biznesu-shchodo-shlahbaumu-v-mininfrastrukturi": "2026-12-18T08:38:45Z",
     "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener": "2026-12-19T10:56:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/380741-zhinka-pozychyla-avtomobil-pobratymam-znykloho-bezvisty-cholovika-otrymala-chotyry-shtrafy-za-perevyshchennia-shvydkosti": "2026-12-18T16:31:08Z",
     "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo": "2026-12-19T09:03:34Z",
@@ -428,6 +440,7 @@
     "https://t.me/KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "https://t.me/KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "https://t.me/KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
+    "https://t.me/KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81233": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81234": "2026-12-18T19:19:52Z",
