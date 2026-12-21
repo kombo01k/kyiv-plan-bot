@@ -22,25 +22,13 @@
       "morning_0655": true
     },
     "2026-12-21": {
-      "evening_2100": false,
+      "evening_2100": true,
       "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T18:07:16Z",
+  "last_post_at": "2026-12-21T19:17:39Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T06:35:10Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "З 2027 року платіжні термінали для ФОПів залишаються добровільними: нові вимоги не зобов’язують усіх підприємців встановлювати обладнання.",
-      "telegram_message_id": 103,
-      "title": "Платіжний термінал для ФОПів: встановлення залишається добровільним",
-      "url": "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy"
-    },
     {
       "id": "KyivCityOfficial/23721",
       "photo_source": "generated",
@@ -412,22 +400,34 @@
       "telegram_message_id": 134,
       "title": "У Запоріжжі після удару РФ перебої зі зв’язком у «Київстар» і Vodafone",
       "url": "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/"
+    },
+    {
+      "id": "digest:2026-12-21:evening_2100",
+      "photo_source": "source_url",
+      "published_at": "2026-12-21T19:17:39Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Аеромедична евакуація, підозра нардепу за хабар 83 млн грн, дати нацвідбору Євробачення-2027",
+      "telegram_message_id": 135,
+      "title": "Вечірній дайджест Києва — головне на 21.12.2026",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
-      "ukraine": 18
+      "kyiv": 15,
+      "ukraine": 17
     },
     "by_rubric": {
-      "kyiv_digest": 2,
+      "kyiv_digest": 3,
       "kyiv_utility": 12,
       "ua_business": 5,
-      "ua_laws": 13
+      "ua_laws": 12
     },
-    "kyiv_share": 0.4375,
+    "kyiv_share": 0.4688,
     "total_36h": 32,
-    "ukraine_share": 0.5625,
+    "ukraine_share": 0.5312,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -455,6 +455,7 @@
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
+    "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
     "https://epravda.com.ua/biznes/milyarder-abramovich-lobiyuvav-platformu-dlya-obhodu-sankciy-rosiyanami-zmi-828923/": "2026-12-21T11:14:52Z",
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
@@ -463,7 +464,6 @@
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
     "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/": "2026-12-19T11:55:23Z",
-    "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
     "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv": "2026-12-19T17:24:53Z",
     "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv": "2026-12-19T16:59:37Z",
     "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu": "2026-12-20T10:26:53Z",
@@ -572,6 +572,21 @@
     "https://t.me/suspilnenews/81351": "2026-12-21T04:48:57Z",
     "https://t.me/suspilnenews/81352": "2026-12-21T04:48:57Z",
     "https://t.me/suspilnenews/81353": "2026-12-21T04:48:57Z",
+    "https://t.me/suspilnenews/81368": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81369": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81370": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81371": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81372": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81373": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81374": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81375": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81378": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81379": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81380": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81381": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81382": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81383": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81384": "2026-12-21T19:17:39Z",
     "suspilnenews/81233": "2026-12-18T19:19:52Z",
     "suspilnenews/81234": "2026-12-18T19:19:52Z",
     "suspilnenews/81235": "2026-12-18T19:19:52Z",
@@ -627,6 +642,21 @@
     "suspilnenews/81350": "2026-12-21T04:48:57Z",
     "suspilnenews/81351": "2026-12-21T04:48:57Z",
     "suspilnenews/81352": "2026-12-21T04:48:57Z",
-    "suspilnenews/81353": "2026-12-21T04:48:57Z"
+    "suspilnenews/81353": "2026-12-21T04:48:57Z",
+    "suspilnenews/81368": "2026-12-21T19:17:39Z",
+    "suspilnenews/81369": "2026-12-21T19:17:39Z",
+    "suspilnenews/81370": "2026-12-21T19:17:39Z",
+    "suspilnenews/81371": "2026-12-21T19:17:39Z",
+    "suspilnenews/81372": "2026-12-21T19:17:39Z",
+    "suspilnenews/81373": "2026-12-21T19:17:39Z",
+    "suspilnenews/81374": "2026-12-21T19:17:39Z",
+    "suspilnenews/81375": "2026-12-21T19:17:39Z",
+    "suspilnenews/81378": "2026-12-21T19:17:39Z",
+    "suspilnenews/81379": "2026-12-21T19:17:39Z",
+    "suspilnenews/81380": "2026-12-21T19:17:39Z",
+    "suspilnenews/81381": "2026-12-21T19:17:39Z",
+    "suspilnenews/81382": "2026-12-21T19:17:39Z",
+    "suspilnenews/81383": "2026-12-21T19:17:39Z",
+    "suspilnenews/81384": "2026-12-21T19:17:39Z"
   }
 }
