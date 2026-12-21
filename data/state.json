@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-14": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T14:40:49Z",
+  "last_post_at": "2026-12-21T15:37:02Z",
   "published_36h": [
     {
       "id": "digest:2026-12-20:morning_0655",
@@ -388,31 +388,40 @@
       "telegram_message_id": 130,
       "title": "Суддя Панченко знову претендує на посаду члена ВРП: Етична рада питала про майно та справи родичів",
       "url": "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi"
+    },
+    {
+      "id": "KyivCityOfficial/23735",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-21T15:37:02Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "21 грудня на лівому березі Києва впав тиск води через витік на вул. Будівельників; тролейбуси №50, 50-К, 29 змінили маршрути, бригада «Київводоканалу» локалізує аварію.",
+      "telegram_message_id": 131,
+      "title": "Лівий берег Києва: через витік на Будівельників знизився тиск води, бригада на місці",
+      "url": "https://t.me/KyivCityOfficial/23735"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
+      "kyiv": 15,
       "ukraine": 16
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 11,
+      "kyiv_utility": 12,
       "ua_business": 4,
       "ua_laws": 12
     },
-    "kyiv_share": 0.4667,
-    "total_36h": 30,
-    "ukraine_share": 0.5333,
+    "kyiv_share": 0.4839,
+    "total_36h": 31,
+    "ukraine_share": 0.5161,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
     "KyivCityOfficial/23696": "2026-12-18T15:59:53Z",
-    "KyivCityOfficial/23697": "2026-12-18T15:07:12Z",
-    "KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
-    "KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
     "KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
     "KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
@@ -433,6 +442,7 @@
     "KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
     "KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
+    "KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "digest:2026-12-18:evening_2100": "2026-12-18T19:19:52Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
@@ -476,9 +486,6 @@
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
     "https://t.me/KyivCityOfficial/23696": "2026-12-18T15:59:53Z",
-    "https://t.me/KyivCityOfficial/23697": "2026-12-18T15:07:12Z",
-    "https://t.me/KyivCityOfficial/23698": "2026-12-18T15:07:06Z",
-    "https://t.me/KyivCityOfficial/23699": "2026-12-18T15:06:40Z",
     "https://t.me/KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
     "https://t.me/KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "https://t.me/KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
@@ -499,6 +506,7 @@
     "https://t.me/KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "https://t.me/KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
     "https://t.me/KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
+    "https://t.me/KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "https://t.me/suspilnenews": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81233": "2026-12-18T19:19:52Z",
     "https://t.me/suspilnenews/81234": "2026-12-18T19:19:52Z",
