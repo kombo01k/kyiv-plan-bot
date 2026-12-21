@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T16:34:14Z",
+  "last_post_at": "2026-12-21T17:29:15Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-20:morning_0655",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T05:07:10Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Харків: п’ятеро постраждали, з них троє дітей; Запоріжжя: вісім поранених; Кабмін: 18 млн грн на житло для ВПО; Київ: туман 200–500 м.",
-      "telegram_message_id": 101,
-      "title": "Ранковий дайджест: головне про безпеку та підтримку ВПО",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv",
       "photo_source": "source_url",
@@ -412,28 +400,39 @@
       "telegram_message_id": 132,
       "title": "Іспити з державної мови призупиняють із 21 грудня: коли відкриють реєстрацію",
       "url": "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu",
+      "photo_source": "source_url",
+      "published_at": "2026-12-21T17:29:15Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Ентоні Джошуа після двох поразок від Усика хоче третій бій, але реваншу можуть завадити графік українця та обов’язкові захисти титулів.",
+      "telegram_message_id": 133,
+      "title": "Джошуа хоче третього бою з Усиком: що може завадити реваншу",
+      "url": "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
-      "ukraine": 17
+      "kyiv": 14,
+      "ukraine": 18
     },
     "by_rubric": {
-      "kyiv_digest": 3,
+      "kyiv_digest": 2,
       "kyiv_utility": 12,
       "ua_business": 4,
-      "ua_laws": 13
+      "ua_laws": 14
     },
-    "kyiv_share": 0.4688,
+    "kyiv_share": 0.4375,
     "total_36h": 32,
-    "ukraine_share": 0.5312,
+    "ukraine_share": 0.5625,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
-    "KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
     "KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
@@ -473,6 +472,7 @@
     "https://sud.ua/uk/news/publication/380891-odesytka-vidbulasia-shtrafom-595-hrn-za-dvi-ihrovi-hranaty-a-viiskovyi-zaplatyt-17-tysiach-za-saliut-iak-sudy-karaiut-za-pirotekhniku": "2026-12-21T12:08:14Z",
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener": "2026-12-19T10:56:39Z",
+    "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo": "2026-12-19T09:03:34Z",
     "https://sud.ua/uk/news/sudova-praktyka/380796-cholovik-utrymuvav-trokh-ditei-ale-ttsk-vidmovyv-u-vidstrochtsi-cherez-nevsynovlenu-donku-shcho-vyrishyv-sud": "2026-12-19T11:22:51Z",
     "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky": "2026-12-19T13:15:16Z",
@@ -496,7 +496,6 @@
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
-    "https://t.me/KyivCityOfficial/23700": "2026-12-18T17:25:48Z",
     "https://t.me/KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "https://t.me/KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "https://t.me/KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
