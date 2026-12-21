@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T17:29:15Z",
+  "last_post_at": "2026-12-21T18:07:16Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T05:57:00Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "У ніч із 23 на 24 грудня над Україною зійде Різдвяний супермісяць — явище, якого не було майже 240 років.",
-      "telegram_message_id": 102,
-      "title": "Різдвяний супермісяць над Україною: рідкісне явище в ніч на 24 грудня",
-      "url": "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy",
       "photo_source": "source_url",
@@ -412,6 +400,18 @@
       "telegram_message_id": 133,
       "title": "Джошуа хоче третього бою з Усиком: що може завадити реваншу",
       "url": "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu"
+    },
+    {
+      "id": "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-21T18:07:16Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "У Запоріжжі після удару РФ пошкоджено лінії зв’язку, перебої в «Київстар» і Vodafone.",
+      "telegram_message_id": 134,
+      "title": "У Запоріжжі після удару РФ перебої зі зв’язком у «Київстар» і Vodafone",
+      "url": "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/"
     }
   ],
   "quota_stats": {
@@ -422,8 +422,8 @@
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 12,
-      "ua_business": 4,
-      "ua_laws": 14
+      "ua_business": 5,
+      "ua_laws": 13
     },
     "kyiv_share": 0.4375,
     "total_36h": 32,
@@ -432,7 +432,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
     "KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
@@ -461,6 +460,7 @@
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
     "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/": "2026-12-19T07:58:56Z",
+    "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
     "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/": "2026-12-19T11:55:23Z",
     "https://sud.ua/uk/news/abroad/380714-zaluchaiut-do-cherhuvannia-u-vykhidni-iaki-obmezhennia-diiut-dlia-robotodavtsiv-ta-koly-maiut-nadaty-vidhul": "2026-12-18T18:30:25Z",
@@ -495,7 +495,6 @@
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
-    "https://t.me/KyivCityOfficial/23695": "2026-12-18T17:56:02Z",
     "https://t.me/KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "https://t.me/KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "https://t.me/KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
