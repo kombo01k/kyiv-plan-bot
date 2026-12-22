@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-16": {
       "evening_2100": true,
@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T16:15:42Z",
+  "last_post_at": "2026-12-22T17:14:51Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-21:morning_0655",
-      "photo_source": "source_url",
-      "published_at": "2026-12-21T04:48:57Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Папа Римський про перемир’я; Канада — $3,15 млрд на 2027 рік; Чернігівщина — 124 тис. абонентів без світла.",
-      "telegram_message_id": 121,
-      "title": "Ранковий дайджест Києва — головне на 21.12",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn",
       "photo_source": "source_url",
@@ -364,6 +352,18 @@
       "telegram_message_id": 148,
       "title": "Київ: дронова небезпека — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23765"
+    },
+    {
+      "id": "KyivCityOfficial/23773",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-22T17:14:51Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "22 грудня в Голосіївському районі Києва уламки влучили в квартиру на 7 поверсі 8-поверхового будинку, виникла пожежа; екстрені служби на місці.",
+      "telegram_message_id": 149,
+      "title": "Голосіївський район: уламки влучили в квартиру на 7 поверсі, пожежа",
+      "url": "https://t.me/KyivCityOfficial/23773"
     }
   ],
   "quota_stats": {
@@ -372,8 +372,8 @@
       "ukraine": 13
     },
     "by_rubric": {
-      "kyiv_digest": 3,
-      "kyiv_utility": 12,
+      "kyiv_digest": 2,
+      "kyiv_utility": 13,
       "ua_business": 2,
       "ua_laws": 11
     },
@@ -406,6 +406,7 @@
     "KyivCityOfficial/23754": "2026-12-22T13:30:28Z",
     "KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
     "KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
+    "KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
@@ -417,7 +418,6 @@
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
     "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv": "2026-12-19T17:24:53Z",
-    "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv": "2026-12-19T16:59:37Z",
     "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu": "2026-12-20T10:26:53Z",
     "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok": "2026-12-20T20:32:27Z",
     "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-": "2026-12-21T13:32:08Z",
@@ -426,7 +426,6 @@
     "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
-    "https://sud.ua/uk/news/sudova-praktyka/380817-prykordonnytsia-ne-ziavlialasia-na-sluzhbu-ale-otrymuvala-hroshove-zabezpechennia-sud-vynis-vyrok": "2026-12-19T16:24:38Z",
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
@@ -461,6 +460,7 @@
     "https://t.me/KyivCityOfficial/23754": "2026-12-22T13:30:28Z",
     "https://t.me/KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
     "https://t.me/KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
+    "https://t.me/KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
     "https://t.me/suspilnenews/81290": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81291": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81292": "2026-12-20T05:07:10Z",
