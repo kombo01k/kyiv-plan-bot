@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T06:42:25Z",
+  "last_post_at": "2026-12-22T07:55:13Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-20:evening_2100",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T19:30:42Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Київ: двоє постраждалих; IRIS-T з Німеччини; 10 млрд грн на інфраструктуру",
-      "telegram_message_id": 119,
-      "title": "Вечірній дайджест Києва — головне",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok",
       "photo_source": "source_url",
@@ -268,28 +256,39 @@
       "telegram_message_id": 138,
       "title": "Туман у Києві 22 грудня: видимість 200–500 м, I рівень небезпеки",
       "url": "https://t.me/KyivCityOfficial/23736"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud",
+      "photo_source": "source_url",
+      "published_at": "2026-12-22T07:55:13Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд обмежив стягнення з військового: за мікрокредити 2021 року на 6 тис. грн під 5% на день нарахували майже 35 тис. грн процентів, колектори вимагали понад 40 тис. грн.",
+      "telegram_message_id": 139,
+      "title": "Суд втрутився у справу військового: з 6 тис. грн мікрокредитів нарахували майже 35 тис. грн процентів",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 10,
-      "ukraine": 10
+      "kyiv": 9,
+      "ukraine": 11
     },
     "by_rubric": {
-      "kyiv_digest": 4,
+      "kyiv_digest": 3,
       "kyiv_utility": 6,
       "ua_business": 2,
-      "ua_laws": 8
+      "ua_laws": 9
     },
-    "kyiv_share": 0.5,
+    "kyiv_share": 0.45,
     "total_36h": 20,
-    "ukraine_share": 0.5,
+    "ukraine_share": 0.55,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
-    "KyivCityOfficial/23707": "2026-12-19T07:39:01Z",
     "KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
     "KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
@@ -334,6 +333,7 @@
     "https://sud.ua/uk/news/sudova-praktyka/380809-u-kharkovi-dvoie-maistriv-obmaniuvaly-pensioneriv-pid-chas-remontu-kompiuteriv-i-televizoriv-sud-vynis-vyrok": "2026-12-19T14:56:10Z",
     "https://sud.ua/uk/news/sudova-praktyka/380817-prykordonnytsia-ne-ziavlialasia-na-sluzhbu-ale-otrymuvala-hroshove-zabezpechennia-sud-vynis-vyrok": "2026-12-19T16:24:38Z",
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
+    "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
     "https://sud.ua/uk/news/ukraine/380759-kliient-spilkuvavsia-z-advokatom-rosiiskoiu-a-potim-poskarzhyvsia-shcho-toi-ne-hovoryv-ukrainskoiu-porushennia-pidtverdylosia": "2026-12-19T07:59:31Z",
     "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy": "2026-12-19T09:58:42Z",
@@ -351,7 +351,6 @@
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
-    "https://t.me/KyivCityOfficial/23707": "2026-12-19T07:39:01Z",
     "https://t.me/KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "https://t.me/KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
     "https://t.me/KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
