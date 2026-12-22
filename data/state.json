@@ -1,10 +1,6 @@
 {
   "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
-    "2026-12-14": {
-      "evening_2100": true,
-      "morning_0655": true
-    },
     "2026-12-16": {
       "evening_2100": true,
       "morning_0655": true
@@ -24,155 +20,15 @@
     "2026-12-21": {
       "evening_2100": true,
       "morning_0655": true
+    },
+    "2026-12-22": {
+      "evening_2100": false,
+      "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-21T20:02:48Z",
+  "last_post_at": "2026-12-22T05:34:13Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23723",
-      "photo_source": "generated",
-      "published_at": "2026-12-20T08:30:55Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "20 грудня в Голосіївському районі Києва медики надали допомогу одному постраждалому на місці без госпіталізації.",
-      "telegram_message_id": 105,
-      "title": "Голосіївський район: медики надали допомогу одному постраждалому на місці",
-      "url": "https://t.me/KyivCityOfficial/23723"
-    },
-    {
-      "id": "KyivCityOfficial/23722",
-      "photo_source": "generated",
-      "published_at": "2026-12-20T09:25:07Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "20 грудня в Голосіївському районі Києва уламки БпЛА впали на проїжджу частину, пошкоджено авто, один постраждалий без госпіталізації.",
-      "telegram_message_id": 106,
-      "title": "Голосіївський район: уламки БпЛА впали на дорогу, пошкоджено авто, один постраждалий",
-      "url": "https://t.me/KyivCityOfficial/23722"
-    },
-    {
-      "id": "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T09:58:13Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "Зеленський повідомив, що останні удари РФ були спрямовані на енергетику та зв’язок у різних регіонах України.",
-      "telegram_message_id": 107,
-      "title": "Зеленський: РФ била по енергетиці та зв’язку в різних регіонах України",
-      "url": "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/"
-    },
-    {
-      "id": "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T10:26:53Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Українців у Німеччині просять підтвердити доходи та нерухомість через «Дію» в межах регулярного контролю матеріального становища, від якого залежить продовження виплат.",
-      "telegram_message_id": 108,
-      "title": "Українців у Німеччині просять підтвердити доходи та нерухомість через «Дію»",
-      "url": "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu"
-    },
-    {
-      "id": "KyivCityOfficial/23726",
-      "photo_source": "generated",
-      "published_at": "2026-12-20T10:57:07Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "20 грудня о 10:42 у Києві скасовано повітряну тривогу, оголошену о 10:08 як дронову небезпеку; загроза тривала 34 хвилини.",
-      "telegram_message_id": 109,
-      "title": "Київ: відбій повітряної тривоги",
-      "url": "https://t.me/KyivCityOfficial/23726"
-    },
-    {
-      "id": "KyivCityOfficial/23727",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-20T11:54:59Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "20 грудня в Подільському районі Києва уламки БпЛА впали в річку, постраждалих немає.",
-      "telegram_message_id": 110,
-      "title": "Подільський район: уламки БпЛА впали в річку, постраждалих немає",
-      "url": "https://t.me/KyivCityOfficial/23727"
-    },
-    {
-      "id": "KyivCityOfficial/23728",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T12:26:11Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "21 грудня вночі та вранці в Києві туман із видимістю 200–500 м, I рівень небезпеки; рекомендації водіям і пішоходам.",
-      "telegram_message_id": 111,
-      "title": "Туман у Києві 21 грудня: видимість 200–500 м, I рівень небезпеки",
-      "url": "https://t.me/KyivCityOfficial/23728"
-    },
-    {
-      "id": "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T13:20:29Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "З 21 грудня безоплатний проїзд у Києві не поширюється на маршрутки та міську кільцеву електричку.",
-      "telegram_message_id": 112,
-      "title": "З 21 грудня безоплатний проїзд у Києві не поширюватиметься на маршрутки та електричку",
-      "url": "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T14:20:45Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Після сплати штрафу ТЦК розшук у «Резерв+» може не зникнути: потрібно перевірити зарахування платежу та звернутися до ТЦК із заявою про зняття статусу.",
-      "telegram_message_id": 113,
-      "title": "Сплатили штраф ТЦК, а розшук у «Резерв+» не зник: що робити",
-      "url": "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym"
-    },
-    {
-      "id": "KyivCityOfficial/23729",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-20T15:07:20Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "20 грудня внаслідок атак на Київ двоє постраждалих, серед них 15-річна дівчина — допомога амбулаторна; раніше в Голосіївському районі уламки БпЛА пошкодили авто, один постраждалий без госпіталізації.",
-      "telegram_message_id": 114,
-      "title": "Атаки на Київ: двоє постраждалих за день, серед них 15-річна дівчина",
-      "url": "https://t.me/KyivCityOfficial/23729"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T15:59:16Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Українці, які працювали після пенсійного віку без своєчасного оформлення пенсії, ризикують втратити виплати за минулі роки.",
-      "telegram_message_id": 115,
-      "title": "Пенсія за минулі роки: хто ризикує втратити виплати, якщо працював після пенсійного віку",
-      "url": "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T16:48:40Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Зеленський анонсував надходження майже 10 млрд євро від ЄС наступного тижня на оборону та бюджет.",
-      "telegram_message_id": 116,
-      "title": "Україна очікує майже 10 млрд євро від ЄС наступного тижня — Зеленський",
-      "url": "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu",
       "photo_source": "source_url",
@@ -412,28 +268,39 @@
       "telegram_message_id": 136,
       "title": "Втратили посвідчення УБД: електронне в «Дії» має ту саму юридичну силу",
       "url": "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni"
+    },
+    {
+      "id": "digest:2026-12-22:morning_0655",
+      "photo_source": "source_url",
+      "published_at": "2026-12-22T05:34:13Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Київ: безоплатний транспорт; Україна: пільги для критичних професій; ООН: тимчасова очільниця",
+      "telegram_message_id": 137,
+      "title": "Ранковий дайджест Києва — головне",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
-      "ukraine": 18
+      "kyiv": 9,
+      "ukraine": 12
     },
     "by_rubric": {
-      "kyiv_digest": 3,
-      "kyiv_utility": 11,
-      "ua_business": 5,
-      "ua_laws": 13
+      "kyiv_digest": 4,
+      "kyiv_utility": 5,
+      "ua_business": 3,
+      "ua_laws": 9
     },
-    "kyiv_share": 0.4375,
-    "total_36h": 32,
-    "ukraine_share": 0.5625,
+    "kyiv_share": 0.4286,
+    "total_36h": 21,
+    "ukraine_share": 0.5714,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
-    "KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
     "KyivCityOfficial/23707": "2026-12-19T07:39:01Z",
     "KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
@@ -456,6 +323,7 @@
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
+    "digest:2026-12-22:morning_0655": "2026-12-22T05:34:13Z",
     "https://epravda.com.ua/biznes/milyarder-abramovich-lobiyuvav-platformu-dlya-obhodu-sankciy-rosiyanami-zmi-828923/": "2026-12-21T11:14:52Z",
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
@@ -496,7 +364,6 @@
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
-    "https://t.me/KyivCityOfficial/23702": "2026-12-18T21:00:01Z",
     "https://t.me/KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
     "https://t.me/KyivCityOfficial/23707": "2026-12-19T07:39:01Z",
     "https://t.me/KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
@@ -571,6 +438,15 @@
     "https://t.me/suspilnenews/81382": "2026-12-21T19:17:39Z",
     "https://t.me/suspilnenews/81383": "2026-12-21T19:17:39Z",
     "https://t.me/suspilnenews/81384": "2026-12-21T19:17:39Z",
+    "https://t.me/suspilnenews/81386": "2026-12-22T05:34:13Z",
+    "https://t.me/suspilnenews/81387": "2026-12-22T05:34:13Z",
+    "https://t.me/suspilnenews/81388": "2026-12-22T05:34:13Z",
+    "https://t.me/suspilnenews/81389": "2026-12-22T05:34:13Z",
+    "https://t.me/suspilnenews/81390": "2026-12-22T05:34:13Z",
+    "https://t.me/suspilnenews/81391": "2026-12-22T05:34:13Z",
+    "https://t.me/suspilnenews/81392": "2026-12-22T05:34:13Z",
+    "https://t.me/suspilnenews/81393": "2026-12-22T05:34:13Z",
+    "https://t.me/suspilnenews/81394": "2026-12-22T05:34:13Z",
     "suspilnenews/81290": "2026-12-20T05:07:10Z",
     "suspilnenews/81291": "2026-12-20T05:07:10Z",
     "suspilnenews/81292": "2026-12-20T05:07:10Z",
@@ -626,6 +502,15 @@
     "suspilnenews/81381": "2026-12-21T19:17:39Z",
     "suspilnenews/81382": "2026-12-21T19:17:39Z",
     "suspilnenews/81383": "2026-12-21T19:17:39Z",
-    "suspilnenews/81384": "2026-12-21T19:17:39Z"
+    "suspilnenews/81384": "2026-12-21T19:17:39Z",
+    "suspilnenews/81386": "2026-12-22T05:34:13Z",
+    "suspilnenews/81387": "2026-12-22T05:34:13Z",
+    "suspilnenews/81388": "2026-12-22T05:34:13Z",
+    "suspilnenews/81389": "2026-12-22T05:34:13Z",
+    "suspilnenews/81390": "2026-12-22T05:34:13Z",
+    "suspilnenews/81391": "2026-12-22T05:34:13Z",
+    "suspilnenews/81392": "2026-12-22T05:34:13Z",
+    "suspilnenews/81393": "2026-12-22T05:34:13Z",
+    "suspilnenews/81394": "2026-12-22T05:34:13Z"
   }
 }
