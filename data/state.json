@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T09:38:58Z",
+  "last_post_at": "2026-12-22T10:37:12Z",
   "published_36h": [
     {
       "id": "digest:2026-12-21:morning_0655",
@@ -280,22 +280,34 @@
       "telegram_message_id": 141,
       "title": "Сергія Мельниченка обрано заступником голови Соборного райсуду Дніпра",
       "url": "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra"
+    },
+    {
+      "id": "KyivCityOfficial/23740",
+      "photo_source": "source_url",
+      "published_at": "2026-12-22T10:37:12Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 1 січня 2027 року стартує кампанія декларування за 2026 рік; подати декларацію потрібно до 31 березня 2027 року.",
+      "telegram_message_id": 142,
+      "title": "Деклараційна кампанія за 2026 рік стартує 1 січня: подати декларацію до 31 березня 2027 року",
+      "url": "https://t.me/KyivCityOfficial/23740"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 10,
+      "kyiv": 11,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 7,
+      "kyiv_utility": 8,
       "ua_business": 2,
       "ua_laws": 9
     },
-    "kyiv_share": 0.4762,
-    "total_36h": 21,
-    "ukraine_share": 0.5238,
+    "kyiv_share": 0.5,
+    "total_36h": 22,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -318,6 +330,7 @@
     "KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
+    "KyivCityOfficial/23740": "2026-12-22T10:37:12Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
@@ -345,8 +358,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
-    "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy": "2026-12-19T09:58:42Z",
-    "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
     "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku": "2026-12-19T12:26:19Z",
     "https://sud.ua/uk/news/ukraine/380811-dytyna-narodylasia-pislia-znyknennia-batka-viiskovoho-bezvisty-chy-maie-vona-pravo-na-ioho-hroshove-zabezpechennia": "2026-12-19T15:22:56Z",
     "https://sud.ua/uk/news/ukraine/380821-dmytro-okipniak-ocholyv-departament-viiskovoi-osvity-i-nauky-minoborony": "2026-12-19T15:56:30Z",
@@ -377,6 +388,7 @@
     "https://t.me/KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "https://t.me/KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "https://t.me/KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
+    "https://t.me/KyivCityOfficial/23740": "2026-12-22T10:37:12Z",
     "https://t.me/suspilnenews/81290": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81291": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81292": "2026-12-20T05:07:10Z",
