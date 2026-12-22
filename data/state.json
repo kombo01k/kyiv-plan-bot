@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T11:30:25Z",
+  "last_post_at": "2026-12-22T12:12:00Z",
   "published_36h": [
     {
       "id": "digest:2026-12-21:morning_0655",
@@ -304,22 +304,34 @@
       "telegram_message_id": 143,
       "title": "54 ордери на квартири: діти-сироти отримали житло",
       "url": "https://t.me/KyivCityOfficial/23741"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia",
+      "photo_source": "source_url",
+      "published_at": "2026-12-22T12:12:00Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 5 січня 2027 року внутрішні вантажні перевізники мають здійснити щонайменше п’ять міжнародних перевезень за 90 днів, аби підтвердити статус критично важливого підприємства для бронювання працівників.",
+      "telegram_message_id": 144,
+      "title": "З 5 січня 2027 року вантажні перевізники можуть втратити статус критично важливих: нові правила бронювання",
+      "url": "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 12,
-      "ukraine": 11
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 9,
       "ua_business": 2,
-      "ua_laws": 9
+      "ua_laws": 10
     },
-    "kyiv_share": 0.5217,
-    "total_36h": 23,
-    "ukraine_share": 0.4783,
+    "kyiv_share": 0.5,
+    "total_36h": 24,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -354,7 +366,6 @@
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
-    "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/": "2026-12-19T11:55:23Z",
     "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv": "2026-12-19T17:24:53Z",
     "https://sud.ua/uk/news/abroad/380819-nimechchyna-deportuvala-naibilshu-za-piat-rokiv-hrupu-ukraintsiv": "2026-12-19T16:59:37Z",
     "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu": "2026-12-20T10:26:53Z",
@@ -362,6 +373,7 @@
     "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-": "2026-12-21T13:32:08Z",
     "https://sud.ua/uk/news/publication/380891-odesytka-vidbulasia-shtrafom-595-hrn-za-dvi-ihrovi-hranaty-a-viiskovyi-zaplatyt-17-tysiach-za-saliut-iak-sudy-karaiut-za-pirotekhniku": "2026-12-21T12:08:14Z",
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
+    "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky": "2026-12-19T13:15:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/380809-u-kharkovi-dvoie-maistriv-obmaniuvaly-pensioneriv-pid-chas-remontu-kompiuteriv-i-televizoriv-sud-vynis-vyrok": "2026-12-19T14:56:10Z",
