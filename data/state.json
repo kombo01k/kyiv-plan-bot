@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T10:37:12Z",
+  "last_post_at": "2026-12-22T11:30:25Z",
   "published_36h": [
     {
       "id": "digest:2026-12-21:morning_0655",
@@ -292,22 +292,34 @@
       "telegram_message_id": 142,
       "title": "Деклараційна кампанія за 2026 рік стартує 1 січня: подати декларацію до 31 березня 2027 року",
       "url": "https://t.me/KyivCityOfficial/23740"
+    },
+    {
+      "id": "KyivCityOfficial/23741",
+      "photo_source": "source_url",
+      "published_at": "2026-12-22T11:30:25Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "22 грудня 54 киянам із числа дітей-сиріт вручили ордери на квартири; на обліку залишаються понад 680 осіб, від 2022 року місто придбало 330 квартир.",
+      "telegram_message_id": 143,
+      "title": "54 ордери на квартири: діти-сироти отримали житло",
+      "url": "https://t.me/KyivCityOfficial/23741"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
+      "kyiv": 12,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 8,
+      "kyiv_utility": 9,
       "ua_business": 2,
       "ua_laws": 9
     },
-    "kyiv_share": 0.5,
-    "total_36h": 22,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.5217,
+    "total_36h": 23,
+    "ukraine_share": 0.4783,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -331,6 +343,7 @@
     "KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
     "KyivCityOfficial/23740": "2026-12-22T10:37:12Z",
+    "KyivCityOfficial/23741": "2026-12-22T11:30:25Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
@@ -349,9 +362,7 @@
     "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-": "2026-12-21T13:32:08Z",
     "https://sud.ua/uk/news/publication/380891-odesytka-vidbulasia-shtrafom-595-hrn-za-dvi-ihrovi-hranaty-a-viiskovyi-zaplatyt-17-tysiach-za-saliut-iak-sudy-karaiut-za-pirotekhniku": "2026-12-21T12:08:14Z",
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
-    "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener": "2026-12-19T10:56:39Z",
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
-    "https://sud.ua/uk/news/sudova-praktyka/380796-cholovik-utrymuvav-trokh-ditei-ale-ttsk-vidmovyv-u-vidstrochtsi-cherez-nevsynovlenu-donku-shcho-vyrishyv-sud": "2026-12-19T11:22:51Z",
     "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky": "2026-12-19T13:15:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/380809-u-kharkovi-dvoie-maistriv-obmaniuvaly-pensioneriv-pid-chas-remontu-kompiuteriv-i-televizoriv-sud-vynis-vyrok": "2026-12-19T14:56:10Z",
     "https://sud.ua/uk/news/sudova-praktyka/380817-prykordonnytsia-ne-ziavlialasia-na-sluzhbu-ale-otrymuvala-hroshove-zabezpechennia-sud-vynis-vyrok": "2026-12-19T16:24:38Z",
@@ -389,6 +400,7 @@
     "https://t.me/KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "https://t.me/KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
     "https://t.me/KyivCityOfficial/23740": "2026-12-22T10:37:12Z",
+    "https://t.me/KyivCityOfficial/23741": "2026-12-22T11:30:25Z",
     "https://t.me/suspilnenews/81290": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81291": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81292": "2026-12-20T05:07:10Z",
