@@ -27,32 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T05:34:13Z",
+  "last_post_at": "2026-12-22T06:42:25Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T17:40:45Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Відкриття ФОП працівником не вимагає повідомлення роботодавця чи бухгалтерії, якщо інше не передбачено трудовим договором (ст. 21 КЗпП).",
-      "telegram_message_id": 117,
-      "title": "Працівник відкрив ФОП: чи потрібно повідомляти роботодавця та бухгалтерію",
-      "url": "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu"
-    },
-    {
-      "id": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T18:35:51Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "НБУ з 14 по 18 грудня продав $1,59 млрд на міжбанку і купив $0,8 млн — чистий продаж понад $1,5 млрд за тиждень.",
-      "telegram_message_id": 118,
-      "title": "НБУ за тиждень продав $1,59 млрд на міжбанку",
-      "url": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/"
-    },
     {
       "id": "digest:2026-12-20:evening_2100",
       "photo_source": "source_url",
@@ -280,28 +256,39 @@
       "telegram_message_id": 137,
       "title": "Ранковий дайджест Києва — головне",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/23736",
+      "photo_source": "source_url",
+      "published_at": "2026-12-22T06:42:25Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "22 грудня вранці в Києві туман із видимістю 200–500 м, I рівень небезпеки; рекомендації водіям і пішоходам.",
+      "telegram_message_id": 138,
+      "title": "Туман у Києві 22 грудня: видимість 200–500 м, I рівень небезпеки",
+      "url": "https://t.me/KyivCityOfficial/23736"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
-      "ukraine": 12
+      "kyiv": 10,
+      "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 4,
-      "kyiv_utility": 5,
-      "ua_business": 3,
-      "ua_laws": 9
+      "kyiv_utility": 6,
+      "ua_business": 2,
+      "ua_laws": 8
     },
-    "kyiv_share": 0.4286,
-    "total_36h": 21,
-    "ukraine_share": 0.5714,
+    "kyiv_share": 0.5,
+    "total_36h": 20,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
-    "KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
     "KyivCityOfficial/23707": "2026-12-19T07:39:01Z",
     "KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
@@ -319,6 +306,7 @@
     "KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
     "KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
     "KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
+    "KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
@@ -348,7 +336,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
     "https://sud.ua/uk/news/ukraine/380759-kliient-spilkuvavsia-z-advokatom-rosiiskoiu-a-potim-poskarzhyvsia-shcho-toi-ne-hovoryv-ukrainskoiu-porushennia-pidtverdylosia": "2026-12-19T07:59:31Z",
-    "https://sud.ua/uk/news/ukraine/380767-splatit-za-broniuvannia-vakansii-i-robota-vasha-ukraintsiv-poperedyly-pro-shakhraistvo-z-pratsevlashtuvanniam-za-kordonom": "2026-12-19T06:34:48Z",
     "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy": "2026-12-19T09:58:42Z",
     "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
     "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku": "2026-12-19T12:26:19Z",
@@ -364,7 +351,6 @@
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
     "https://t.me/KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
-    "https://t.me/KyivCityOfficial/23706": "2026-12-19T05:58:02Z",
     "https://t.me/KyivCityOfficial/23707": "2026-12-19T07:39:01Z",
     "https://t.me/KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "https://t.me/KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
@@ -382,6 +368,7 @@
     "https://t.me/KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
     "https://t.me/KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
     "https://t.me/KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
+    "https://t.me/KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "https://t.me/suspilnenews/81290": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81291": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81292": "2026-12-20T05:07:10Z",
