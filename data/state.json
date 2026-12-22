@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T07:55:13Z",
+  "last_post_at": "2026-12-22T08:43:36Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok",
-      "photo_source": "source_url",
-      "published_at": "2026-12-20T20:32:27Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "У ще одному місті Польщі запроваджують новий туристичний податок; власники житла отримуватимуть 10% від правильно стягнутої суми за своєчасної сплати.",
-      "telegram_message_id": 120,
-      "title": "У ще одному місті Польщі запроваджують новий місцевий податок для туристів",
-      "url": "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok"
-    },
     {
       "id": "digest:2026-12-21:morning_0655",
       "photo_source": "source_url",
@@ -268,27 +256,38 @@
       "telegram_message_id": 139,
       "title": "Суд втрутився у справу військового: з 6 тис. грн мікрокредитів нарахували майже 35 тис. грн процентів",
       "url": "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud"
+    },
+    {
+      "id": "KyivCityOfficial/23738",
+      "photo_source": "generated",
+      "published_at": "2026-12-22T08:43:36Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "22 грудня о 08:29 у Києві оголошено дронову небезпеку, заклик до укриттів.",
+      "telegram_message_id": 140,
+      "title": "Київ: дронова небезпека — негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23738"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
-      "ukraine": 11
+      "kyiv": 10,
+      "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 6,
+      "kyiv_utility": 7,
       "ua_business": 2,
-      "ua_laws": 9
+      "ua_laws": 8
     },
-    "kyiv_share": 0.45,
+    "kyiv_share": 0.5,
     "total_36h": 20,
-    "ukraine_share": 0.55,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
     "KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
@@ -306,6 +305,7 @@
     "KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
     "KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
+    "KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
@@ -314,7 +314,6 @@
     "https://epravda.com.ua/biznes/milyarder-abramovich-lobiyuvav-platformu-dlya-obhodu-sankciy-rosiyanami-zmi-828923/": "2026-12-21T11:14:52Z",
     "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
-    "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/": "2026-12-19T07:58:56Z",
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
     "https://epravda.com.ua/tehnologiji/indiya-proponuye-obmezhennya-socmerezh-dlya-ditey-828888/": "2026-12-19T11:55:23Z",
@@ -335,7 +334,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
-    "https://sud.ua/uk/news/ukraine/380759-kliient-spilkuvavsia-z-advokatom-rosiiskoiu-a-potim-poskarzhyvsia-shcho-toi-ne-hovoryv-ukrainskoiu-porushennia-pidtverdylosia": "2026-12-19T07:59:31Z",
     "https://sud.ua/uk/news/ukraine/380786-inozemni-vykonavtsi-zmozhut-delehuvaty-zvituvannia-kabmin-zminyv-poriadok-mizhnarodnoi-tekhnichnoi-dopomohy": "2026-12-19T09:58:42Z",
     "https://sud.ua/uk/news/ukraine/380797-ukraina-vidkryla-vsi-shist-perehovornykh-klasteriv-dlia-vstupu-do-ies-volodymyr-zelenskyi": "2026-12-19T10:26:10Z",
     "https://sud.ua/uk/news/ukraine/380799-kabmin-dozvolyv-zberihaty-do-300-tonn-pestytsydiv-v-odnomu-prymishchenni-novi-pravyla-diiatymut-do-2027-roku": "2026-12-19T12:26:19Z",
@@ -349,8 +347,6 @@
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
-    "https://sud.ua/uk/news/video/380791-terakt-u-kyievi-zabrav-zhyttia-trokh-viiskovykh-i-tsyvilnoho-pidozru-oholosyly-66-richnomu-ahentu-rf": "2026-12-19T08:28:17Z",
-    "https://t.me/KyivCityOfficial/23701": "2026-12-19T07:59:22Z",
     "https://t.me/KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "https://t.me/KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
     "https://t.me/KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
@@ -368,6 +364,7 @@
     "https://t.me/KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
     "https://t.me/KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "https://t.me/KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
+    "https://t.me/KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
     "https://t.me/suspilnenews/81290": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81291": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81292": "2026-12-20T05:07:10Z",
