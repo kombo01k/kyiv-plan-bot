@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 2,
   "digests_sent": {
     "2026-12-16": {
       "evening_2100": true,
@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T17:14:51Z",
+  "last_post_at": "2026-12-22T18:05:21Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn",
-      "photo_source": "source_url",
-      "published_at": "2026-12-21T05:44:59Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд присудив жінці понад 35 тис. грн після відмови від заселення в номер у Карпатах за 24 тис. грн через невідповідність умов; готель пов’язував повернення коштів із видаленням негативного відгуку.",
-      "telegram_message_id": 122,
-      "title": "Суд присудив понад 35 тис. грн за номер у Карпатах, який не відповідав умовам",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn"
-    },
     {
       "id": "KyivCityOfficial/23719",
       "photo_source": "pillow_fallback",
@@ -364,22 +352,34 @@
       "telegram_message_id": 149,
       "title": "Голосіївський район: уламки влучили в квартиру на 7 поверсі, пожежа",
       "url": "https://t.me/KyivCityOfficial/23773"
+    },
+    {
+      "id": "KyivCityOfficial/23776",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-22T18:05:21Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "22 грудня о 17:50 у Києві оголошено ракетну загрозу, заклик до укриттів.",
+      "telegram_message_id": 150,
+      "title": "Ракетна загроза в Києві: негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23776"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
-      "ukraine": 13
+      "kyiv": 16,
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 2,
-      "ua_laws": 11
+      "ua_laws": 10
     },
-    "kyiv_share": 0.5357,
+    "kyiv_share": 0.5714,
     "total_36h": 28,
-    "ukraine_share": 0.4643,
+    "ukraine_share": 0.4286,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -407,6 +407,7 @@
     "KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
     "KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
     "KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
+    "KyivCityOfficial/23776": "2026-12-22T18:05:21Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-20:morning_0655": "2026-12-20T05:07:10Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
@@ -417,7 +418,6 @@
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
-    "https://sud.ua/uk/news/abroad/380815-samsung-vykorystala-foto-dua-lipy-na-korobkakh-televizoriv-kompanii-zahrozhuie-pozov-na-15-mln-dolariv": "2026-12-19T17:24:53Z",
     "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu": "2026-12-20T10:26:53Z",
     "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok": "2026-12-20T20:32:27Z",
     "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-": "2026-12-21T13:32:08Z",
@@ -429,7 +429,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
-    "https://sud.ua/uk/news/ukraine/380822-stari-trudovi-knyzhky-mozhut-zbilshyty-pensiiu-iaki-dokumenty-potribno-zberehty": "2026-12-19T17:52:14Z",
     "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy": "2026-12-20T06:35:10Z",
     "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym": "2026-12-20T14:20:45Z",
     "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu": "2026-12-20T17:40:45Z",
@@ -461,6 +460,7 @@
     "https://t.me/KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
     "https://t.me/KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
     "https://t.me/KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
+    "https://t.me/KyivCityOfficial/23776": "2026-12-22T18:05:21Z",
     "https://t.me/suspilnenews/81290": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81291": "2026-12-20T05:07:10Z",
     "https://t.me/suspilnenews/81292": "2026-12-20T05:07:10Z",
