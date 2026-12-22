@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-22T08:43:36Z",
+  "last_post_at": "2026-12-22T09:38:58Z",
   "published_36h": [
     {
       "id": "digest:2026-12-21:morning_0655",
@@ -268,22 +268,34 @@
       "telegram_message_id": 140,
       "title": "Київ: дронова небезпека — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23738"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra",
+      "photo_source": "source_url",
+      "published_at": "2026-12-22T09:38:58Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суддю Сергія Мельниченка обрано заступником голови Соборного райсуду Дніпра таємним голосуванням зборів суддів.",
+      "telegram_message_id": 141,
+      "title": "Сергія Мельниченка обрано заступником голови Соборного райсуду Дніпра",
+      "url": "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 10,
-      "ukraine": 10
+      "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 7,
       "ua_business": 2,
-      "ua_laws": 8
+      "ua_laws": 9
     },
-    "kyiv_share": 0.5,
-    "total_36h": 20,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.4762,
+    "total_36h": 21,
+    "ukraine_share": 0.5238,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -326,7 +338,6 @@
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/sport/380794-diadko-taisona-fiuri-prybuv-do-ukrainy-na-zaproshennia-usyka-koho-hotuvatyme-vidomyi-trener": "2026-12-19T10:56:39Z",
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
-    "https://sud.ua/uk/news/sudova-praktyka/380788-cherez-5-misiatsiv-pislia-zahybeli-viiskovoho-donka-vlashtuvala-vesillia-za-100-metriv-vid-ioho-mohyly-a-potim-pishla-do-sudu-vyznavaty-batkivstvo": "2026-12-19T09:03:34Z",
     "https://sud.ua/uk/news/sudova-praktyka/380796-cholovik-utrymuvav-trokh-ditei-ale-ttsk-vidmovyv-u-vidstrochtsi-cherez-nevsynovlenu-donku-shcho-vyrishyv-sud": "2026-12-19T11:22:51Z",
     "https://sud.ua/uk/news/sudova-praktyka/380802-vystrilyla-v-uchytelku-z-rohatky-pid-chas-uroku-u-frankivsku-oshtrafuvaly-matir-shkoliarky": "2026-12-19T13:15:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/380809-u-kharkovi-dvoie-maistriv-obmaniuvaly-pensioneriv-pid-chas-remontu-kompiuteriv-i-televizoriv-sud-vynis-vyrok": "2026-12-19T14:56:10Z",
@@ -347,6 +358,7 @@
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
+    "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://t.me/KyivCityOfficial/23709": "2026-12-19T13:57:51Z",
     "https://t.me/KyivCityOfficial/23710": "2026-12-19T14:23:55Z",
     "https://t.me/KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
