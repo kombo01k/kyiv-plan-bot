@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T08:43:23Z",
+  "last_post_at": "2026-12-23T09:39:44Z",
   "published_36h": [
     {
       "id": "digest:2026-12-22:morning_0655",
@@ -272,28 +272,39 @@
       "telegram_message_id": 156,
       "title": "Зеленський указом затвердив нові стипендії спортсменам: до 4 прожиткових мінімумів",
       "url": "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam"
+    },
+    {
+      "id": "KyivCityOfficial/23826",
+      "photo_source": "generated",
+      "published_at": "2026-12-23T09:39:44Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "23 грудня ракетна атака на Київ: 11 постраждалих, з них дитина, 5 госпіталізовано; тривога триває, мости перекрито, електротранспорт зупинено.",
+      "telegram_message_id": 157,
+      "title": "Ракетна атака на Київ 23 грудня: 11 постраждалих, серед них дитина",
+      "url": "https://t.me/KyivCityOfficial/23826"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
+      "kyiv": 16,
       "ukraine": 5
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 12,
+      "kyiv_utility": 13,
       "ua_business": 0,
       "ua_laws": 5
     },
-    "kyiv_share": 0.75,
-    "total_36h": 20,
-    "ukraine_share": 0.25,
+    "kyiv_share": 0.7619,
+    "total_36h": 21,
+    "ukraine_share": 0.2381,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
-    "KyivCityOfficial/23722": "2026-12-20T09:25:07Z",
     "KyivCityOfficial/23724": "2026-12-20T10:26:41Z",
     "KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
@@ -317,6 +328,7 @@
     "KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
     "KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
     "KyivCityOfficial/23822": "2026-12-23T07:55:24Z",
+    "KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
@@ -347,7 +359,6 @@
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://t.me/KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
-    "https://t.me/KyivCityOfficial/23722": "2026-12-20T09:25:07Z",
     "https://t.me/KyivCityOfficial/23724": "2026-12-20T10:26:41Z",
     "https://t.me/KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "https://t.me/KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
@@ -371,6 +382,7 @@
     "https://t.me/KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
     "https://t.me/KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
     "https://t.me/KyivCityOfficial/23822": "2026-12-23T07:55:24Z",
+    "https://t.me/KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "https://t.me/suspilnenews/81325": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81326": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81327": "2026-12-20T19:30:42Z",
