@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T09:39:44Z",
+  "last_post_at": "2026-12-23T10:38:02Z",
   "published_36h": [
     {
       "id": "digest:2026-12-22:morning_0655",
@@ -284,28 +284,39 @@
       "telegram_message_id": 157,
       "title": "Ракетна атака на Київ 23 грудня: 11 постраждалих, серед них дитина",
       "url": "https://t.me/KyivCityOfficial/23826"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy",
+      "photo_source": "source_url",
+      "published_at": "2026-12-23T10:38:02Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 1 січня 2027 року прокуратура втрачає механізм захисту державного та комунального майна, землі й бюджетних коштів, бо Верховна Рада не виконала рішення КСУ.",
+      "telegram_message_id": 158,
+      "title": "З 1 січня 2027 року прокуратура втрачає механізм захисту держмайна: Рада не виконала рішення КСУ",
+      "url": "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 16,
-      "ukraine": 5
+      "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 13,
       "ua_business": 0,
-      "ua_laws": 5
+      "ua_laws": 6
     },
-    "kyiv_share": 0.7619,
-    "total_36h": 21,
-    "ukraine_share": 0.2381,
+    "kyiv_share": 0.7273,
+    "total_36h": 22,
+    "ukraine_share": 0.2727,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
-    "KyivCityOfficial/23724": "2026-12-20T10:26:41Z",
     "KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
     "KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
@@ -336,16 +347,15 @@
     "digest:2026-12-22:morning_0655": "2026-12-22T05:34:13Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
     "https://epravda.com.ua/biznes/milyarder-abramovich-lobiyuvav-platformu-dlya-obhodu-sankciy-rosiyanami-zmi-828923/": "2026-12-21T11:14:52Z",
-    "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/": "2026-12-20T09:58:13Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/": "2026-12-20T13:20:29Z",
-    "https://sud.ua/uk/news/abroad/380848-ukraintsiv-u-nimechchyni-prosiat-pidtverdyty-dokhody-ta-nerukhomist-cherez-diiu": "2026-12-20T10:26:53Z",
     "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok": "2026-12-20T20:32:27Z",
     "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-": "2026-12-21T13:32:08Z",
     "https://sud.ua/uk/news/publication/380891-odesytka-vidbulasia-shtrafom-595-hrn-za-dvi-ihrovi-hranaty-a-viiskovyi-zaplatyt-17-tysiach-za-saliut-iak-sudy-karaiut-za-pirotekhniku": "2026-12-21T12:08:14Z",
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
+    "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy": "2026-12-23T10:38:02Z",
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam": "2026-12-23T08:43:23Z",
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
@@ -359,7 +369,6 @@
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://t.me/KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
-    "https://t.me/KyivCityOfficial/23724": "2026-12-20T10:26:41Z",
     "https://t.me/KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "https://t.me/KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
     "https://t.me/KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
