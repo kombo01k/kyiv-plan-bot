@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T13:47:59Z",
+  "last_post_at": "2026-12-23T14:40:22Z",
   "published_36h": [
     {
       "id": "digest:2026-12-22:morning_0655",
@@ -332,22 +332,34 @@
       "telegram_message_id": 161,
       "title": "Кияни, чиї квартири постраждали від обстрілу, можуть отримати 10, 20 або 40 тис. грн",
       "url": "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy"
+    },
+    {
+      "id": "KyivCityOfficial/23844",
+      "photo_source": "generated",
+      "published_at": "2026-12-23T14:40:22Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Через повітряну тривогу 23 грудня рух «червоною» лінією метро обмежено: поїзди курсують від «Академмістечка» до «Хрещатика» та від «Арсенальної» до «Академмістечка».",
+      "telegram_message_id": 162,
+      "title": "Червона лінія метро: поїзди курсують від «Академмістечка» до «Хрещатика» та від «Арсенальної» до «Академмістечка»",
+      "url": "https://t.me/KyivCityOfficial/23844"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 18,
+      "kyiv": 19,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 15,
+      "kyiv_utility": 16,
       "ua_business": 0,
       "ua_laws": 7
     },
-    "kyiv_share": 0.72,
-    "total_36h": 25,
-    "ukraine_share": 0.28,
+    "kyiv_share": 0.7308,
+    "total_36h": 26,
+    "ukraine_share": 0.2692,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -375,6 +387,7 @@
     "KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
+    "KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
@@ -395,7 +408,6 @@
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
-    "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym": "2026-12-20T14:20:45Z",
     "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu": "2026-12-20T17:40:45Z",
     "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky": "2026-12-20T15:59:16Z",
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
@@ -426,6 +438,7 @@
     "https://t.me/KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "https://t.me/KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
+    "https://t.me/KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "https://t.me/suspilnenews/81325": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81326": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81327": "2026-12-20T19:30:42Z",
