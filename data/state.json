@@ -31,20 +31,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T16:36:06Z",
+  "last_post_at": "2026-12-23T17:34:17Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-22:morning_0655",
-      "photo_source": "source_url",
-      "published_at": "2026-12-22T05:34:13Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Київ: безоплатний транспорт; Україна: пільги для критичних професій; ООН: тимчасова очільниця",
-      "telegram_message_id": 137,
-      "title": "Ранковий дайджест Києва — головне",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "KyivCityOfficial/23736",
       "photo_source": "source_url",
@@ -368,22 +356,34 @@
       "telegram_message_id": 164,
       "title": "НАБУ з’ясовує, куди могли піти сотні мільйонів на захист енергетики Київщини: бізнес без світла чекає на реакцію влади",
       "url": "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi"
+    },
+    {
+      "id": "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-23T17:34:17Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "Уряд виділив Херсонській області 46 млн грн із резервного фонду держбюджету на паливо для генераторів.",
+      "telegram_message_id": 165,
+      "title": "Уряд виділив Херсонщині 46 млн грн на паливо для генераторів",
+      "url": "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 20,
-      "ukraine": 8
+      "kyiv": 19,
+      "ukraine": 9
     },
     "by_rubric": {
-      "kyiv_digest": 3,
+      "kyiv_digest": 2,
       "kyiv_utility": 17,
-      "ua_business": 0,
+      "ua_business": 1,
       "ua_laws": 8
     },
-    "kyiv_share": 0.7143,
+    "kyiv_share": 0.6786,
     "total_36h": 28,
-    "ukraine_share": 0.2857,
+    "ukraine_share": 0.3214,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -419,6 +419,7 @@
     "digest:2026-12-22:morning_0655": "2026-12-22T05:34:13Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
     "https://epravda.com.ua/biznes/milyarder-abramovich-lobiyuvav-platformu-dlya-obhodu-sankciy-rosiyanami-zmi-828923/": "2026-12-21T11:14:52Z",
+    "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
     "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/": "2026-12-20T18:35:51Z",
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://sud.ua/uk/news/abroad/380870-turystam-dovedetsia-platyty-bilshe-u-shche-odnomu-misti-polshchi-zaprovadzhuiut-novyi-podatok": "2026-12-20T20:32:27Z",
@@ -434,7 +435,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu": "2026-12-20T17:40:45Z",
-    "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
