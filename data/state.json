@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T17:34:17Z",
+  "last_post_at": "2026-12-23T18:33:03Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23736",
@@ -368,22 +368,34 @@
       "telegram_message_id": 165,
       "title": "Уряд виділив Херсонщині 46 млн грн на паливо для генераторів",
       "url": "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/"
+    },
+    {
+      "id": "KyivCityOfficial/23847",
+      "photo_source": "generated",
+      "published_at": "2026-12-23T18:33:03Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "23 грудня в Києві від початку доби 19 постраждалих (2 дитини), вдень загинули 6 людей, поранено 10; пошкоджено будинки та інфраструктуру, атаки тривають.",
+      "telegram_message_id": 166,
+      "title": "Атака на Київ: 19 постраждалих за добу, 6 загиблих вдень",
+      "url": "https://t.me/KyivCityOfficial/23847"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
+      "kyiv": 20,
       "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 17,
+      "kyiv_utility": 18,
       "ua_business": 1,
       "ua_laws": 8
     },
-    "kyiv_share": 0.6786,
-    "total_36h": 28,
-    "ukraine_share": 0.3214,
+    "kyiv_share": 0.6897,
+    "total_36h": 29,
+    "ukraine_share": 0.3103,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -412,6 +424,7 @@
     "KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
+    "KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
@@ -434,7 +447,6 @@
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
-    "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu": "2026-12-20T17:40:45Z",
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
@@ -463,6 +475,7 @@
     "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "https://t.me/KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "https://t.me/KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
+    "https://t.me/KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
     "https://t.me/suspilnenews/81325": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81326": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81327": "2026-12-20T19:30:42Z",
