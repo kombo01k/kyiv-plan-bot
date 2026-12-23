@@ -31,20 +31,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T05:35:15Z",
+  "last_post_at": "2026-12-23T06:42:32Z",
   "published_36h": [
-    {
-      "id": "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-21T18:07:16Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "У Запоріжжі після удару РФ пошкоджено лінії зв’язку, перебої в «Київстар» і Vodafone.",
-      "telegram_message_id": 134,
-      "title": "У Запоріжжі після удару РФ перебої зі зв’язком у «Київстар» і Vodafone",
-      "url": "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/"
-    },
     {
       "id": "digest:2026-12-21:evening_2100",
       "photo_source": "source_url",
@@ -272,22 +260,34 @@
       "telegram_message_id": 153,
       "title": "Ранковий дайджест Києва — головне",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/23812",
+      "photo_source": "generated",
+      "published_at": "2026-12-23T06:42:32Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "23 грудня в Києві тимчасово призупинено рух тролейбусів і трамваїв через ситуацію в енергосистемі; запущено автобуси-замінники на 40 маршрутах, метро працює.",
+      "telegram_message_id": 154,
+      "title": "Київ: наземний електротранспорт зупинено, автобуси замінять 39 маршрутів",
+      "url": "https://t.me/KyivCityOfficial/23812"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
-      "ukraine": 6
+      "kyiv": 15,
+      "ukraine": 5
     },
     "by_rubric": {
       "kyiv_digest": 4,
-      "kyiv_utility": 10,
-      "ua_business": 1,
+      "kyiv_utility": 11,
+      "ua_business": 0,
       "ua_laws": 5
     },
-    "kyiv_share": 0.7,
+    "kyiv_share": 0.75,
     "total_36h": 20,
-    "ukraine_share": 0.3,
+    "ukraine_share": 0.25,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -317,6 +317,7 @@
     "KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
     "KyivCityOfficial/23776": "2026-12-22T18:05:21Z",
     "KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
+    "KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
@@ -338,8 +339,6 @@
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
-    "https://sud.ua/uk/news/suspilstvo/380833-nad-ukrainoiu-ziide-rizdvianyi-supermisiats-takoho-iavyshcha-ne-bulo-maizhe-240-rokiv": "2026-12-20T05:57:00Z",
-    "https://sud.ua/uk/news/ukraine/380828-platizhni-terminaly-dlia-fopiv-u-2027-rotsi-koho-ne-torknutsia-novi-vymohy": "2026-12-20T06:35:10Z",
     "https://sud.ua/uk/news/ukraine/380861-splatyly-shtraf-ttsk-a-rozshuk-ne-znialy-shcho-robyty-viiskovozoboviazanym": "2026-12-20T14:20:45Z",
     "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu": "2026-12-20T17:40:45Z",
     "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky": "2026-12-20T15:59:16Z",
@@ -372,6 +371,7 @@
     "https://t.me/KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
     "https://t.me/KyivCityOfficial/23776": "2026-12-22T18:05:21Z",
     "https://t.me/KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
+    "https://t.me/KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
     "https://t.me/suspilnenews/81325": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81326": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81327": "2026-12-20T19:30:42Z",
