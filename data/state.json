@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-16": {
       "evening_2100": true,
@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T10:38:02Z",
+  "last_post_at": "2026-12-23T11:30:40Z",
   "published_36h": [
     {
       "id": "digest:2026-12-22:morning_0655",
@@ -296,28 +296,39 @@
       "telegram_message_id": 158,
       "title": "З 1 січня 2027 року прокуратура втрачає механізм захисту держмайна: Рада не виконала рішення КСУ",
       "url": "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy"
+    },
+    {
+      "id": "KyivCityOfficial/23834",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-23T11:30:40Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "23 грудня о 11:20 у Києві оголошено ракетну загрозу, заклик до укриттів; тривога триває після ранкової атаки.",
+      "telegram_message_id": 159,
+      "title": "Ракетна загроза в Києві: негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23834"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 16,
+      "kyiv": 17,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 0,
       "ua_laws": 6
     },
-    "kyiv_share": 0.7273,
-    "total_36h": 22,
-    "ukraine_share": 0.2727,
+    "kyiv_share": 0.7391,
+    "total_36h": 23,
+    "ukraine_share": 0.2609,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
-    "KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
     "KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
@@ -340,6 +351,7 @@
     "KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
     "KyivCityOfficial/23822": "2026-12-23T07:55:24Z",
     "KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
+    "KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
@@ -369,7 +381,6 @@
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://t.me/KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
-    "https://t.me/KyivCityOfficial/23726": "2026-12-20T10:57:07Z",
     "https://t.me/KyivCityOfficial/23727": "2026-12-20T11:54:59Z",
     "https://t.me/KyivCityOfficial/23728": "2026-12-20T12:26:11Z",
     "https://t.me/KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
@@ -392,6 +403,7 @@
     "https://t.me/KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
     "https://t.me/KyivCityOfficial/23822": "2026-12-23T07:55:24Z",
     "https://t.me/KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
+    "https://t.me/KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "https://t.me/suspilnenews/81325": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81326": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81327": "2026-12-20T19:30:42Z",
