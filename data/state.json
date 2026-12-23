@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T14:40:22Z",
+  "last_post_at": "2026-12-23T15:36:17Z",
   "published_36h": [
     {
       "id": "digest:2026-12-22:morning_0655",
@@ -344,28 +344,39 @@
       "telegram_message_id": 162,
       "title": "Червона лінія метро: поїзди курсують від «Академмістечка» до «Хрещатика» та від «Арсенальної» до «Академмістечка»",
       "url": "https://t.me/KyivCityOfficial/23844"
+    },
+    {
+      "id": "KyivCityOfficial/23845",
+      "photo_source": "generated",
+      "published_at": "2026-12-23T15:36:17Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "23 грудня в Шевченківському районі Києва БпЛА впав на 3-поверхову будівлю міжнародної організації, екстрені служби на місці.",
+      "telegram_message_id": 163,
+      "title": "Шевченківський район: БпЛА впав на 3-поверхову будівлю міжнародної організації",
+      "url": "https://t.me/KyivCityOfficial/23845"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
+      "kyiv": 20,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 16,
+      "kyiv_utility": 17,
       "ua_business": 0,
       "ua_laws": 7
     },
-    "kyiv_share": 0.7308,
-    "total_36h": 26,
-    "ukraine_share": 0.2692,
+    "kyiv_share": 0.7407,
+    "total_36h": 27,
+    "ukraine_share": 0.2593,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
-    "KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
@@ -388,6 +399,7 @@
     "KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
+    "KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "digest:2026-12-20:evening_2100": "2026-12-20T19:30:42Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
@@ -416,7 +428,6 @@
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://t.me/KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
-    "https://t.me/KyivCityOfficial/23729": "2026-12-20T15:07:20Z",
     "https://t.me/KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "https://t.me/KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "https://t.me/KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
@@ -439,6 +450,7 @@
     "https://t.me/KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "https://t.me/KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
+    "https://t.me/KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "https://t.me/suspilnenews/81325": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81326": "2026-12-20T19:30:42Z",
     "https://t.me/suspilnenews/81327": "2026-12-20T19:30:42Z",
