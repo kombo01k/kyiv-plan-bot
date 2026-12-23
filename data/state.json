@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T15:36:17Z",
+  "last_post_at": "2026-12-23T16:36:06Z",
   "published_36h": [
     {
       "id": "digest:2026-12-22:morning_0655",
@@ -356,22 +356,34 @@
       "telegram_message_id": 163,
       "title": "Шевченківський район: БпЛА впав на 3-поверхову будівлю міжнародної організації",
       "url": "https://t.me/KyivCityOfficial/23845"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi",
+      "photo_source": "source_url",
+      "published_at": "2026-12-23T16:36:06Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "НАБУ перевіряє сотні мільйонів гривень на захист енергетики Київщини; бізнес без світла місяць чекає на реакцію влади, Калашник на порозі відставки, очікують на Корецького.",
+      "telegram_message_id": 164,
+      "title": "НАБУ з’ясовує, куди могли піти сотні мільйонів на захист енергетики Київщини: бізнес без світла чекає на реакцію влади",
+      "url": "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 20,
-      "ukraine": 7
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 3,
       "kyiv_utility": 17,
       "ua_business": 0,
-      "ua_laws": 7
+      "ua_laws": 8
     },
-    "kyiv_share": 0.7407,
-    "total_36h": 27,
-    "ukraine_share": 0.2593,
+    "kyiv_share": 0.7143,
+    "total_36h": 28,
+    "ukraine_share": 0.2857,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -415,13 +427,13 @@
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
     "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy": "2026-12-23T10:38:02Z",
+    "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi": "2026-12-23T16:36:06Z",
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam": "2026-12-23T08:43:23Z",
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
     "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/ukraine/380862-pratsivnyk-vidkryv-fop-chy-potribno-povidomliaty-robotodavtsia-ta-bukhhalteriiu": "2026-12-20T17:40:45Z",
-    "https://sud.ua/uk/news/ukraine/380866-dosiahly-pensiinoho-viku-ale-prodovzhuvaly-pratsiuvaty-chy-vyplatiat-pensiiu-za-mynuli-roky": "2026-12-20T15:59:16Z",
     "https://sud.ua/uk/news/ukraine/380881-ukraina-ochikuie-otrymaty-vid-ies-maizhe-10-mlrd-ievro-vzhe-nastupnoho-tyzhnia-zelenskyi": "2026-12-20T16:48:40Z",
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
