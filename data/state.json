@@ -31,20 +31,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-23T19:37:57Z",
+  "last_post_at": "2026-12-23T20:26:51Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud",
-      "photo_source": "source_url",
-      "published_at": "2026-12-22T07:55:13Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд обмежив стягнення з військового: за мікрокредити 2021 року на 6 тис. грн під 5% на день нарахували майже 35 тис. грн процентів, колектори вимагали понад 40 тис. грн.",
-      "telegram_message_id": 139,
-      "title": "Суд втрутився у справу військового: з 6 тис. грн мікрокредитів нарахували майже 35 тис. грн процентів",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud"
-    },
     {
       "id": "KyivCityOfficial/23738",
       "photo_source": "generated",
@@ -380,22 +368,34 @@
       "telegram_message_id": 167,
       "title": "Вечірній дайджест Києва — головне на 23.12",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/23850",
+      "photo_source": "generated",
+      "published_at": "2026-12-23T20:26:51Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "23 грудня в Києві внаслідок атак загинули 6 людей, постраждали 30 (2 дитини), 8 у стаціонарах.",
+      "telegram_message_id": 168,
+      "title": "Атака на Київ 23 грудня: 6 загиблих, 30 постраждалих, серед них двоє дітей",
+      "url": "https://t.me/KyivCityOfficial/23850"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 20,
-      "ukraine": 9
+      "kyiv": 21,
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 3,
-      "kyiv_utility": 17,
+      "kyiv_utility": 18,
       "ua_business": 1,
-      "ua_laws": 8
+      "ua_laws": 7
     },
-    "kyiv_share": 0.6897,
+    "kyiv_share": 0.7241,
     "total_36h": 29,
-    "ukraine_share": 0.3103,
+    "ukraine_share": 0.2759,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -425,6 +425,7 @@
     "KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
+    "KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-21:morning_0655": "2026-12-21T04:48:57Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
@@ -475,6 +476,7 @@
     "https://t.me/KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "https://t.me/KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "https://t.me/KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
+    "https://t.me/KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
     "https://t.me/suspilnenews/81340": "2026-12-21T04:48:57Z",
     "https://t.me/suspilnenews/81341": "2026-12-21T04:48:57Z",
     "https://t.me/suspilnenews/81342": "2026-12-21T04:48:57Z",
