@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T11:34:52Z",
+  "last_post_at": "2026-12-24T12:38:13Z",
   "published_36h": [
     {
       "id": "digest:2026-12-23:morning_0655",
@@ -304,22 +304,34 @@
       "telegram_message_id": 175,
       "title": "Рада готує три зміни для переселенців: судовий збір, оздоровлення дітей, психіатричні експертизи",
       "url": "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti",
+      "photo_source": "source_url",
+      "published_at": "2026-12-24T12:38:13Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Уляну Стефанко переобрано головою Путильського районного суду Чернівецької області на три роки; вона також бере участь у конкурсі на посади суддів апеляційних загальних судів.",
+      "telegram_message_id": 176,
+      "title": "Уляну Стефанко переобрано головою Путильського райсуду на три роки",
+      "url": "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 8
+      "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
       "ua_business": 1,
-      "ua_laws": 7
+      "ua_laws": 8
     },
-    "kyiv_share": 0.6522,
-    "total_36h": 23,
-    "ukraine_share": 0.3478,
+    "kyiv_share": 0.625,
+    "total_36h": 24,
+    "ukraine_share": 0.375,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -349,6 +361,7 @@
     "KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
     "KyivCityOfficial/23851": "2026-12-24T05:36:46Z",
     "KyivCityOfficial/23853": "2026-12-24T09:40:12Z",
+    "KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-22:morning_0655": "2026-12-22T05:34:13Z",
@@ -359,7 +372,6 @@
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-": "2026-12-21T13:32:08Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
-    "https://sud.ua/uk/news/publication/380891-odesytka-vidbulasia-shtrafom-595-hrn-za-dvi-ihrovi-hranaty-a-viiskovyi-zaplatyt-17-tysiach-za-saliut-iak-sudy-karaiut-za-pirotekhniku": "2026-12-21T12:08:14Z",
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
     "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy": "2026-12-23T10:38:02Z",
@@ -368,6 +380,7 @@
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam": "2026-12-23T08:43:23Z",
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
+    "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
@@ -400,6 +413,7 @@
     "https://t.me/KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
     "https://t.me/KyivCityOfficial/23851": "2026-12-24T05:36:46Z",
     "https://t.me/KyivCityOfficial/23853": "2026-12-24T09:40:12Z",
+    "https://t.me/KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "https://t.me/suspilnenews/81368": "2026-12-21T19:17:39Z",
     "https://t.me/suspilnenews/81369": "2026-12-21T19:17:39Z",
     "https://t.me/suspilnenews/81370": "2026-12-21T19:17:39Z",
