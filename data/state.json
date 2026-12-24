@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T13:47:50Z",
+  "last_post_at": "2026-12-24T15:36:35Z",
   "published_36h": [
     {
       "id": "digest:2026-12-23:morning_0655",
@@ -328,22 +328,34 @@
       "telegram_message_id": 177,
       "title": "Київ передав 11-му армійському корпусу ЗСУ 4000 FPV-дронів",
       "url": "https://t.me/KyivCityOfficial/23865"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky",
+      "photo_source": "source_url",
+      "published_at": "2026-12-24T15:36:35Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "24 грудня 2026 року — Святвечір, напередодні Різдва Христового; традиційна вечеря з 12 пісними стравами та колядками.",
+      "telegram_message_id": 178,
+      "title": "Святвечір: 24 грудня — теплі привітання, вірші та листівки для рідних",
+      "url": "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 16,
-      "ukraine": 9
+      "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 14,
       "ua_business": 1,
-      "ua_laws": 8
+      "ua_laws": 9
     },
-    "kyiv_share": 0.64,
-    "total_36h": 25,
-    "ukraine_share": 0.36,
+    "kyiv_share": 0.6154,
+    "total_36h": 26,
+    "ukraine_share": 0.3846,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -385,7 +397,6 @@
     "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
-    "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
     "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy": "2026-12-23T10:38:02Z",
     "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi": "2026-12-23T16:36:06Z",
@@ -401,6 +412,7 @@
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
+    "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky": "2026-12-24T15:36:35Z",
     "https://t.me/KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "https://t.me/KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "https://t.me/KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
