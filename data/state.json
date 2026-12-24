@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T16:35:06Z",
+  "last_post_at": "2026-12-24T17:29:44Z",
   "published_36h": [
     {
       "id": "digest:2026-12-23:morning_0655",
@@ -352,22 +352,34 @@
       "telegram_message_id": 179,
       "title": "Нотаріусам блокують доступ до Реєстру зниклих безвісти: палата просить змінити правила",
       "url": "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla"
+    },
+    {
+      "id": "KyivCityOfficial/23868",
+      "photo_source": "source_url",
+      "published_at": "2026-12-24T17:29:44Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "24 грудня Подільський міст відкрито лише з правого на лівий берег, Північний закрито, Південний та Патона — з обмеженнями.",
+      "telegram_message_id": 180,
+      "title": "Подільським мостом — в один бік, Північний закрито: схема руху",
+      "url": "https://t.me/KyivCityOfficial/23868"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 16,
+      "kyiv": 17,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 14,
+      "kyiv_utility": 15,
       "ua_business": 1,
       "ua_laws": 10
     },
-    "kyiv_share": 0.5926,
-    "total_36h": 27,
-    "ukraine_share": 0.4074,
+    "kyiv_share": 0.6071,
+    "total_36h": 28,
+    "ukraine_share": 0.3929,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -399,6 +411,7 @@
     "KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
     "KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
+    "KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-22:morning_0655": "2026-12-22T05:34:13Z",
@@ -412,7 +425,6 @@
     "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy": "2026-12-23T10:38:02Z",
     "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi": "2026-12-23T16:36:06Z",
     "https://sud.ua/uk/news/publication/381235-khroniky-vrp-skarzhnyku-ne-nadaly-vsikh-materialiv-spravy-suddi-verkhovnoho-sudu-a-mobilizovanoho-suddiu-podaly-na-zvilnennia": "2026-12-24T10:41:46Z",
-    "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam": "2026-12-23T08:43:23Z",
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
@@ -451,6 +463,7 @@
     "https://t.me/KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
     "https://t.me/KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "https://t.me/KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
+    "https://t.me/KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "https://t.me/suspilnenews/81368": "2026-12-21T19:17:39Z",
     "https://t.me/suspilnenews/81369": "2026-12-21T19:17:39Z",
     "https://t.me/suspilnenews/81370": "2026-12-21T19:17:39Z",
