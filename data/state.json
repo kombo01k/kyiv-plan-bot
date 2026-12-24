@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T06:44:26Z",
+  "last_post_at": "2026-12-24T07:55:36Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-22:evening_2100",
-      "photo_source": "source_url",
-      "published_at": "2026-12-22T19:24:08Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Транспорт: бронювання водіїв; Італія: 13-й пакет допомоги; обмін полоненими: очікується повернення 700 людей",
-      "telegram_message_id": 151,
-      "title": "Вечірній дайджест Києва — головне на 22.12",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "KyivCityOfficial/23781",
       "photo_source": "generated",
@@ -268,27 +256,38 @@
       "telegram_message_id": 170,
       "title": "Автобуси №21, 30-ТР, 31-ТР, 73, 101, 110, 111, 112, 114 їдуть через міст Метро",
       "url": "https://t.me/KyivCityOfficial/23842"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty",
+      "photo_source": "source_url",
+      "published_at": "2026-12-24T07:55:36Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Одержувачі субсидій зобов’язані протягом 30 календарних днів повідомляти ПФУ про обставини, що впливають на призначення або розмір допомоги; інакше субсидію можуть втратити під час опалювального сезону.",
+      "telegram_message_id": 171,
+      "title": "Субсидія під час опалювального сезону: про зміни треба повідомити ПФУ за 30 днів",
+      "url": "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
-      "ukraine": 5
+      "kyiv": 14,
+      "ukraine": 6
     },
     "by_rubric": {
-      "kyiv_digest": 3,
+      "kyiv_digest": 2,
       "kyiv_utility": 12,
       "ua_business": 1,
-      "ua_laws": 4
+      "ua_laws": 5
     },
-    "kyiv_share": 0.75,
+    "kyiv_share": 0.7,
     "total_36h": 20,
-    "ukraine_share": 0.25,
+    "ukraine_share": 0.3,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
     "KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
@@ -339,7 +338,7 @@
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
-    "https://t.me/KyivCityOfficial/23719": "2026-12-21T06:55:49Z",
+    "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
     "https://t.me/KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "https://t.me/KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "https://t.me/KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
