@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T15:36:35Z",
+  "last_post_at": "2026-12-24T16:35:06Z",
   "published_36h": [
     {
       "id": "digest:2026-12-23:morning_0655",
@@ -340,27 +340,38 @@
       "telegram_message_id": 178,
       "title": "Святвечір: 24 грудня — теплі привітання, вірші та листівки для рідних",
       "url": "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla",
+      "photo_source": "source_url",
+      "published_at": "2026-12-24T16:35:06Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Нотаріальна палата пропонує скасувати блокування доступу до Реєстру зниклих безвісти через 3 місяці неактивності та підключити всіх нотаріусів без заяв; ініціатива не ухвалена.",
+      "telegram_message_id": 179,
+      "title": "Нотаріусам блокують доступ до Реєстру зниклих безвісти: палата просить змінити правила",
+      "url": "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 16,
-      "ukraine": 10
+      "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 14,
       "ua_business": 1,
-      "ua_laws": 9
+      "ua_laws": 10
     },
-    "kyiv_share": 0.6154,
-    "total_36h": 26,
-    "ukraine_share": 0.3846,
+    "kyiv_share": 0.5926,
+    "total_36h": 27,
+    "ukraine_share": 0.4074,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
     "KyivCityOfficial/23740": "2026-12-22T10:37:12Z",
@@ -406,14 +417,13 @@
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
-    "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
+    "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
     "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky": "2026-12-24T15:36:35Z",
-    "https://t.me/KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "https://t.me/KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "https://t.me/KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
     "https://t.me/KyivCityOfficial/23740": "2026-12-22T10:37:12Z",
