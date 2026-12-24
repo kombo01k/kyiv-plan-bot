@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T09:40:12Z",
+  "last_post_at": "2026-12-24T10:41:56Z",
   "published_36h": [
     {
       "id": "digest:2026-12-23:morning_0655",
@@ -280,28 +280,39 @@
       "telegram_message_id": 173,
       "title": "Туман у Києві до ранку 25 грудня: видимість 200–500 м, I рівень небезпеки",
       "url": "https://t.me/KyivCityOfficial/23853"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu",
+      "photo_source": "source_url",
+      "published_at": "2026-12-24T10:41:56Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Уряд закликали поширити «Національний кешбек» на освіту та запровадити освітній кешбек через «Дію» без декларацій і довідок; ініціатива поки не ухвалена.",
+      "telegram_message_id": 174,
+      "title": "Освітній кешбек через «Дію»: уряд закликали поширити «Національний кешбек» на освіту",
+      "url": "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 6
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 13,
       "ua_business": 1,
-      "ua_laws": 5
+      "ua_laws": 6
     },
-    "kyiv_share": 0.7143,
-    "total_36h": 21,
-    "ukraine_share": 0.2857,
+    "kyiv_share": 0.6818,
+    "total_36h": 22,
+    "ukraine_share": 0.3182,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
-    "KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
     "KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
@@ -342,6 +353,7 @@
     "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
     "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy": "2026-12-23T10:38:02Z",
     "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi": "2026-12-23T16:36:06Z",
+    "https://sud.ua/uk/news/publication/381235-khroniky-vrp-skarzhnyku-ne-nadaly-vsikh-materialiv-spravy-suddi-verkhovnoho-sudu-a-mobilizovanoho-suddiu-podaly-na-zvilnennia": "2026-12-24T10:41:46Z",
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam": "2026-12-23T08:43:23Z",
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
@@ -351,8 +363,8 @@
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
+    "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
     "https://t.me/KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
-    "https://t.me/KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
     "https://t.me/KyivCityOfficial/23735": "2026-12-21T15:37:02Z",
     "https://t.me/KyivCityOfficial/23736": "2026-12-22T06:42:25Z",
     "https://t.me/KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
