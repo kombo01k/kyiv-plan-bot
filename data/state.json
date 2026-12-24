@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T07:55:36Z",
+  "last_post_at": "2026-12-24T08:45:15Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23781",
-      "photo_source": "generated",
-      "published_at": "2026-12-22T20:11:41Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "22 грудня в Печерському районі Києва пожежа в 7-поверховому бізнес-центрі через падіння уламків БпЛА, екстрені служби на місці.",
-      "telegram_message_id": 152,
-      "title": "Печерський район: пожежа в 7-поверховому бізнес-центрі через падіння уламків БпЛА",
-      "url": "https://t.me/KyivCityOfficial/23781"
-    },
     {
       "id": "digest:2026-12-23:morning_0655",
       "photo_source": "source_url",
@@ -268,6 +256,18 @@
       "telegram_message_id": 171,
       "title": "Субсидія під час опалювального сезону: про зміни треба повідомити ПФУ за 30 днів",
       "url": "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty"
+    },
+    {
+      "id": "KyivCityOfficial/23841",
+      "photo_source": "generated",
+      "published_at": "2026-12-24T08:45:15Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Подільський район Києва: влучання в дорожнє полотно, локалізовано пожежу 14 авто, 4 загиблих (попередньо).",
+      "telegram_message_id": 172,
+      "title": "Подільський район: пожежу після влучання в дорогу локалізовано, четверо загиблих (попередньо)",
+      "url": "https://t.me/KyivCityOfficial/23841"
     }
   ],
   "quota_stats": {
@@ -288,7 +288,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
     "KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
@@ -309,6 +308,7 @@
     "KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
+    "KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
     "KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
@@ -339,7 +339,6 @@
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
-    "https://t.me/KyivCityOfficial/23731": "2026-12-21T08:17:07Z",
     "https://t.me/KyivCityOfficial/23732": "2026-12-21T09:28:41Z",
     "https://t.me/KyivCityOfficial/23733": "2026-12-21T11:14:44Z",
     "https://t.me/KyivCityOfficial/23734": "2026-12-21T10:24:29Z",
@@ -360,6 +359,7 @@
     "https://t.me/KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "https://t.me/KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
+    "https://t.me/KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "https://t.me/KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
     "https://t.me/KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "https://t.me/KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
