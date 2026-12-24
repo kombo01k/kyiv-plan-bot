@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T05:36:46Z",
+  "last_post_at": "2026-12-24T06:44:26Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23776",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-22T18:05:21Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "22 грудня о 17:50 у Києві оголошено ракетну загрозу, заклик до укриттів.",
-      "telegram_message_id": 150,
-      "title": "Ракетна загроза в Києві: негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23776"
-    },
     {
       "id": "digest:2026-12-22:evening_2100",
       "photo_source": "source_url",
@@ -268,6 +256,18 @@
       "telegram_message_id": 169,
       "title": "Туман у Києві до ранку 24 грудня: видимість 200–500 м, I рівень небезпеки",
       "url": "https://t.me/KyivCityOfficial/23851"
+    },
+    {
+      "id": "KyivCityOfficial/23842",
+      "photo_source": "generated",
+      "published_at": "2026-12-24T06:44:26Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Через перекриття Північного мосту й Подільського переходу автобуси №21, 30-ТР, 31-ТР, 73, 101, 110, 111, 112, 114 перенаправлено через міст Метро.",
+      "telegram_message_id": 170,
+      "title": "Автобуси №21, 30-ТР, 31-ТР, 73, 101, 110, 111, 112, 114 їдуть через міст Метро",
+      "url": "https://t.me/KyivCityOfficial/23842"
     }
   ],
   "quota_stats": {
@@ -310,6 +310,7 @@
     "KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
+    "KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
     "KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
@@ -320,6 +321,7 @@
     "digest:2026-12-22:morning_0655": "2026-12-22T05:34:13Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
+    "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
     "https://epravda.com.ua/biznes/milyarder-abramovich-lobiyuvav-platformu-dlya-obhodu-sankciy-rosiyanami-zmi-828923/": "2026-12-21T11:14:52Z",
     "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
@@ -332,7 +334,6 @@
     "https://sud.ua/uk/news/sport/380933-dzhoshua-khoche-tretoho-boiu-z-usykom-shcho-mozhe-zavadyty-revanshu": "2026-12-21T17:29:15Z",
     "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam": "2026-12-23T08:43:23Z",
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
-    "https://sud.ua/uk/news/sudova-praktyka/380903-zhinka-zaplatyla-za-nomer-u-karpatakh-24-tysiachi-hrn-ale-umovy-ne-vidpovidaly-obitsianym-sud-prysudyv-ii-ponad-35-tysiach-hrn": "2026-12-21T05:44:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/ukraine/380954-v-ukraini-z-21-hrudnia-pryzupyniaiut-ispyty-z-derzhavnoi-movy-koly-vidkryiut-reiestratsiiu": "2026-12-21T16:34:14Z",
     "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
@@ -360,6 +361,7 @@
     "https://t.me/KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "https://t.me/KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
+    "https://t.me/KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
     "https://t.me/KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "https://t.me/KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "https://t.me/KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
