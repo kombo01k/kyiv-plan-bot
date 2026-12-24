@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T12:38:13Z",
+  "last_post_at": "2026-12-24T13:47:50Z",
   "published_36h": [
     {
       "id": "digest:2026-12-23:morning_0655",
@@ -316,22 +316,34 @@
       "telegram_message_id": 176,
       "title": "Уляну Стефанко переобрано головою Путильського райсуду на три роки",
       "url": "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti"
+    },
+    {
+      "id": "KyivCityOfficial/23865",
+      "photo_source": "source_url",
+      "published_at": "2026-12-24T13:47:50Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Київ передав 11-му армійському корпусу ЗСУ 4000 FPV-дронів; від початку 2026 року місто передало майже 96 000 безпілотників, цьогоріч на допомогу захисникам спрямовано 6 млрд грн.",
+      "telegram_message_id": 177,
+      "title": "Київ передав 11-му армійському корпусу ЗСУ 4000 FPV-дронів",
+      "url": "https://t.me/KyivCityOfficial/23865"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
+      "kyiv": 16,
       "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 1,
       "ua_laws": 8
     },
-    "kyiv_share": 0.625,
-    "total_36h": 24,
-    "ukraine_share": 0.375,
+    "kyiv_share": 0.64,
+    "total_36h": 25,
+    "ukraine_share": 0.36,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -362,6 +374,7 @@
     "KyivCityOfficial/23851": "2026-12-24T05:36:46Z",
     "KyivCityOfficial/23853": "2026-12-24T09:40:12Z",
     "KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
+    "KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "digest:2026-12-21:evening_2100": "2026-12-21T19:17:39Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-22:morning_0655": "2026-12-22T05:34:13Z",
@@ -370,7 +383,6 @@
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
     "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
     "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-pereboji-z-mobilnim-zv-yazkom-pislya-ataki-rf-828945/": "2026-12-21T18:07:16Z",
-    "https://sud.ua/uk/news/abroad/380909-ukraintsiam-mozhut-vidmovyty-v-zakhysti-v-ies-cherez-nevykonannia-viiskovykh-oboviazkiv-koly-vymahatymut-rezerv-": "2026-12-21T13:32:08Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
     "https://sud.ua/uk/news/publication/380976-suddia-nataliia-panchenko-znovu-pretenduie-na-posadu-chlena-vrp-v-etychnii-radi-zapytuvaly-pro-rodynne-maino-ta-sudovi-spravy-chleniv-simi": "2026-12-21T14:40:49Z",
     "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
@@ -414,6 +426,7 @@
     "https://t.me/KyivCityOfficial/23851": "2026-12-24T05:36:46Z",
     "https://t.me/KyivCityOfficial/23853": "2026-12-24T09:40:12Z",
     "https://t.me/KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
+    "https://t.me/KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "https://t.me/suspilnenews/81368": "2026-12-21T19:17:39Z",
     "https://t.me/suspilnenews/81369": "2026-12-21T19:17:39Z",
     "https://t.me/suspilnenews/81370": "2026-12-21T19:17:39Z",
