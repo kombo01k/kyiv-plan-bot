@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T14:13:39Z",
+  "last_post_at": "2026-12-25T15:06:39Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23851",
@@ -312,27 +312,38 @@
       "telegram_message_id": 192,
       "title": "Публічний звіт Кличка за 2026 рік: прямий ефір на Київ24",
       "url": "https://t.me/KyivCityOfficial/23878"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T15:06:39Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Громадянин України Ігор Литвинчук визнав провину в киданні каменя в рідкісного гавайського тюленя-монаха; загрожує до 5 років ув’язнення.",
+      "telegram_message_id": 193,
+      "title": "Українець визнав провину за кинутий камінь у тюленя на Гаваях: яке покарання загрожує",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 12,
-      "ukraine": 12
+      "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 12,
       "ua_business": 1,
-      "ua_laws": 11
+      "ua_laws": 12
     },
-    "kyiv_share": 0.5,
-    "total_36h": 24,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.48,
+    "total_36h": 25,
+    "ukraine_share": 0.52,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
     "KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
     "KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
     "KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
@@ -377,6 +388,7 @@
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
+    "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
@@ -384,7 +396,6 @@
     "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky": "2026-12-24T15:36:35Z",
     "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
-    "https://t.me/KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
     "https://t.me/KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
     "https://t.me/KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
     "https://t.me/KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
