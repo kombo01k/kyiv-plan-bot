@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T09:37:46Z",
+  "last_post_at": "2026-12-25T10:34:52Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23851",
@@ -252,22 +252,34 @@
       "telegram_message_id": 187,
       "title": "Київ: 2100 будинків без тепла, відновлення займе 5–7 діб",
       "url": "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/"
+    },
+    {
+      "id": "KyivCityOfficial/23872",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T10:34:52Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "25 грудня о 16:00 — публічний звіт Кличка за 2026 рік у прямому ефірі Київ24 та на YouTube; питання приймають до завершення ефіру через онлайн-форму або Telegram 0964450644 (жестова мова).",
+      "telegram_message_id": 188,
+      "title": "Сьогодні о 16:00 — публічний звіт Кличка за 2026 рік: як поставити питання",
+      "url": "https://t.me/KyivCityOfficial/23872"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
+      "kyiv": 10,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 9,
+      "kyiv_utility": 10,
       "ua_business": 1,
       "ua_laws": 9
     },
-    "kyiv_share": 0.4737,
-    "total_36h": 19,
-    "ukraine_share": 0.5263,
+    "kyiv_share": 0.5,
+    "total_36h": 20,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -301,6 +313,7 @@
     "KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
+    "KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
@@ -318,7 +331,6 @@
     "https://sud.ua/uk/news/sud-info/381095-vaks-vyznav-vynuvatym-kolyshnoho-holovu-oask-u-zlovzhyvanni-vplyvom-iakyi-shtraf": "2026-12-22T15:13:43Z",
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
-    "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
@@ -353,6 +365,7 @@
     "https://t.me/KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "https://t.me/KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "https://t.me/KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
+    "https://t.me/KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "https://t.me/suspilnenews/81418": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81419": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81420": "2026-12-22T19:24:08Z",
