@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T16:02:39Z",
+  "last_post_at": "2026-12-25T17:04:53Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23851",
@@ -336,27 +336,38 @@
       "telegram_message_id": 194,
       "title": "Уряд запроваджує нову методику оцінки вживаних авто: що зміниться з 2027 року",
       "url": "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku"
+    },
+    {
+      "id": "KyivCityOfficial/23896",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T17:04:53Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Майже 5 000 житлових будинків Києва пошкоджено від початку повномасштабної війни; більшість відновлено, роботи тривають, місто виплачує допомогу постраждалим.",
+      "telegram_message_id": 195,
+      "title": "Майже 5 000 будинків Києва пошкоджено: більшість відновлено, роботи тривають",
+      "url": "https://t.me/KyivCityOfficial/23896"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
+      "kyiv": 13,
       "ukraine": 14
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 12,
+      "kyiv_utility": 13,
       "ua_business": 1,
       "ua_laws": 13
     },
-    "kyiv_share": 0.4615,
-    "total_36h": 26,
-    "ukraine_share": 0.5385,
+    "kyiv_share": 0.4815,
+    "total_36h": 27,
+    "ukraine_share": 0.5185,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
     "KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
     "KyivCityOfficial/23776": "2026-12-22T18:05:21Z",
     "KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
@@ -383,6 +394,7 @@
     "KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
+    "KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
@@ -407,7 +419,6 @@
     "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku": "2026-12-25T16:02:39Z",
-    "https://t.me/KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
     "https://t.me/KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
     "https://t.me/KyivCityOfficial/23776": "2026-12-22T18:05:21Z",
     "https://t.me/KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
@@ -434,6 +445,7 @@
     "https://t.me/KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "https://t.me/KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "https://t.me/KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
+    "https://t.me/KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
     "https://t.me/suspilnenews/81418": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81419": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81420": "2026-12-22T19:24:08Z",
