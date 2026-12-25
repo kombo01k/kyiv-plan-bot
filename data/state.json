@@ -1,10 +1,6 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
-    "2026-12-17": {
-      "evening_2100": true,
-      "morning_0655": true
-    },
     "2026-12-18": {
       "evening_2100": true,
       "morning_0655": true
@@ -27,128 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-24T20:02:16Z",
+  "last_post_at": "2026-12-25T05:39:03Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam",
-      "photo_source": "source_url",
-      "published_at": "2026-12-23T08:43:23Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Указом Президента від 23.12.2026 затверджено довічні щомісячні стипендії спортсменам: чемпіонам — 4 прожиткових мінімуми, срібним призерам — 3,5, бронзовим — 3.",
-      "telegram_message_id": 156,
-      "title": "Зеленський указом затвердив нові стипендії спортсменам: до 4 прожиткових мінімумів",
-      "url": "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam"
-    },
-    {
-      "id": "KyivCityOfficial/23826",
-      "photo_source": "generated",
-      "published_at": "2026-12-23T09:39:44Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "23 грудня ракетна атака на Київ: 11 постраждалих, з них дитина, 5 госпіталізовано; тривога триває, мости перекрито, електротранспорт зупинено.",
-      "telegram_message_id": 157,
-      "title": "Ракетна атака на Київ 23 грудня: 11 постраждалих, серед них дитина",
-      "url": "https://t.me/KyivCityOfficial/23826"
-    },
-    {
-      "id": "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy",
-      "photo_source": "source_url",
-      "published_at": "2026-12-23T10:38:02Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "З 1 січня 2027 року прокуратура втрачає механізм захисту державного та комунального майна, землі й бюджетних коштів, бо Верховна Рада не виконала рішення КСУ.",
-      "telegram_message_id": 158,
-      "title": "З 1 січня 2027 року прокуратура втрачає механізм захисту держмайна: Рада не виконала рішення КСУ",
-      "url": "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy"
-    },
-    {
-      "id": "KyivCityOfficial/23834",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-23T11:30:40Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "23 грудня о 11:20 у Києві оголошено ракетну загрозу, заклик до укриттів; тривога триває після ранкової атаки.",
-      "telegram_message_id": 159,
-      "title": "Ракетна загроза в Києві: негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23834"
-    },
-    {
-      "id": "KyivCityOfficial/23839",
-      "photo_source": "source_url",
-      "published_at": "2026-12-23T12:37:29Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "23 грудня перекрито рух Подільським мостовим переходом із лівого на правий берег; автобуси перенаправлено через міст Метро.",
-      "telegram_message_id": 160,
-      "title": "Подільський мостовий перехід перекрито: автобуси їдуть через міст Метро",
-      "url": "https://t.me/KyivCityOfficial/23839"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy",
-      "photo_source": "source_url",
-      "published_at": "2026-12-23T13:47:59Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Кияни, чиї квартири постраждали від обстрілу, можуть отримати 10, 20 або 40 тис. грн; вразливі категорії — додаткові 20 тис. грн, родини без житла — щомісячну виплату на оренду.",
-      "telegram_message_id": 161,
-      "title": "Кияни, чиї квартири постраждали від обстрілу, можуть отримати 10, 20 або 40 тис. грн",
-      "url": "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy"
-    },
-    {
-      "id": "KyivCityOfficial/23844",
-      "photo_source": "generated",
-      "published_at": "2026-12-23T14:40:22Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Через повітряну тривогу 23 грудня рух «червоною» лінією метро обмежено: поїзди курсують від «Академмістечка» до «Хрещатика» та від «Арсенальної» до «Академмістечка».",
-      "telegram_message_id": 162,
-      "title": "Червона лінія метро: поїзди курсують від «Академмістечка» до «Хрещатика» та від «Арсенальної» до «Академмістечка»",
-      "url": "https://t.me/KyivCityOfficial/23844"
-    },
-    {
-      "id": "KyivCityOfficial/23845",
-      "photo_source": "generated",
-      "published_at": "2026-12-23T15:36:17Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "23 грудня в Шевченківському районі Києва БпЛА впав на 3-поверхову будівлю міжнародної організації, екстрені служби на місці.",
-      "telegram_message_id": 163,
-      "title": "Шевченківський район: БпЛА впав на 3-поверхову будівлю міжнародної організації",
-      "url": "https://t.me/KyivCityOfficial/23845"
-    },
-    {
-      "id": "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi",
-      "photo_source": "source_url",
-      "published_at": "2026-12-23T16:36:06Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "НАБУ перевіряє сотні мільйонів гривень на захист енергетики Київщини; бізнес без світла місяць чекає на реакцію влади, Калашник на порозі відставки, очікують на Корецького.",
-      "telegram_message_id": 164,
-      "title": "НАБУ з’ясовує, куди могли піти сотні мільйонів на захист енергетики Київщини: бізнес без світла чекає на реакцію влади",
-      "url": "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi"
-    },
-    {
-      "id": "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-23T17:34:17Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "Уряд виділив Херсонській області 46 млн грн із резервного фонду держбюджету на паливо для генераторів.",
-      "telegram_message_id": 165,
-      "title": "Уряд виділив Херсонщині 46 млн грн на паливо для генераторів",
-      "url": "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/"
-    },
     {
       "id": "KyivCityOfficial/23847",
       "photo_source": "generated",
@@ -352,22 +228,34 @@
       "telegram_message_id": 182,
       "title": "Миргород: жінка крала іграшки з могил загиблих військових — суд визначив покарання",
       "url": "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud"
+    },
+    {
+      "id": "KyivCityOfficial/23869",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-25T05:39:03Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Після атаки без тепла 2100 будинків у Києві (лівий берег, частина Печерського, Голосіївського, Солом’янського районів); розгортають пункти незламності, відновлення тепла — 5–7 днів, електро — 3–4 дні, у лікарнях 9 мобільних котелень.",
+      "telegram_message_id": 183,
+      "title": "Київ: 2100 будинків без тепла, розгортають пункти незламності",
+      "url": "https://t.me/KyivCityOfficial/23869"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
-      "ukraine": 13
+      "kyiv": 10,
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 13,
-      "ua_business": 1,
-      "ua_laws": 12
+      "kyiv_utility": 9,
+      "ua_business": 0,
+      "ua_laws": 8
     },
-    "kyiv_share": 0.5185,
-    "total_36h": 27,
-    "ukraine_share": 0.4815,
+    "kyiv_share": 0.5556,
+    "total_36h": 18,
+    "ukraine_share": 0.4444,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -400,8 +288,8 @@
     "KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
+    "KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
-    "digest:2026-12-22:morning_0655": "2026-12-22T05:34:13Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
@@ -417,7 +305,6 @@
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381020-cholovik-vziav-dva-mikrokredyty-na-6-tysiach-hrn-u-2021-rotsi-a-koly-stav-viiskovym-kolektory-vymahaly-ponad-40-tysiach-vtrutyvsia-sud": "2026-12-22T07:55:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
-    "https://sud.ua/uk/news/ukraine/380995-iak-vidnovyty-posvidchennia-ubd-u-razi-vtraty-kudy-zvertatysia-ta-iaki-dokumenty-potribni": "2026-12-21T20:02:48Z",
     "https://sud.ua/uk/news/ukraine/381025-serhiia-melnychenka-obrano-zastupnykom-holovy-sobornoho-raisudu-mista-dnipra": "2026-12-22T09:38:58Z",
     "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
@@ -452,15 +339,7 @@
     "https://t.me/KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "https://t.me/KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "https://t.me/KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
-    "https://t.me/suspilnenews/81386": "2026-12-22T05:34:13Z",
-    "https://t.me/suspilnenews/81387": "2026-12-22T05:34:13Z",
-    "https://t.me/suspilnenews/81388": "2026-12-22T05:34:13Z",
-    "https://t.me/suspilnenews/81389": "2026-12-22T05:34:13Z",
-    "https://t.me/suspilnenews/81390": "2026-12-22T05:34:13Z",
-    "https://t.me/suspilnenews/81391": "2026-12-22T05:34:13Z",
-    "https://t.me/suspilnenews/81392": "2026-12-22T05:34:13Z",
-    "https://t.me/suspilnenews/81393": "2026-12-22T05:34:13Z",
-    "https://t.me/suspilnenews/81394": "2026-12-22T05:34:13Z",
+    "https://t.me/KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "https://t.me/suspilnenews/81418": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81419": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81420": "2026-12-22T19:24:08Z",
@@ -500,15 +379,6 @@
     "https://t.me/suspilnenews/81514": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81515": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81516": "2026-12-23T19:37:57Z",
-    "suspilnenews/81386": "2026-12-22T05:34:13Z",
-    "suspilnenews/81387": "2026-12-22T05:34:13Z",
-    "suspilnenews/81388": "2026-12-22T05:34:13Z",
-    "suspilnenews/81389": "2026-12-22T05:34:13Z",
-    "suspilnenews/81390": "2026-12-22T05:34:13Z",
-    "suspilnenews/81391": "2026-12-22T05:34:13Z",
-    "suspilnenews/81392": "2026-12-22T05:34:13Z",
-    "suspilnenews/81393": "2026-12-22T05:34:13Z",
-    "suspilnenews/81394": "2026-12-22T05:34:13Z",
     "suspilnenews/81418": "2026-12-22T19:24:08Z",
     "suspilnenews/81419": "2026-12-22T19:24:08Z",
     "suspilnenews/81420": "2026-12-22T19:24:08Z",
