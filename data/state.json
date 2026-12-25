@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T17:04:53Z",
+  "last_post_at": "2026-12-25T17:58:04Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23851",
-      "photo_source": "generated",
-      "published_at": "2026-12-24T05:36:46Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "23–24 грудня в Києві туман із видимістю 200–500 м, I рівень небезпеки; рекомендації водіям і пішоходам.",
-      "telegram_message_id": 169,
-      "title": "Туман у Києві до ранку 24 грудня: видимість 200–500 м, I рівень небезпеки",
-      "url": "https://t.me/KyivCityOfficial/23851"
-    },
     {
       "id": "KyivCityOfficial/23842",
       "photo_source": "generated",
@@ -348,6 +336,18 @@
       "telegram_message_id": 195,
       "title": "Майже 5 000 будинків Києва пошкоджено: більшість відновлено, роботи тривають",
       "url": "https://t.me/KyivCityOfficial/23896"
+    },
+    {
+      "id": "KyivCityOfficial/23903",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T17:58:04Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "25 грудня в Києві відбулася традиційна Різдвяна хода із зірками, на Софійській площі співали «Нова радість стала».",
+      "telegram_message_id": 196,
+      "title": "Різдвяна хода із зірками пройшла центральними вулицями Києва",
+      "url": "https://t.me/KyivCityOfficial/23903"
     }
   ],
   "quota_stats": {
@@ -368,7 +368,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
     "KyivCityOfficial/23776": "2026-12-22T18:05:21Z",
     "KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
     "KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
@@ -395,6 +394,7 @@
     "KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
     "KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
+    "KyivCityOfficial/23903": "2026-12-25T17:58:04Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
@@ -419,7 +419,6 @@
     "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku": "2026-12-25T16:02:39Z",
-    "https://t.me/KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
     "https://t.me/KyivCityOfficial/23776": "2026-12-22T18:05:21Z",
     "https://t.me/KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
     "https://t.me/KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
@@ -446,6 +445,7 @@
     "https://t.me/KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "https://t.me/KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
     "https://t.me/KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
+    "https://t.me/KyivCityOfficial/23903": "2026-12-25T17:58:04Z",
     "https://t.me/suspilnenews/81418": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81419": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81420": "2026-12-22T19:24:08Z",
