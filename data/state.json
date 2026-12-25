@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-18": {
       "evening_2100": true,
@@ -23,32 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T18:36:10Z",
+  "last_post_at": "2026-12-25T20:26:48Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23842",
-      "photo_source": "generated",
-      "published_at": "2026-12-24T06:44:26Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Через перекриття Північного мосту й Подільського переходу автобуси №21, 30-ТР, 31-ТР, 73, 101, 110, 111, 112, 114 перенаправлено через міст Метро.",
-      "telegram_message_id": 170,
-      "title": "Автобуси №21, 30-ТР, 31-ТР, 73, 101, 110, 111, 112, 114 їдуть через міст Метро",
-      "url": "https://t.me/KyivCityOfficial/23842"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty",
-      "photo_source": "source_url",
-      "published_at": "2026-12-24T07:55:36Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Одержувачі субсидій зобов’язані протягом 30 календарних днів повідомляти ПФУ про обставини, що впливають на призначення або розмір допомоги; інакше субсидію можуть втратити під час опалювального сезону.",
-      "telegram_message_id": 171,
-      "title": "Субсидія під час опалювального сезону: про зміни треба повідомити ПФУ за 30 днів",
-      "url": "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty"
-    },
     {
       "id": "KyivCityOfficial/23841",
       "photo_source": "generated",
@@ -360,27 +336,38 @@
       "telegram_message_id": 197,
       "title": "У Києві всі укриття зібрали на одній мапі: як знайти найближче під час тривоги",
       "url": "https://sud.ua/uk/news/ukraine/381412-u-kyievi-vsi-ukryttia-zibraly-na-odnii-mapi-iak-znaity-naiblyzhche-pid-chas-tryvohy"
+    },
+    {
+      "id": "KyivCityOfficial/23902",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-25T20:26:48Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "26–27 грудня низка автобусів Києва курсуватиме зі змінами руху; актуальні схеми — у Telegram-каналі «Зміни руху | Київпастранс».",
+      "telegram_message_id": 198,
+      "title": "Цими вихідними автобуси Києва змінять маршрути: де дивитися оновлення",
+      "url": "https://t.me/KyivCityOfficial/23902"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 13,
-      "ukraine": 15
+      "ukraine": 14
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 13,
       "ua_business": 1,
-      "ua_laws": 14
+      "ua_laws": 13
     },
-    "kyiv_share": 0.4643,
-    "total_36h": 28,
-    "ukraine_share": 0.5357,
+    "kyiv_share": 0.4815,
+    "total_36h": 27,
+    "ukraine_share": 0.5185,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
     "KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
     "KyivCityOfficial/23822": "2026-12-23T07:55:24Z",
     "KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
@@ -405,9 +392,9 @@
     "KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
     "KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
+    "KyivCityOfficial/23902": "2026-12-25T20:26:48Z",
     "KyivCityOfficial/23903": "2026-12-25T17:58:04Z",
     "KyivCityOfficial/23913": "2026-12-25T18:36:04Z",
-    "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
@@ -432,7 +419,6 @@
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku": "2026-12-25T16:02:39Z",
     "https://sud.ua/uk/news/ukraine/381412-u-kyievi-vsi-ukryttia-zibraly-na-odnii-mapi-iak-znaity-naiblyzhche-pid-chas-tryvohy": "2026-12-25T18:36:10Z",
-    "https://t.me/KyivCityOfficial/23781": "2026-12-22T20:11:41Z",
     "https://t.me/KyivCityOfficial/23812": "2026-12-23T06:42:32Z",
     "https://t.me/KyivCityOfficial/23822": "2026-12-23T07:55:24Z",
     "https://t.me/KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
@@ -457,18 +443,9 @@
     "https://t.me/KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "https://t.me/KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
     "https://t.me/KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
+    "https://t.me/KyivCityOfficial/23902": "2026-12-25T20:26:48Z",
     "https://t.me/KyivCityOfficial/23903": "2026-12-25T17:58:04Z",
     "https://t.me/KyivCityOfficial/23913": "2026-12-25T18:36:04Z",
-    "https://t.me/suspilnenews/81418": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81419": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81420": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81421": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81422": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81433": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81434": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81435": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81436": "2026-12-22T19:24:08Z",
-    "https://t.me/suspilnenews/81437": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81451": "2026-12-23T05:35:15Z",
     "https://t.me/suspilnenews/81452": "2026-12-23T05:35:15Z",
     "https://t.me/suspilnenews/81453": "2026-12-23T05:35:15Z",
@@ -498,16 +475,6 @@
     "https://t.me/suspilnenews/81514": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81515": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81516": "2026-12-23T19:37:57Z",
-    "suspilnenews/81418": "2026-12-22T19:24:08Z",
-    "suspilnenews/81419": "2026-12-22T19:24:08Z",
-    "suspilnenews/81420": "2026-12-22T19:24:08Z",
-    "suspilnenews/81421": "2026-12-22T19:24:08Z",
-    "suspilnenews/81422": "2026-12-22T19:24:08Z",
-    "suspilnenews/81433": "2026-12-22T19:24:08Z",
-    "suspilnenews/81434": "2026-12-22T19:24:08Z",
-    "suspilnenews/81435": "2026-12-22T19:24:08Z",
-    "suspilnenews/81436": "2026-12-22T19:24:08Z",
-    "suspilnenews/81437": "2026-12-22T19:24:08Z",
     "suspilnenews/81451": "2026-12-23T05:35:15Z",
     "suspilnenews/81452": "2026-12-23T05:35:15Z",
     "suspilnenews/81453": "2026-12-23T05:35:15Z",
