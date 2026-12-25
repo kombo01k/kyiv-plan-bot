@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T08:44:11Z",
+  "last_post_at": "2026-12-25T09:37:46Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23851",
@@ -240,22 +240,34 @@
       "telegram_message_id": 186,
       "title": "Туман у Києві до ранку 26 грудня: видимість 200–500 м, I рівень небезпеки",
       "url": "https://t.me/KyivCityOfficial/23871"
+    },
+    {
+      "id": "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T09:37:46Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "У Києві після атаки без тепла 2100 будинків, відновлення теплопостачання займе 5–7 діб, електро — 3–4 доби.",
+      "telegram_message_id": 187,
+      "title": "Київ: 2100 будинків без тепла, відновлення займе 5–7 діб",
+      "url": "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 9,
-      "ukraine": 9
+      "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 9,
-      "ua_business": 0,
+      "ua_business": 1,
       "ua_laws": 9
     },
-    "kyiv_share": 0.5,
-    "total_36h": 18,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.4737,
+    "total_36h": 19,
+    "ukraine_share": 0.5263,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -294,6 +306,7 @@
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
     "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
+    "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
     "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
