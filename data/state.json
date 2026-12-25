@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T11:29:23Z",
+  "last_post_at": "2026-12-25T12:04:16Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23851",
@@ -276,27 +276,38 @@
       "telegram_message_id": 189,
       "title": "ШІ в роботі адвоката: як формулювати запити й захищати дані клієнтів",
       "url": "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh"
+    },
+    {
+      "id": "KyivCityOfficial/23873",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T12:04:16Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "КиївЗоо відкрив різдвяну козячу експозицію; показові годування 26–27 грудня о 13:00, вхід до 15:00, перебування до 16:30.",
+      "telegram_message_id": 190,
+      "title": "КиївЗоо: різдвяна козяча експозиція та показові годування 26–27 грудня",
+      "url": "https://t.me/KyivCityOfficial/23873"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 10,
+      "kyiv": 11,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 10,
+      "kyiv_utility": 11,
       "ua_business": 1,
       "ua_laws": 10
     },
-    "kyiv_share": 0.4762,
-    "total_36h": 21,
-    "ukraine_share": 0.5238,
+    "kyiv_share": 0.5,
+    "total_36h": 22,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23741": "2026-12-22T11:30:25Z",
     "KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
     "KyivCityOfficial/23754": "2026-12-22T13:30:28Z",
     "KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
@@ -325,6 +336,7 @@
     "KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
+    "KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
@@ -348,7 +360,6 @@
     "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
     "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky": "2026-12-24T15:36:35Z",
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
-    "https://t.me/KyivCityOfficial/23741": "2026-12-22T11:30:25Z",
     "https://t.me/KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
     "https://t.me/KyivCityOfficial/23754": "2026-12-22T13:30:28Z",
     "https://t.me/KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
@@ -377,6 +388,7 @@
     "https://t.me/KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "https://t.me/KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "https://t.me/KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
+    "https://t.me/KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "https://t.me/suspilnenews/81418": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81419": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81420": "2026-12-22T19:24:08Z",
