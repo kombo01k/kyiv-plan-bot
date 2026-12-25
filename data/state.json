@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T12:04:16Z",
+  "last_post_at": "2026-12-25T13:23:16Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23851",
@@ -288,22 +288,34 @@
       "telegram_message_id": 190,
       "title": "КиївЗоо: різдвяна козяча експозиція та показові годування 26–27 грудня",
       "url": "https://t.me/KyivCityOfficial/23873"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T13:23:16Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 1 січня 2027 року зростає вартість бланків нотаріальних документів; приватні нотаріуси можуть придбати їх за старою ціною до кінця 2026 року за двох умов.",
+      "telegram_message_id": 191,
+      "title": "З 1 січня дорожчають бланки нотаріальних документів: встигнути за старою ціною можна до кінця року",
+      "url": "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 11,
-      "ukraine": 11
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 11,
       "ua_business": 1,
-      "ua_laws": 10
+      "ua_laws": 11
     },
-    "kyiv_share": 0.5,
-    "total_36h": 22,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.4783,
+    "total_36h": 23,
+    "ukraine_share": 0.5217,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -345,7 +357,6 @@
     "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
-    "https://sud.ua/uk/news/publication/381043-z-5-sichnia-vnutrishni-vantazhni-pereviznyky-mozhut-vtratyty-status-krytychno-vazhlyvykh-kabmin-zminyv-pravyla-broniuvannia": "2026-12-22T12:12:00Z",
     "https://sud.ua/uk/news/publication/381154-verkhovna-rada-ne-vykonala-rishennia-konstytutsiinoho-sudu-khto-z-1-sichnia-zakhyshchatyme-interesy-derzhavy": "2026-12-23T10:38:02Z",
     "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi": "2026-12-23T16:36:06Z",
     "https://sud.ua/uk/news/publication/381235-khroniky-vrp-skarzhnyku-ne-nadaly-vsikh-materialiv-spravy-suddi-verkhovnoho-sudu-a-mobilizovanoho-suddiu-podaly-na-zvilnennia": "2026-12-24T10:41:46Z",
@@ -359,6 +370,7 @@
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
     "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
     "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky": "2026-12-24T15:36:35Z",
+    "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://t.me/KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
     "https://t.me/KyivCityOfficial/23754": "2026-12-22T13:30:28Z",
