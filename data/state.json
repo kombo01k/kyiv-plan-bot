@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T13:23:16Z",
+  "last_post_at": "2026-12-25T14:13:39Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23851",
@@ -300,28 +300,39 @@
       "telegram_message_id": 191,
       "title": "З 1 січня дорожчають бланки нотаріальних документів: встигнути за старою ціною можна до кінця року",
       "url": "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut"
+    },
+    {
+      "id": "KyivCityOfficial/23878",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T14:13:39Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "25 грудня о 16:00 — публічний звіт Кличка за 2026 рік у прямому ефірі Київ24 та на YouTube; питання приймають до завершення ефіру через онлайн-форму або Telegram 0964450644 (жестова мова).",
+      "telegram_message_id": 192,
+      "title": "Публічний звіт Кличка за 2026 рік: прямий ефір на Київ24",
+      "url": "https://t.me/KyivCityOfficial/23878"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
+      "kyiv": 12,
       "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 11,
+      "kyiv_utility": 12,
       "ua_business": 1,
       "ua_laws": 11
     },
-    "kyiv_share": 0.4783,
-    "total_36h": 23,
-    "ukraine_share": 0.5217,
+    "kyiv_share": 0.5,
+    "total_36h": 24,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
-    "KyivCityOfficial/23754": "2026-12-22T13:30:28Z",
     "KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
     "KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
     "KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
@@ -349,6 +360,7 @@
     "KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
+    "KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
@@ -373,7 +385,6 @@
     "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://t.me/KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
-    "https://t.me/KyivCityOfficial/23754": "2026-12-22T13:30:28Z",
     "https://t.me/KyivCityOfficial/23756": "2026-12-22T15:13:35Z",
     "https://t.me/KyivCityOfficial/23765": "2026-12-22T16:15:42Z",
     "https://t.me/KyivCityOfficial/23773": "2026-12-22T17:14:51Z",
@@ -401,6 +412,7 @@
     "https://t.me/KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "https://t.me/KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "https://t.me/KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
+    "https://t.me/KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
     "https://t.me/suspilnenews/81418": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81419": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81420": "2026-12-22T19:24:08Z",
