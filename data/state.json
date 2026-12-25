@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-25T07:56:29Z",
+  "last_post_at": "2026-12-25T08:44:11Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23850",
-      "photo_source": "generated",
-      "published_at": "2026-12-23T20:26:51Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "23 грудня в Києві внаслідок атак загинули 6 людей, постраждали 30 (2 дитини), 8 у стаціонарах.",
-      "telegram_message_id": 168,
-      "title": "Атака на Київ 23 грудня: 6 загиблих, 30 постраждалих, серед них двоє дітей",
-      "url": "https://t.me/KyivCityOfficial/23850"
-    },
     {
       "id": "KyivCityOfficial/23851",
       "photo_source": "generated",
@@ -240,6 +228,18 @@
       "telegram_message_id": 185,
       "title": "Укрпошта випустила різдвяну марку «Благословенне Різдво» тиражем 400 тисяч",
       "url": "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie"
+    },
+    {
+      "id": "KyivCityOfficial/23871",
+      "photo_source": "source_url",
+      "published_at": "2026-12-25T08:44:11Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Туман у Києві до кінця 25 грудня та вночі-вранці 26 грудня: видимість 200–500 м, I рівень небезпеки, рекомендації водіям і пішоходам.",
+      "telegram_message_id": 186,
+      "title": "Туман у Києві до ранку 26 грудня: видимість 200–500 м, I рівень небезпеки",
+      "url": "https://t.me/KyivCityOfficial/23871"
     }
   ],
   "quota_stats": {
@@ -260,7 +260,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
     "KyivCityOfficial/23740": "2026-12-22T10:37:12Z",
     "KyivCityOfficial/23741": "2026-12-22T11:30:25Z",
     "KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
@@ -289,6 +288,7 @@
     "KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
+    "KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "digest:2026-12-22:evening_2100": "2026-12-22T19:24:08Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-23:morning_0655": "2026-12-23T05:35:15Z",
@@ -311,7 +311,6 @@
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
     "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
     "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky": "2026-12-24T15:36:35Z",
-    "https://t.me/KyivCityOfficial/23738": "2026-12-22T08:43:36Z",
     "https://t.me/KyivCityOfficial/23740": "2026-12-22T10:37:12Z",
     "https://t.me/KyivCityOfficial/23741": "2026-12-22T11:30:25Z",
     "https://t.me/KyivCityOfficial/23753": "2026-12-22T14:23:18Z",
@@ -340,6 +339,7 @@
     "https://t.me/KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "https://t.me/KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "https://t.me/KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
+    "https://t.me/KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "https://t.me/suspilnenews/81418": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81419": "2026-12-22T19:24:08Z",
     "https://t.me/suspilnenews/81420": "2026-12-22T19:24:08Z",
