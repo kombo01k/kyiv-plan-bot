@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T17:55:01Z",
+  "last_post_at": "2026-12-26T18:25:03Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23852",
@@ -444,22 +444,34 @@
       "telegram_message_id": 218,
       "title": "Солом’янський район: уламки впали на нежитлову будівлю, сталася пожежа",
       "url": "https://t.me/KyivCityOfficial/23943"
+    },
+    {
+      "id": "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-26T18:25:03Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "Удари 26 грудня знеструмили частину Києва, Волинської, Житомирської та Запорізької областей; ремонти тривають, повторні удари подовжують відновлення.",
+      "telegram_message_id": 219,
+      "title": "Удари 26 грудня: без світла частина Києва та трьох областей",
+      "url": "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 22,
-      "ukraine": 13
+      "ukraine": 14
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 21,
-      "ua_business": 4,
+      "ua_business": 5,
       "ua_laws": 9
     },
-    "kyiv_share": 0.6286,
-    "total_36h": 35,
-    "ukraine_share": 0.3714,
+    "kyiv_share": 0.6111,
+    "total_36h": 36,
+    "ukraine_share": 0.3889,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -501,10 +513,15 @@
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
+    "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
+    "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/": "2026-12-26T18:25:03Z",
     "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/": "2026-12-26T13:35:48Z",
     "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/": "2026-12-26T15:24:33Z",
+    "https://epravda.com.ua/finances/viyskovim-zatrimuvali-doplati-do-11-misyaciv-829115/": "2026-12-26T18:24:49Z",
+    "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/": "2026-12-26T18:24:25Z",
     "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/": "2026-12-26T16:59:21Z",
     "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
+    "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
     "https://sud.ua/uk/news/publication/381235-khroniky-vrp-skarzhnyku-ne-nadaly-vsikh-materialiv-spravy-suddi-verkhovnoho-sudu-a-mobilizovanoho-suddiu-podaly-na-zvilnennia": "2026-12-24T10:41:46Z",
