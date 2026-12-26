@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T15:56:53Z",
+  "last_post_at": "2026-12-26T16:25:36Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -408,22 +408,34 @@
       "telegram_message_id": 214,
       "title": "Атака на Київ: 14 постраждалих, 11 госпіталізовані, семеро — у тяжкому стані",
       "url": "https://t.me/KyivCityOfficial/23928"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud",
+      "photo_source": "source_url",
+      "published_at": "2026-12-26T16:25:36Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд відмовив працівнику меткомбінату у скасуванні мобілізації: бронювання анулювали за заявою роботодавця за 3 дні до призову.",
+      "telegram_message_id": 215,
+      "title": "Суд відмовив у звільненні з військової служби: бронювання анулювали за 3 дні до мобілізації",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 21,
-      "ukraine": 11
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 20,
       "ua_business": 3,
-      "ua_laws": 8
+      "ua_laws": 9
     },
-    "kyiv_share": 0.6562,
-    "total_36h": 32,
-    "ukraine_share": 0.3438,
+    "kyiv_share": 0.6364,
+    "total_36h": 33,
+    "ukraine_share": 0.3636,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -475,6 +487,7 @@
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
+    "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
     "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
