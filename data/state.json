@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T17:26:11Z",
+  "last_post_at": "2026-12-26T17:55:01Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23869",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-25T05:39:03Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Після атаки без тепла 2100 будинків у Києві (лівий берег, частина Печерського, Голосіївського, Солом’янського районів); розгортають пункти незламності, відновлення тепла — 5–7 днів, електро — 3–4 дні, у лікарнях 9 мобільних котелень.",
-      "telegram_message_id": 183,
-      "title": "Київ: 2100 будинків без тепла, розгортають пункти незламності",
-      "url": "https://t.me/KyivCityOfficial/23869"
-    },
     {
       "id": "KyivCityOfficial/23852",
       "photo_source": "generated",
@@ -444,6 +432,18 @@
       "telegram_message_id": 217,
       "title": "Київ: дронова небезпека — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23941"
+    },
+    {
+      "id": "KyivCityOfficial/23943",
+      "photo_source": "generated",
+      "published_at": "2026-12-26T17:55:01Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "26 грудня в Солом’янському районі Києва уламки впали на нежитлову будівлю, виникло загоряння, екстрені служби на місці.",
+      "telegram_message_id": 218,
+      "title": "Солом’янський район: уламки впали на нежитлову будівлю, сталася пожежа",
+      "url": "https://t.me/KyivCityOfficial/23943"
     }
   ],
   "quota_stats": {
@@ -497,11 +497,11 @@
     "KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
+    "KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
     "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/": "2026-12-26T13:35:48Z",
-    "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
     "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/": "2026-12-26T15:24:33Z",
     "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/": "2026-12-26T16:59:21Z",
     "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
@@ -556,6 +556,7 @@
     "https://t.me/KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "https://t.me/KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "https://t.me/KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
+    "https://t.me/KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "https://t.me/suspilnenews/81496": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81497": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81498": "2026-12-23T19:37:57Z",
