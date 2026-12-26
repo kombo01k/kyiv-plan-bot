@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T14:21:47Z",
+  "last_post_at": "2026-12-26T14:57:26Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -372,29 +372,40 @@
       "telegram_message_id": 211,
       "title": "Уламки БпЛА впали в Солом’янському та Дніпровському районах Києва, ще один — у воду біля Південного мосту",
       "url": "https://t.me/KyivCityOfficial/23935"
+    },
+    {
+      "id": "KyivCityOfficial/23930",
+      "photo_source": "source_url",
+      "published_at": "2026-12-26T14:57:26Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "26 грудня після нічної атаки в Києві відновлюють водопостачання та енергопостачання; вода зникла о 02:34 на лівому березі та частині правого, 9 автобусів змінили маршрути через перекриття просп. Воскресенського.",
+      "telegram_message_id": 212,
+      "title": "Київ відновлює воду й енергопостачання після ракетної атаки: комунальники працюють на об’єктах",
+      "url": "https://t.me/KyivCityOfficial/23930"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
+      "kyiv": 20,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 18,
+      "kyiv_utility": 19,
       "ua_business": 2,
       "ua_laws": 8
     },
-    "kyiv_share": 0.6552,
-    "total_36h": 29,
-    "ukraine_share": 0.3448,
+    "kyiv_share": 0.6667,
+    "total_36h": 30,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
-    "KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
     "KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
@@ -418,6 +429,7 @@
     "KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
+    "KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
     "KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
     "KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
@@ -450,7 +462,6 @@
     "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu": "2026-12-26T11:00:24Z",
     "https://t.me/KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "https://t.me/KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
-    "https://t.me/KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
     "https://t.me/KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "https://t.me/KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
     "https://t.me/KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
@@ -474,6 +485,7 @@
     "https://t.me/KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "https://t.me/KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
+    "https://t.me/KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
     "https://t.me/KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
     "https://t.me/KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "https://t.me/KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
