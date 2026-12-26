@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T13:35:48Z",
+  "last_post_at": "2026-12-26T14:21:47Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -360,22 +360,34 @@
       "telegram_message_id": 210,
       "title": "Суд зобов’язав «Укренерго» сплатити «Укргідроенерго» понад 6,12 млрд грн",
       "url": "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/"
+    },
+    {
+      "id": "KyivCityOfficial/23935",
+      "photo_source": "generated",
+      "published_at": "2026-12-26T14:21:47Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "26 грудня уламки БпЛА впали в Солом’янському та Дніпровському районах Києва, а також у воду біля Південного мосту; попередньо без постраждалих.",
+      "telegram_message_id": 211,
+      "title": "Уламки БпЛА впали в Солом’янському та Дніпровському районах Києва, ще один — у воду біля Південного мосту",
+      "url": "https://t.me/KyivCityOfficial/23935"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 18,
+      "kyiv": 19,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 17,
+      "kyiv_utility": 18,
       "ua_business": 2,
       "ua_laws": 8
     },
-    "kyiv_share": 0.6429,
-    "total_36h": 28,
-    "ukraine_share": 0.3571,
+    "kyiv_share": 0.6552,
+    "total_36h": 29,
+    "ukraine_share": 0.3448,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -409,6 +421,7 @@
     "KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
     "KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
+    "KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
     "KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
@@ -425,7 +438,6 @@
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
-    "https://sud.ua/uk/news/ukraine/381152-kvartyra-postrazhdala-vid-obstrilu-kyiany-mozhut-otrymaty-10-20-abo-40-tysiach-hryven-dopomohy": "2026-12-23T13:47:59Z",
     "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
     "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
@@ -465,6 +477,7 @@
     "https://t.me/KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
     "https://t.me/KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "https://t.me/KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
+    "https://t.me/KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
     "https://t.me/KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "https://t.me/KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "https://t.me/suspilnenews/81496": "2026-12-23T19:37:57Z",
