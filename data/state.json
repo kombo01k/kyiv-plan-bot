@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T12:36:30Z",
+  "last_post_at": "2026-12-26T13:35:48Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -348,27 +348,38 @@
       "telegram_message_id": 209,
       "title": "Солом’янський район: уламки БпЛА впали біля 9-поверхівки, попередньо поранено жінку",
       "url": "https://t.me/KyivCityOfficial/23937"
+    },
+    {
+      "id": "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-26T13:35:48Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "Господарський суд Києва зобов’язав «Укренерго» сплатити «Укргідроенерго» понад 6,12 млрд грн за балансуючу електроенергію (лютий–червень 2026), виконання відстрочено, триває апеляція.",
+      "telegram_message_id": 210,
+      "title": "Суд зобов’язав «Укренерго» сплатити «Укргідроенерго» понад 6,12 млрд грн",
+      "url": "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 18,
-      "ukraine": 9
+      "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 17,
-      "ua_business": 1,
+      "ua_business": 2,
       "ua_laws": 8
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 27,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6429,
+    "total_36h": 28,
+    "ukraine_share": 0.3571,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
     "KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
@@ -403,6 +414,7 @@
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
+    "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/": "2026-12-26T13:35:48Z",
     "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
     "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
@@ -424,7 +436,6 @@
     "https://sud.ua/uk/news/ukraine/381412-u-kyievi-vsi-ukryttia-zibraly-na-odnii-mapi-iak-znaity-naiblyzhche-pid-chas-tryvohy": "2026-12-25T18:36:10Z",
     "https://sud.ua/uk/news/ukraine/381419-reiestratsiia-nerukhomosti-oformlenoi-do-2013-roku-miniust-poiasnyv-koly-zapyt-do-bti-ne-potriben": "2026-12-26T10:29:29Z",
     "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu": "2026-12-26T11:00:24Z",
-    "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "https://t.me/KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "https://t.me/KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
     "https://t.me/KyivCityOfficial/23844": "2026-12-23T14:40:22Z",
