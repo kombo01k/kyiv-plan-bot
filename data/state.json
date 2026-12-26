@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T16:59:21Z",
+  "last_post_at": "2026-12-26T17:26:11Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -432,22 +432,34 @@
       "telegram_message_id": 216,
       "title": "РФ атакувала три підстанції «Укрзалізниці» та мости: рух збережено, рейси затримуються",
       "url": "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/"
+    },
+    {
+      "id": "KyivCityOfficial/23941",
+      "photo_source": "generated",
+      "published_at": "2026-12-26T17:26:11Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "26 грудня о 17:18 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
+      "telegram_message_id": 217,
+      "title": "Київ: дронова небезпека — негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23941"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 21,
+      "kyiv": 22,
       "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 20,
+      "kyiv_utility": 21,
       "ua_business": 4,
       "ua_laws": 9
     },
-    "kyiv_share": 0.6176,
-    "total_36h": 34,
-    "ukraine_share": 0.3824,
+    "kyiv_share": 0.6286,
+    "total_36h": 35,
+    "ukraine_share": 0.3714,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -484,6 +496,7 @@
     "KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
     "KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
+    "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
@@ -542,6 +555,7 @@
     "https://t.me/KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
     "https://t.me/KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "https://t.me/KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
+    "https://t.me/KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "https://t.me/suspilnenews/81496": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81497": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81498": "2026-12-23T19:37:57Z",
