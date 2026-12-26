@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T08:13:50Z",
+  "last_post_at": "2026-12-26T09:04:56Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -264,22 +264,34 @@
       "telegram_message_id": 202,
       "title": "Просп. Воскресенський перекрито: 9 автобусів змінили маршрути через нічну атаку",
       "url": "https://t.me/KyivCityOfficial/23924"
+    },
+    {
+      "id": "KyivCityOfficial/23929",
+      "photo_source": "source_url",
+      "published_at": "2026-12-26T09:04:56Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Київ оперативно оновлює інформацію про наслідки атаки 26 грудня на kyivcity.gov.ua: пошкодження, постраждалі, робота служб.",
+      "telegram_message_id": 203,
+      "title": "Наслідки атаки 26 грудня: Київ оновлює дані на kyivcity.gov.ua",
+      "url": "https://t.me/KyivCityOfficial/23929"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 13,
+      "kyiv": 14,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 12,
+      "kyiv_utility": 13,
       "ua_business": 1,
       "ua_laws": 6
     },
-    "kyiv_share": 0.65,
-    "total_36h": 20,
-    "ukraine_share": 0.35,
+    "kyiv_share": 0.6667,
+    "total_36h": 21,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -312,6 +324,7 @@
     "KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
     "KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
+    "KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
@@ -323,7 +336,6 @@
     "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi": "2026-12-23T16:36:06Z",
     "https://sud.ua/uk/news/publication/381235-khroniky-vrp-skarzhnyku-ne-nadaly-vsikh-materialiv-spravy-suddi-verkhovnoho-sudu-a-mobilizovanoho-suddiu-podaly-na-zvilnennia": "2026-12-24T10:41:46Z",
     "https://sud.ua/uk/news/publication/381285-kabmin-posyliuie-pravyla-broniuvannia-a-uchasnyky-skhem-fiktyvnoho-pratsevlashtuvannia-otrymuiut-ispytovi-stroky-sudovyi-daidzhest": "2026-12-24T18:08:06Z",
-    "https://sud.ua/uk/news/sport/381136-do-chotyrokh-prozhytkovykh-minimumiv-dovichno-volodymyr-zelenskyi-ukazom-zatverdyv-novi-stypendii-sportsmenam": "2026-12-23T08:43:23Z",
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
@@ -364,6 +376,7 @@
     "https://t.me/KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
     "https://t.me/KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
+    "https://t.me/KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
     "https://t.me/suspilnenews/81496": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81497": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81498": "2026-12-23T19:37:57Z",
