@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T10:00:04Z",
+  "last_post_at": "2026-12-26T10:29:29Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -288,22 +288,34 @@
       "telegram_message_id": 204,
       "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23931"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381419-reiestratsiia-nerukhomosti-oformlenoi-do-2013-roku-miniust-poiasnyv-koly-zapyt-do-bti-ne-potriben",
+      "photo_source": "source_url",
+      "published_at": "2026-12-26T10:29:29Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Мін’юст роз’яснив: набуття права власності на нерухомість до 1 січня 2013 року саме по собі не є підставою для запиту до БТІ.",
+      "telegram_message_id": 205,
+      "title": "Мін’юст: набуття права власності на нерухомість до 2013 року не є підставою для запиту до БТІ",
+      "url": "https://sud.ua/uk/news/ukraine/381419-reiestratsiia-nerukhomosti-oformlenoi-do-2013-roku-miniust-poiasnyv-koly-zapyt-do-bti-ne-potriben"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 7
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 14,
       "ua_business": 1,
-      "ua_laws": 6
+      "ua_laws": 7
     },
-    "kyiv_share": 0.6818,
-    "total_36h": 22,
-    "ukraine_share": 0.3182,
+    "kyiv_share": 0.6522,
+    "total_36h": 23,
+    "ukraine_share": 0.3478,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -360,6 +372,7 @@
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku": "2026-12-25T16:02:39Z",
     "https://sud.ua/uk/news/ukraine/381412-u-kyievi-vsi-ukryttia-zibraly-na-odnii-mapi-iak-znaity-naiblyzhche-pid-chas-tryvohy": "2026-12-25T18:36:10Z",
+    "https://sud.ua/uk/news/ukraine/381419-reiestratsiia-nerukhomosti-oformlenoi-do-2013-roku-miniust-poiasnyv-koly-zapyt-do-bti-ne-potriben": "2026-12-26T10:29:29Z",
     "https://t.me/KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "https://t.me/KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
