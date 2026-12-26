@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T07:29:31Z",
+  "last_post_at": "2026-12-26T08:13:50Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud",
-      "photo_source": "source_url",
-      "published_at": "2026-12-24T20:02:16Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд у Миргороді визнав жінку винною у крадіжці іграшок і статуеток із могил загиблих військових; потерпілі — родичі загиблих.",
-      "telegram_message_id": 182,
-      "title": "Миргород: жінка крала іграшки з могил загиблих військових — суд визначив покарання",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud"
-    },
     {
       "id": "KyivCityOfficial/23869",
       "photo_source": "pillow_fallback",
@@ -264,27 +252,38 @@
       "telegram_message_id": 201,
       "title": "Київ: відбій повітряної тривоги",
       "url": "https://t.me/KyivCityOfficial/23925"
+    },
+    {
+      "id": "KyivCityOfficial/23924",
+      "photo_source": "generated",
+      "published_at": "2026-12-26T08:13:50Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Через нічну атаку на Київ перекрито рух на просп. Воскресенському в обох напрямках; 9 автобусів (№№ 21, 44, 46, 73, 101, 110, 114, 50-ТР, 30-ТР) курсують за зміненою схемою через вул. Миколи Кибальчича та вул. Райдужну.",
+      "telegram_message_id": 202,
+      "title": "Просп. Воскресенський перекрито: 9 автобусів змінили маршрути через нічну атаку",
+      "url": "https://t.me/KyivCityOfficial/23924"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
-      "ukraine": 8
+      "kyiv": 13,
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 11,
+      "kyiv_utility": 12,
       "ua_business": 1,
-      "ua_laws": 7
+      "ua_laws": 6
     },
-    "kyiv_share": 0.6,
+    "kyiv_share": 0.65,
     "total_36h": 20,
-    "ukraine_share": 0.4,
+    "ukraine_share": 0.35,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23822": "2026-12-23T07:55:24Z",
     "KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
@@ -311,6 +310,7 @@
     "KyivCityOfficial/23903": "2026-12-25T17:58:04Z",
     "KyivCityOfficial/23913": "2026-12-25T18:36:04Z",
     "KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
+    "KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
@@ -336,7 +336,6 @@
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku": "2026-12-25T16:02:39Z",
     "https://sud.ua/uk/news/ukraine/381412-u-kyievi-vsi-ukryttia-zibraly-na-odnii-mapi-iak-znaity-naiblyzhche-pid-chas-tryvohy": "2026-12-25T18:36:10Z",
-    "https://t.me/KyivCityOfficial/23822": "2026-12-23T07:55:24Z",
     "https://t.me/KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "https://t.me/KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
@@ -363,6 +362,7 @@
     "https://t.me/KyivCityOfficial/23903": "2026-12-25T17:58:04Z",
     "https://t.me/KyivCityOfficial/23913": "2026-12-25T18:36:04Z",
     "https://t.me/KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
+    "https://t.me/KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "https://t.me/suspilnenews/81496": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81497": "2026-12-23T19:37:57Z",
