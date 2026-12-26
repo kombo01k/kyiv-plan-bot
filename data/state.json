@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T11:00:24Z",
+  "last_post_at": "2026-12-26T11:28:11Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -312,22 +312,34 @@
       "telegram_message_id": 206,
       "title": "Єврокомісія оновила рекомендації щодо тимчасового захисту: правило 90 днів і документи",
       "url": "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu"
+    },
+    {
+      "id": "KyivCityOfficial/23933",
+      "photo_source": "generated",
+      "published_at": "2026-12-26T11:28:11Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Через нічну атаку 26 грудня перекрито просп. Воскресенський в обох напрямках; 9 автобусів (№№ 21, 44, 46, 73, 101, 110, 114, 50-ТР, 30-ТР) курсують за зміненою схемою через вул. Миколи Кибальчича та вул. Райдужну.",
+      "telegram_message_id": 207,
+      "title": "Просп. Воскресенський перекрито: автобуси Києва змінили маршрути через нічну атаку",
+      "url": "https://t.me/KyivCityOfficial/23933"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
+      "kyiv": 16,
       "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 14,
+      "kyiv_utility": 15,
       "ua_business": 1,
       "ua_laws": 8
     },
-    "kyiv_share": 0.625,
-    "total_36h": 24,
-    "ukraine_share": 0.375,
+    "kyiv_share": 0.64,
+    "total_36h": 25,
+    "ukraine_share": 0.36,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -361,6 +373,7 @@
     "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
     "KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
+    "KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
@@ -415,6 +428,7 @@
     "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "https://t.me/KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
     "https://t.me/KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
+    "https://t.me/KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "https://t.me/KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
     "https://t.me/suspilnenews/81496": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81497": "2026-12-23T19:37:57Z",
