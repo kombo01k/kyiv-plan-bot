@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T15:24:33Z",
+  "last_post_at": "2026-12-26T15:56:53Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -396,29 +396,40 @@
       "telegram_message_id": 213,
       "title": "АЗС скинули ціни на пальне: бензин, дизель і газ подешевшали на 1,63–1,85 грн/л",
       "url": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/"
+    },
+    {
+      "id": "KyivCityOfficial/23928",
+      "photo_source": "generated",
+      "published_at": "2026-12-26T15:56:53Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Атака на Київ 26 грудня: 14 постраждалих, 11 госпіталізовані, семеро у тяжкому стані, один помер у лікарні.",
+      "telegram_message_id": 214,
+      "title": "Атака на Київ: 14 постраждалих, 11 госпіталізовані, семеро — у тяжкому стані",
+      "url": "https://t.me/KyivCityOfficial/23928"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 20,
+      "kyiv": 21,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 19,
+      "kyiv_utility": 20,
       "ua_business": 3,
       "ua_laws": 8
     },
-    "kyiv_share": 0.6452,
-    "total_36h": 31,
-    "ukraine_share": 0.3548,
+    "kyiv_share": 0.6562,
+    "total_36h": 32,
+    "ukraine_share": 0.3438,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
-    "KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
     "KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
     "KyivCityOfficial/23851": "2026-12-24T05:36:46Z",
@@ -440,6 +451,7 @@
     "KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
     "KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
+    "KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
     "KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
     "KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
@@ -475,7 +487,6 @@
     "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu": "2026-12-26T11:00:24Z",
     "https://t.me/KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "https://t.me/KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
-    "https://t.me/KyivCityOfficial/23845": "2026-12-23T15:36:17Z",
     "https://t.me/KyivCityOfficial/23847": "2026-12-23T18:33:03Z",
     "https://t.me/KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
     "https://t.me/KyivCityOfficial/23851": "2026-12-24T05:36:46Z",
@@ -497,6 +508,7 @@
     "https://t.me/KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
     "https://t.me/KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
+    "https://t.me/KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "https://t.me/KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
     "https://t.me/KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
     "https://t.me/KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
