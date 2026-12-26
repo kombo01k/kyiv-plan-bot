@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T09:04:56Z",
+  "last_post_at": "2026-12-26T10:00:04Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -276,27 +276,38 @@
       "telegram_message_id": 203,
       "title": "Наслідки атаки 26 грудня: Київ оновлює дані на kyivcity.gov.ua",
       "url": "https://t.me/KyivCityOfficial/23929"
+    },
+    {
+      "id": "KyivCityOfficial/23931",
+      "photo_source": "generated",
+      "published_at": "2026-12-26T10:00:04Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "26 грудня о 09:56 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
+      "telegram_message_id": 204,
+      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23931"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
+      "kyiv": 15,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 1,
       "ua_laws": 6
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 21,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6818,
+    "total_36h": 22,
+    "ukraine_share": 0.3182,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
@@ -325,6 +336,7 @@
     "KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
+    "KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
@@ -348,7 +360,6 @@
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku": "2026-12-25T16:02:39Z",
     "https://sud.ua/uk/news/ukraine/381412-u-kyievi-vsi-ukryttia-zibraly-na-odnii-mapi-iak-znaity-naiblyzhche-pid-chas-tryvohy": "2026-12-25T18:36:10Z",
-    "https://t.me/KyivCityOfficial/23826": "2026-12-23T09:39:44Z",
     "https://t.me/KyivCityOfficial/23834": "2026-12-23T11:30:40Z",
     "https://t.me/KyivCityOfficial/23839": "2026-12-23T12:37:29Z",
     "https://t.me/KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
@@ -377,6 +388,7 @@
     "https://t.me/KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "https://t.me/KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
+    "https://t.me/KyivCityOfficial/23931": "2026-12-26T10:00:04Z",
     "https://t.me/suspilnenews/81496": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81497": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81498": "2026-12-23T19:37:57Z",
