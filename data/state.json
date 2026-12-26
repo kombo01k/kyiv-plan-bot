@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T16:25:36Z",
+  "last_post_at": "2026-12-26T16:59:21Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -420,22 +420,34 @@
       "telegram_message_id": 215,
       "title": "Суд відмовив у звільненні з військової служби: бронювання анулювали за 3 дні до мобілізації",
       "url": "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud"
+    },
+    {
+      "id": "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-26T16:59:21Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "РФ 26 грудня атакувала три підстанції та мости «Укрзалізниці»; рух збережено, без постраждалих, окремі рейси затримуються до 3 годин.",
+      "telegram_message_id": 216,
+      "title": "РФ атакувала три підстанції «Укрзалізниці» та мости: рух збережено, рейси затримуються",
+      "url": "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 21,
-      "ukraine": 12
+      "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 20,
-      "ua_business": 3,
+      "ua_business": 4,
       "ua_laws": 9
     },
-    "kyiv_share": 0.6364,
-    "total_36h": 33,
-    "ukraine_share": 0.3636,
+    "kyiv_share": 0.6176,
+    "total_36h": 34,
+    "ukraine_share": 0.3824,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -478,10 +490,10 @@
     "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/": "2026-12-26T13:35:48Z",
     "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
     "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/": "2026-12-26T15:24:33Z",
+    "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/": "2026-12-26T16:59:21Z",
     "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
-    "https://sud.ua/uk/news/publication/381200-mykola-kalashnyk-na-porozi-vidstavky-biznes-za-ministerskym-shlahbaumom-choho-chekaie-serhii-koretskyi": "2026-12-23T16:36:06Z",
     "https://sud.ua/uk/news/publication/381235-khroniky-vrp-skarzhnyku-ne-nadaly-vsikh-materialiv-spravy-suddi-verkhovnoho-sudu-a-mobilizovanoho-suddiu-podaly-na-zvilnennia": "2026-12-24T10:41:46Z",
     "https://sud.ua/uk/news/publication/381285-kabmin-posyliuie-pravyla-broniuvannia-a-uchasnyky-skhem-fiktyvnoho-pratsevlashtuvannia-otrymuiut-ispytovi-stroky-sudovyi-daidzhest": "2026-12-24T18:08:06Z",
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
