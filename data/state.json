@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T11:58:20Z",
+  "last_post_at": "2026-12-26T12:36:30Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -336,22 +336,34 @@
       "telegram_message_id": 208,
       "title": "Дарницький район: падіння уламків спричинило загоряння, постраждалих немає",
       "url": "https://t.me/KyivCityOfficial/23936"
+    },
+    {
+      "id": "KyivCityOfficial/23937",
+      "photo_source": "generated",
+      "published_at": "2026-12-26T12:36:30Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "26 грудня в Солом’янському районі Києва уламки БпЛА впали біля 9-поверхівки, попередньо поранено жінку.",
+      "telegram_message_id": 209,
+      "title": "Солом’янський район: уламки БпЛА впали біля 9-поверхівки, попередньо поранено жінку",
+      "url": "https://t.me/KyivCityOfficial/23937"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 17,
+      "kyiv": 18,
       "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 16,
+      "kyiv_utility": 17,
       "ua_business": 1,
       "ua_laws": 8
     },
-    "kyiv_share": 0.6538,
-    "total_36h": 26,
-    "ukraine_share": 0.3462,
+    "kyiv_share": 0.6667,
+    "total_36h": 27,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -387,6 +399,7 @@
     "KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
     "KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
+    "KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "digest:2026-12-23:evening_2100": "2026-12-23T19:37:57Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
@@ -442,6 +455,7 @@
     "https://t.me/KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "https://t.me/KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
     "https://t.me/KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
+    "https://t.me/KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "https://t.me/suspilnenews/81496": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81497": "2026-12-23T19:37:57Z",
     "https://t.me/suspilnenews/81498": "2026-12-23T19:37:57Z",
