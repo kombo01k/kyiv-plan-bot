@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T14:57:26Z",
+  "last_post_at": "2026-12-26T15:24:33Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23869",
@@ -384,22 +384,34 @@
       "telegram_message_id": 212,
       "title": "Київ відновлює воду й енергопостачання після ракетної атаки: комунальники працюють на об’єктах",
       "url": "https://t.me/KyivCityOfficial/23930"
+    },
+    {
+      "id": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-26T15:24:33Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "25 грудня середні ціни на пальне в Україні знизилися на 1,63–1,85 грн/л: А-95 — 74,17 грн/л, дизель — 86,41 грн/л, автогаз — 54,37 грн/л.",
+      "telegram_message_id": 213,
+      "title": "АЗС скинули ціни на пальне: бензин, дизель і газ подешевшали на 1,63–1,85 грн/л",
+      "url": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 20,
-      "ukraine": 10
+      "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 19,
-      "ua_business": 2,
+      "ua_business": 3,
       "ua_laws": 8
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 30,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6452,
+    "total_36h": 31,
+    "ukraine_share": 0.3548,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -441,6 +453,7 @@
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
     "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/": "2026-12-26T13:35:48Z",
     "https://epravda.com.ua/energetika/uryad-vidilyaye-hersonu-dodatkovi-46-milyoniv-829037/": "2026-12-23T17:34:17Z",
+    "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/": "2026-12-26T15:24:33Z",
     "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
