@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-20": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T13:20:45Z",
+  "last_post_at": "2026-12-27T14:03:50Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -412,29 +412,40 @@
       "telegram_message_id": 230,
       "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23959"
+    },
+    {
+      "id": "KyivCityOfficial/23963",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-27T14:03:50Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "27 грудня у Дніпровському районі Києва БпЛА влучив у 5-поверховий житловий будинок: 1 загиблий, 1 постраждалий, вибиті вікна, пожежі немає.",
+      "telegram_message_id": 231,
+      "title": "Дніпровський район: БпЛА влучив у 5-поверхівку, є загиблий і постраждалий",
+      "url": "https://t.me/KyivCityOfficial/23963"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 21,
+      "kyiv": 22,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 19,
+      "kyiv_utility": 20,
       "ua_business": 5,
       "ua_laws": 6
     },
-    "kyiv_share": 0.6562,
-    "total_36h": 32,
-    "ukraine_share": 0.3438,
+    "kyiv_share": 0.6667,
+    "total_36h": 33,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
     "KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
-    "KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
@@ -465,6 +476,7 @@
     "KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
     "KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
+    "KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
@@ -495,7 +507,6 @@
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
     "https://t.me/KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
     "https://t.me/KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
-    "https://t.me/KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "https://t.me/KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "https://t.me/KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "https://t.me/KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
@@ -526,6 +537,7 @@
     "https://t.me/KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
     "https://t.me/KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "https://t.me/KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
+    "https://t.me/KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
