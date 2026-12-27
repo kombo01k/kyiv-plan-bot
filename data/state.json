@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T09:26:18Z",
+  "last_post_at": "2026-12-27T10:03:55Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -352,28 +352,39 @@
       "telegram_message_id": 225,
       "title": "У Києві відновили водопостачання в усіх районах, теплопостачання — частково",
       "url": "https://t.me/KyivCityOfficial/23952"
+    },
+    {
+      "id": "KyivCityOfficial/23949",
+      "photo_source": "source_url",
+      "published_at": "2026-12-27T10:03:55Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "27 грудня в Києві туман із видимістю 200–500 м, I рівень небезпеки, до кінця дня; рекомендації водіям і пішоходам.",
+      "telegram_message_id": 226,
+      "title": "Туман у Києві до кінця дня: видимість 200–500 м, I рівень небезпеки",
+      "url": "https://t.me/KyivCityOfficial/23949"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 17,
+      "kyiv": 18,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 15,
+      "kyiv_utility": 16,
       "ua_business": 5,
       "ua_laws": 5
     },
-    "kyiv_share": 0.6296,
-    "total_36h": 27,
-    "ukraine_share": 0.3704,
+    "kyiv_share": 0.6429,
+    "total_36h": 28,
+    "ukraine_share": 0.3571,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
-    "KyivCityOfficial/23853": "2026-12-24T09:40:12Z",
     "KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
     "KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
@@ -402,6 +413,7 @@
     "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
+    "KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
@@ -435,7 +447,6 @@
     "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu": "2026-12-26T11:00:24Z",
     "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://t.me/KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
-    "https://t.me/KyivCityOfficial/23853": "2026-12-24T09:40:12Z",
     "https://t.me/KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
     "https://t.me/KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "https://t.me/KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
@@ -464,6 +475,7 @@
     "https://t.me/KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "https://t.me/KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "https://t.me/KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
+    "https://t.me/KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "https://t.me/KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
