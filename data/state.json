@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T15:58:01Z",
+  "last_post_at": "2026-12-27T16:28:12Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -460,22 +460,34 @@
       "telegram_message_id": 234,
       "title": "Експрем’єрку Бангладеш Шейх Хасіну можуть заарештувати одразу після повернення з Індії",
       "url": "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii"
+    },
+    {
+      "id": "KyivCityOfficial/23968",
+      "photo_source": "generated",
+      "published_at": "2026-12-27T16:28:12Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Атака на Київ 27 грудня: 1 загиблий, 3 постраждали, один у тяжкому стані.",
+      "telegram_message_id": 235,
+      "title": "Атака на Київ 27 грудня: загинув один, троє постраждали, один у тяжкому стані",
+      "url": "https://t.me/KyivCityOfficial/23968"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 24,
+      "kyiv": 25,
       "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 22,
+      "kyiv_utility": 23,
       "ua_business": 5,
       "ua_laws": 7
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 36,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6757,
+    "total_36h": 37,
+    "ukraine_share": 0.3243,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -514,6 +526,7 @@
     "KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
     "KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
     "KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
+    "KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
@@ -577,6 +590,7 @@
     "https://t.me/KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
     "https://t.me/KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
     "https://t.me/KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
+    "https://t.me/KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
