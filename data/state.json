@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 2,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-20": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T14:57:55Z",
+  "last_post_at": "2026-12-27T15:25:37Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -436,22 +436,34 @@
       "telegram_message_id": 232,
       "title": "Київ відновлює рух трамваїв і тролейбусів: тимчасові автобуси поки курсують",
       "url": "https://t.me/KyivCityOfficial/23967"
+    },
+    {
+      "id": "KyivCityOfficial/23965",
+      "photo_source": "generated",
+      "published_at": "2026-12-27T15:25:37Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "27 грудня в Дніпровському районі Києва внаслідок удару БпЛА по 5-поверхівці двоє постраждалих, одного госпіталізовано в тяжкому стані.",
+      "telegram_message_id": 233,
+      "title": "Дніпровський район: двоє постраждалих, одного госпіталізували в тяжкому стані",
+      "url": "https://t.me/KyivCityOfficial/23965"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 23,
+      "kyiv": 24,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 21,
+      "kyiv_utility": 22,
       "ua_business": 5,
       "ua_laws": 6
     },
-    "kyiv_share": 0.6765,
-    "total_36h": 34,
-    "ukraine_share": 0.3235,
+    "kyiv_share": 0.6857,
+    "total_36h": 35,
+    "ukraine_share": 0.3143,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -488,6 +500,7 @@
     "KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
     "KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
+    "KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
     "KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
@@ -501,6 +514,7 @@
     "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/": "2026-12-26T16:59:21Z",
     "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
     "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
+    "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
     "https://sud.ua/uk/news/publication/381285-kabmin-posyliuie-pravyla-broniuvannia-a-uchasnyky-skhem-fiktyvnoho-pratsevlashtuvannia-otrymuiut-ispytovi-stroky-sudovyi-daidzhest": "2026-12-24T18:08:06Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
@@ -549,6 +563,7 @@
     "https://t.me/KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "https://t.me/KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
     "https://t.me/KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
+    "https://t.me/KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
     "https://t.me/KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
