@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-20": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T10:57:33Z",
+  "last_post_at": "2026-12-27T11:30:29Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -376,22 +376,34 @@
       "telegram_message_id": 227,
       "title": "Північний міст: 8 автобусів курсують у двох напрямках, 3 — лише на правий берег",
       "url": "https://t.me/KyivCityOfficial/23956"
+    },
+    {
+      "id": "KyivCityOfficial/23954",
+      "photo_source": "generated",
+      "published_at": "2026-12-27T11:30:29Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 27 грудня Північним мостом дозволено рух громадського транспорту в обох напрямках у реверсивному режимі; про зміни інформують знаки та світлофори.",
+      "telegram_message_id": 228,
+      "title": "Північний міст: громадський транспорт пустили в обох напрямках у реверсивному режимі",
+      "url": "https://t.me/KyivCityOfficial/23954"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
+      "kyiv": 20,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 17,
+      "kyiv_utility": 18,
       "ua_business": 5,
       "ua_laws": 5
     },
-    "kyiv_share": 0.6552,
-    "total_36h": 29,
-    "ukraine_share": 0.3448,
+    "kyiv_share": 0.6667,
+    "total_36h": 30,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -427,6 +439,7 @@
     "KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
     "KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
+    "KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
     "KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
@@ -488,6 +501,7 @@
     "https://t.me/KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
     "https://t.me/KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "https://t.me/KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
+    "https://t.me/KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
     "https://t.me/KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
