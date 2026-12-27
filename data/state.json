@@ -20,143 +20,15 @@
     "2026-12-26": {
       "evening_2100": false,
       "morning_0655": true
+    },
+    "2026-12-27": {
+      "evening_2100": false,
+      "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-26T19:56:16Z",
+  "last_post_at": "2026-12-27T05:29:25Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T07:56:29Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Укрпошта випустила різдвяну марку «Благословенне Різдво» з розписом Володимирського собору, тираж 400 тис. примірників.",
-      "telegram_message_id": 185,
-      "title": "Укрпошта випустила різдвяну марку «Благословенне Різдво» тиражем 400 тисяч",
-      "url": "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie"
-    },
-    {
-      "id": "KyivCityOfficial/23871",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T08:44:11Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Туман у Києві до кінця 25 грудня та вночі-вранці 26 грудня: видимість 200–500 м, I рівень небезпеки, рекомендації водіям і пішоходам.",
-      "telegram_message_id": 186,
-      "title": "Туман у Києві до ранку 26 грудня: видимість 200–500 м, I рівень небезпеки",
-      "url": "https://t.me/KyivCityOfficial/23871"
-    },
-    {
-      "id": "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T09:37:46Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "У Києві після атаки без тепла 2100 будинків, відновлення теплопостачання займе 5–7 діб, електро — 3–4 доби.",
-      "telegram_message_id": 187,
-      "title": "Київ: 2100 будинків без тепла, відновлення займе 5–7 діб",
-      "url": "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/"
-    },
-    {
-      "id": "KyivCityOfficial/23872",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T10:34:52Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "25 грудня о 16:00 — публічний звіт Кличка за 2026 рік у прямому ефірі Київ24 та на YouTube; питання приймають до завершення ефіру через онлайн-форму або Telegram 0964450644 (жестова мова).",
-      "telegram_message_id": 188,
-      "title": "Сьогодні о 16:00 — публічний звіт Кличка за 2026 рік: як поставити питання",
-      "url": "https://t.me/KyivCityOfficial/23872"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T11:29:23Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Адвокатам радять перевіряти судову практику, згенеровану ШІ, та не вносити персональні дані клієнтів у публічні чат-боти.",
-      "telegram_message_id": 189,
-      "title": "ШІ в роботі адвоката: як формулювати запити й захищати дані клієнтів",
-      "url": "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh"
-    },
-    {
-      "id": "KyivCityOfficial/23873",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T12:04:16Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "КиївЗоо відкрив різдвяну козячу експозицію; показові годування 26–27 грудня о 13:00, вхід до 15:00, перебування до 16:30.",
-      "telegram_message_id": 190,
-      "title": "КиївЗоо: різдвяна козяча експозиція та показові годування 26–27 грудня",
-      "url": "https://t.me/KyivCityOfficial/23873"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T13:23:16Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "З 1 січня 2027 року зростає вартість бланків нотаріальних документів; приватні нотаріуси можуть придбати їх за старою ціною до кінця 2026 року за двох умов.",
-      "telegram_message_id": 191,
-      "title": "З 1 січня дорожчають бланки нотаріальних документів: встигнути за старою ціною можна до кінця року",
-      "url": "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut"
-    },
-    {
-      "id": "KyivCityOfficial/23878",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T14:13:39Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "25 грудня о 16:00 — публічний звіт Кличка за 2026 рік у прямому ефірі Київ24 та на YouTube; питання приймають до завершення ефіру через онлайн-форму або Telegram 0964450644 (жестова мова).",
-      "telegram_message_id": 192,
-      "title": "Публічний звіт Кличка за 2026 рік: прямий ефір на Київ24",
-      "url": "https://t.me/KyivCityOfficial/23878"
-    },
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T15:06:39Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Громадянин України Ігор Литвинчук визнав провину в киданні каменя в рідкісного гавайського тюленя-монаха; загрожує до 5 років ув’язнення.",
-      "telegram_message_id": 193,
-      "title": "Українець визнав провину за кинутий камінь у тюленя на Гаваях: яке покарання загрожує",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T16:02:39Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "З 2027 року в Україні запровадять нову методику оцінки середньоринкової вартості вживаних авто, мотоциклів і мопедів, зокрема старих моделей.",
-      "telegram_message_id": 194,
-      "title": "Уряд запроваджує нову методику оцінки вживаних авто: що зміниться з 2027 року",
-      "url": "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku"
-    },
-    {
-      "id": "KyivCityOfficial/23896",
-      "photo_source": "source_url",
-      "published_at": "2026-12-25T17:04:53Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Майже 5 000 житлових будинків Києва пошкоджено від початку повномасштабної війни; більшість відновлено, роботи тривають, місто виплачує допомогу постраждалим.",
-      "telegram_message_id": 195,
-      "title": "Майже 5 000 будинків Києва пошкоджено: більшість відновлено, роботи тривають",
-      "url": "https://t.me/KyivCityOfficial/23896"
-    },
     {
       "id": "KyivCityOfficial/23903",
       "photo_source": "source_url",
@@ -456,29 +328,40 @@
       "telegram_message_id": 220,
       "title": "Ребров погодив умови контракту з «Аль-Вахдою» з Абу-Дабі — клуб може очолити до червня 2028 року",
       "url": "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy"
+    },
+    {
+      "id": "digest:2026-12-27:morning_0655",
+      "photo_source": "source_url",
+      "published_at": "2026-12-27T05:29:25Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "ОБСЄ: головування 2027–2030; Слов’янськ: авіаудар, загибла; Ер-Ріяд: перехоплення ракети, жертви",
+      "telegram_message_id": 221,
+      "title": "Ранковий дайджест Києва — головне",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 21,
-      "ukraine": 15
+      "kyiv": 17,
+      "ukraine": 9
     },
     "by_rubric": {
-      "kyiv_digest": 1,
-      "kyiv_utility": 20,
-      "ua_business": 5,
-      "ua_laws": 10
+      "kyiv_digest": 2,
+      "kyiv_utility": 15,
+      "ua_business": 4,
+      "ua_laws": 5
     },
-    "kyiv_share": 0.5833,
-    "total_36h": 36,
-    "ukraine_share": 0.4167,
+    "kyiv_share": 0.6538,
+    "total_36h": 26,
+    "ukraine_share": 0.3462,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
-    "KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
     "KyivCityOfficial/23851": "2026-12-24T05:36:46Z",
     "KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
     "KyivCityOfficial/23853": "2026-12-24T09:40:12Z",
@@ -510,6 +393,7 @@
     "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
+    "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/eksport-medu-z-ukrajini-obsyagi-cini-kvoti-ta-vikliki-2025-2026-829044/": "2026-12-24T06:44:10Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
     "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/": "2026-12-26T18:25:03Z",
@@ -541,7 +425,6 @@
     "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu": "2026-12-26T11:00:24Z",
     "https://t.me/KyivCityOfficial/23841": "2026-12-24T08:45:15Z",
     "https://t.me/KyivCityOfficial/23842": "2026-12-24T06:44:26Z",
-    "https://t.me/KyivCityOfficial/23850": "2026-12-23T20:26:51Z",
     "https://t.me/KyivCityOfficial/23851": "2026-12-24T05:36:46Z",
     "https://t.me/KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
     "https://t.me/KyivCityOfficial/23853": "2026-12-24T09:40:12Z",
@@ -586,6 +469,21 @@
     "https://t.me/suspilnenews/81617": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81618": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81619": "2026-12-26T05:26:29Z",
+    "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81682": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81683": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81684": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81685": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81686": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81687": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81688": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81689": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81690": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81693": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81694": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81695": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81696": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81697": "2026-12-27T05:29:25Z",
     "suspilnenews/81605": "2026-12-26T05:26:29Z",
     "suspilnenews/81606": "2026-12-26T05:26:29Z",
     "suspilnenews/81607": "2026-12-26T05:26:29Z",
@@ -599,6 +497,21 @@
     "suspilnenews/81616": "2026-12-26T05:26:29Z",
     "suspilnenews/81617": "2026-12-26T05:26:29Z",
     "suspilnenews/81618": "2026-12-26T05:26:29Z",
-    "suspilnenews/81619": "2026-12-26T05:26:29Z"
+    "suspilnenews/81619": "2026-12-26T05:26:29Z",
+    "suspilnenews/81681": "2026-12-27T05:29:25Z",
+    "suspilnenews/81682": "2026-12-27T05:29:25Z",
+    "suspilnenews/81683": "2026-12-27T05:29:25Z",
+    "suspilnenews/81684": "2026-12-27T05:29:25Z",
+    "suspilnenews/81685": "2026-12-27T05:29:25Z",
+    "suspilnenews/81686": "2026-12-27T05:29:25Z",
+    "suspilnenews/81687": "2026-12-27T05:29:25Z",
+    "suspilnenews/81688": "2026-12-27T05:29:25Z",
+    "suspilnenews/81689": "2026-12-27T05:29:25Z",
+    "suspilnenews/81690": "2026-12-27T05:29:25Z",
+    "suspilnenews/81693": "2026-12-27T05:29:25Z",
+    "suspilnenews/81694": "2026-12-27T05:29:25Z",
+    "suspilnenews/81695": "2026-12-27T05:29:25Z",
+    "suspilnenews/81696": "2026-12-27T05:29:25Z",
+    "suspilnenews/81697": "2026-12-27T05:29:25Z"
   }
 }
