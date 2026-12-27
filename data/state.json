@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T19:57:20Z",
+  "last_post_at": "2026-12-27T20:24:36Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23924",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T08:13:50Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Через нічну атаку на Київ перекрито рух на просп. Воскресенському в обох напрямках; 9 автобусів (№№ 21, 44, 46, 73, 101, 110, 114, 50-ТР, 30-ТР) курсують за зміненою схемою через вул. Миколи Кибальчича та вул. Райдужну.",
-      "telegram_message_id": 202,
-      "title": "Просп. Воскресенський перекрито: 9 автобусів змінили маршрути через нічну атаку",
-      "url": "https://t.me/KyivCityOfficial/23924"
-    },
     {
       "id": "KyivCityOfficial/23929",
       "photo_source": "source_url",
@@ -484,6 +472,18 @@
       "telegram_message_id": 239,
       "title": "Київ: відбій повітряної тривоги",
       "url": "https://t.me/KyivCityOfficial/23976"
+    },
+    {
+      "id": "KyivCityOfficial/23973",
+      "photo_source": "generated",
+      "published_at": "2026-12-27T20:24:36Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Атака на Київ 27 грудня: кількість постраждалих зросла до 4, серед них 13-річна дитина, двох госпіталізовано.",
+      "telegram_message_id": 240,
+      "title": "Київ: кількість постраждалих зросла до 4, серед них 13-річна дитина",
+      "url": "https://t.me/KyivCityOfficial/23973"
     }
   ],
   "quota_stats": {
@@ -539,6 +539,7 @@
     "KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
     "KyivCityOfficial/23972": "2026-12-27T17:00:50Z",
+    "KyivCityOfficial/23973": "2026-12-27T20:24:36Z",
     "KyivCityOfficial/23974": "2026-12-27T18:24:59Z",
     "KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
@@ -557,7 +558,6 @@
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
-    "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
     "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom": "2026-12-27T17:55:16Z",
@@ -604,6 +604,7 @@
     "https://t.me/KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "https://t.me/KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
     "https://t.me/KyivCityOfficial/23972": "2026-12-27T17:00:50Z",
+    "https://t.me/KyivCityOfficial/23973": "2026-12-27T20:24:36Z",
     "https://t.me/KyivCityOfficial/23974": "2026-12-27T18:24:59Z",
     "https://t.me/KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
