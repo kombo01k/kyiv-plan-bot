@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T17:55:16Z",
+  "last_post_at": "2026-12-27T18:24:59Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23921",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T06:08:57Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "26 грудня о 02:34 через удар по інфраструктурі в Києві зникла вода на лівому березі та частині правого; триває відновлення.",
-      "telegram_message_id": 200,
-      "title": "Удар по інфраструктурі: у Києві відсутнє водопостачання на лівому та частині правого берега",
-      "url": "https://t.me/KyivCityOfficial/23921"
-    },
     {
       "id": "KyivCityOfficial/23925",
       "photo_source": "generated",
@@ -484,6 +472,18 @@
       "telegram_message_id": 237,
       "title": "Wizz Air може розцінити подушку на шиї як додатковий багаж: що перевірити перед польотом",
       "url": "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom"
+    },
+    {
+      "id": "KyivCityOfficial/23974",
+      "photo_source": "generated",
+      "published_at": "2026-12-27T18:24:59Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Атака на Київ 27 грудня: 6 постраждалих, троє в стаціонарах, один у тяжкому стані.",
+      "telegram_message_id": 238,
+      "title": "У Києві 6 постраждалих, троє — в лікарнях, один — у тяжкому стані",
+      "url": "https://t.me/KyivCityOfficial/23974"
     }
   ],
   "quota_stats": {
@@ -539,6 +539,7 @@
     "KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
     "KyivCityOfficial/23972": "2026-12-27T17:00:50Z",
+    "KyivCityOfficial/23974": "2026-12-27T18:24:59Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
@@ -554,7 +555,6 @@
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
-    "https://sud.ua/uk/news/publication/381285-kabmin-posyliuie-pravyla-broniuvannia-a-uchasnyky-skhem-fiktyvnoho-pratsevlashtuvannia-otrymuiut-ispytovi-stroky-sudovyi-daidzhest": "2026-12-24T18:08:06Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
@@ -603,6 +603,7 @@
     "https://t.me/KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "https://t.me/KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
     "https://t.me/KyivCityOfficial/23972": "2026-12-27T17:00:50Z",
+    "https://t.me/KyivCityOfficial/23974": "2026-12-27T18:24:59Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
