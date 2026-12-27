@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T20:24:36Z",
+  "last_post_at": "2026-12-27T20:58:29Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/23929",
@@ -484,22 +484,34 @@
       "telegram_message_id": 240,
       "title": "Київ: кількість постраждалих зросла до 4, серед них 13-річна дитина",
       "url": "https://t.me/KyivCityOfficial/23973"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru",
+      "photo_source": "source_url",
+      "published_at": "2026-12-27T20:58:29Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд зобов’язав ТЦК прибрати з «Резерву+» чоловіка, виключеного з військового обліку у 2022 році; повторний медогляд не скасовує рішення про непридатність.",
+      "telegram_message_id": 241,
+      "title": "Суд зобов’язав ТЦК прибрати з «Резерву+» чоловіка, виключеного з обліку у 2022 році",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 25,
-      "ukraine": 13
+      "ukraine": 14
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 24,
       "ua_business": 5,
-      "ua_laws": 8
+      "ua_laws": 9
     },
-    "kyiv_share": 0.6579,
-    "total_36h": 38,
-    "ukraine_share": 0.3421,
+    "kyiv_share": 0.641,
+    "total_36h": 39,
+    "ukraine_share": 0.359,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -560,6 +572,7 @@
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
+    "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru": "2026-12-27T20:58:29Z",
     "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom": "2026-12-27T17:55:16Z",
     "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
