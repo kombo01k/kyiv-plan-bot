@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-20": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T10:03:55Z",
+  "last_post_at": "2026-12-27T10:57:33Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -364,22 +364,34 @@
       "telegram_message_id": 226,
       "title": "Туман у Києві до кінця дня: видимість 200–500 м, I рівень небезпеки",
       "url": "https://t.me/KyivCityOfficial/23949"
+    },
+    {
+      "id": "KyivCityOfficial/23956",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-27T10:57:33Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 27 грудня змінено рух автобусів Північним мостом: 8 маршрутів курсують у двох напрямках, 3 — лише на правий берег.",
+      "telegram_message_id": 227,
+      "title": "Північний міст: 8 автобусів курсують у двох напрямках, 3 — лише на правий берег",
+      "url": "https://t.me/KyivCityOfficial/23956"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 18,
+      "kyiv": 19,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 16,
+      "kyiv_utility": 17,
       "ua_business": 5,
       "ua_laws": 5
     },
-    "kyiv_share": 0.6429,
-    "total_36h": 28,
-    "ukraine_share": 0.3571,
+    "kyiv_share": 0.6552,
+    "total_36h": 29,
+    "ukraine_share": 0.3448,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -415,6 +427,7 @@
     "KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
     "KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
+    "KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
@@ -429,14 +442,12 @@
     "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
     "https://sud.ua/uk/news/laws/381240-sudovyi-zbir-dlia-vpo-ozdorovlennia-deportovanykh-ditei-i-psykhiatrychni-ekspertyzy-iaki-zminy-hotuiut-u-radi-dlia-pereselentsiv": "2026-12-24T11:34:52Z",
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
-    "https://sud.ua/uk/news/publication/381235-khroniky-vrp-skarzhnyku-ne-nadaly-vsikh-materialiv-spravy-suddi-verkhovnoho-sudu-a-mobilizovanoho-suddiu-podaly-na-zvilnennia": "2026-12-24T10:41:46Z",
     "https://sud.ua/uk/news/publication/381285-kabmin-posyliuie-pravyla-broniuvannia-a-uchasnyky-skhem-fiktyvnoho-pratsevlashtuvannia-otrymuiut-ispytovi-stroky-sudovyi-daidzhest": "2026-12-24T18:08:06Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
-    "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
     "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
     "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky": "2026-12-24T15:36:35Z",
     "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
@@ -477,6 +488,7 @@
     "https://t.me/KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
     "https://t.me/KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "https://t.me/KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
+    "https://t.me/KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
