@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T07:42:32Z",
+  "last_post_at": "2026-12-27T08:31:57Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23902",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-25T20:26:48Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "26–27 грудня низка автобусів Києва курсуватиме зі змінами руху; актуальні схеми — у Telegram-каналі «Зміни руху | Київпастранс».",
-      "telegram_message_id": 198,
-      "title": "Цими вихідними автобуси Києва змінять маршрути: де дивитися оновлення",
-      "url": "https://t.me/KyivCityOfficial/23902"
-    },
     {
       "id": "digest:2026-12-26:morning_0655",
       "photo_source": "source_url",
@@ -340,22 +328,34 @@
       "telegram_message_id": 223,
       "title": "Київ: відбій повітряної тривоги",
       "url": "https://t.me/KyivCityOfficial/23948"
+    },
+    {
+      "id": "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-27T08:31:57Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "27 грудня дві хвилі російських дронів атакували енергооб’єкт Кривого Рогу, значна частина міста без світла.",
+      "telegram_message_id": 224,
+      "title": "Кривий Ріг: дві хвилі дронів атакували енергооб’єкт, значна частина міста без світла",
+      "url": "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 17,
-      "ukraine": 9
+      "kyiv": 16,
+      "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 15,
-      "ua_business": 4,
+      "kyiv_utility": 14,
+      "ua_business": 5,
       "ua_laws": 5
     },
-    "kyiv_share": 0.6538,
+    "kyiv_share": 0.6154,
     "total_36h": 26,
-    "ukraine_share": 0.3462,
+    "ukraine_share": 0.3846,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -394,6 +394,7 @@
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
+    "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/": "2026-12-27T08:31:57Z",
     "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/": "2026-12-26T18:25:03Z",
     "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/": "2026-12-26T13:35:48Z",
     "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/": "2026-12-26T15:24:33Z",
@@ -411,7 +412,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
-    "https://sud.ua/uk/news/ukraine/381222-ukraintsi-mozhut-vtratyty-subsydiiu-pid-chas-opaliuvalnoho-sezonu-shcho-potribno-znaty": "2026-12-24T07:55:36Z",
     "https://sud.ua/uk/news/ukraine/381230-natsionalnyi-keshbek-proponuiut-poshyryty-na-osvitu-uriad-zaklykaly-zaprovadyty-osvitnii-keshbek-cherez-diiu": "2026-12-24T10:41:56Z",
     "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
     "https://sud.ua/uk/news/ukraine/381292-zi-sviatvechorom-2026-naikrashchi-pryvitannia-dushevni-virshi-ta-sviatkovi-lystivky": "2026-12-24T15:36:35Z",
