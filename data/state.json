@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T12:03:34Z",
+  "last_post_at": "2026-12-27T13:20:45Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -400,29 +400,40 @@
       "telegram_message_id": 229,
       "title": "Експорт металів скоротився на 61,1%: потреба у зовнішньому фінансуванні на 2027 рік сягає $32 млрд",
       "url": "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy"
+    },
+    {
+      "id": "KyivCityOfficial/23959",
+      "photo_source": "generated",
+      "published_at": "2026-12-27T13:20:45Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "27 грудня о 13:07 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
+      "telegram_message_id": 230,
+      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23959"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 20,
+      "kyiv": 21,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 18,
+      "kyiv_utility": 19,
       "ua_business": 5,
       "ua_laws": 6
     },
-    "kyiv_share": 0.6452,
-    "total_36h": 31,
-    "ukraine_share": 0.3548,
+    "kyiv_share": 0.6562,
+    "total_36h": 32,
+    "ukraine_share": 0.3438,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
     "KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
-    "KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
@@ -453,6 +464,7 @@
     "KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
     "KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
     "KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
+    "KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
@@ -468,7 +480,6 @@
     "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
     "https://sud.ua/uk/news/publication/381285-kabmin-posyliuie-pravyla-broniuvannia-a-uchasnyky-skhem-fiktyvnoho-pratsevlashtuvannia-otrymuiut-ispytovi-stroky-sudovyi-daidzhest": "2026-12-24T18:08:06Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
-    "https://sud.ua/uk/news/sud-info/381262-ulianu-stefanko-pereobrano-holovoiu-putylskoho-raionnoho-sudu-chernivetskoi-oblasti": "2026-12-24T12:38:13Z",
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
@@ -484,7 +495,6 @@
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
     "https://t.me/KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
     "https://t.me/KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
-    "https://t.me/KyivCityOfficial/23855": "2026-12-24T12:38:00Z",
     "https://t.me/KyivCityOfficial/23865": "2026-12-24T13:47:50Z",
     "https://t.me/KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "https://t.me/KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
@@ -515,6 +525,7 @@
     "https://t.me/KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
     "https://t.me/KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
     "https://t.me/KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
+    "https://t.me/KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
