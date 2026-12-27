@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 2,
   "digests_sent": {
     "2026-12-20": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T14:03:50Z",
+  "last_post_at": "2026-12-27T14:57:55Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -424,28 +424,39 @@
       "telegram_message_id": 231,
       "title": "Дніпровський район: БпЛА влучив у 5-поверхівку, є загиблий і постраждалий",
       "url": "https://t.me/KyivCityOfficial/23963"
+    },
+    {
+      "id": "KyivCityOfficial/23967",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-27T14:57:55Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 27 грудня у Києві відновлюють рух трамваїв і тролейбусів на постійних маршрутах; тимчасові автобуси № 1-М, 1-МА, 1-МД, 3-М, 22-ТЛ поки курсують.",
+      "telegram_message_id": 232,
+      "title": "Київ відновлює рух трамваїв і тролейбусів: тимчасові автобуси поки курсують",
+      "url": "https://t.me/KyivCityOfficial/23967"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 22,
+      "kyiv": 23,
       "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 20,
+      "kyiv_utility": 21,
       "ua_business": 5,
       "ua_laws": 6
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 33,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6765,
+    "total_36h": 34,
+    "ukraine_share": 0.3235,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
-    "KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
     "KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
@@ -477,6 +488,7 @@
     "KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
     "KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
+    "KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
@@ -506,7 +518,6 @@
     "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
     "https://t.me/KyivCityOfficial/23852": "2026-12-25T06:46:19Z",
-    "https://t.me/KyivCityOfficial/23854": "2026-12-24T14:38:39Z",
     "https://t.me/KyivCityOfficial/23868": "2026-12-24T17:29:44Z",
     "https://t.me/KyivCityOfficial/23869": "2026-12-25T05:39:03Z",
     "https://t.me/KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
@@ -538,6 +549,7 @@
     "https://t.me/KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "https://t.me/KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
     "https://t.me/KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
+    "https://t.me/KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
