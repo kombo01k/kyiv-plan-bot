@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T18:24:59Z",
+  "last_post_at": "2026-12-27T19:57:20Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23925",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T07:29:31Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "26 грудня о 07:12 у Києві оголошено відбій повітряної тривоги.",
-      "telegram_message_id": 201,
-      "title": "Київ: відбій повітряної тривоги",
-      "url": "https://t.me/KyivCityOfficial/23925"
-    },
     {
       "id": "KyivCityOfficial/23924",
       "photo_source": "generated",
@@ -484,6 +472,18 @@
       "telegram_message_id": 238,
       "title": "У Києві 6 постраждалих, троє — в лікарнях, один — у тяжкому стані",
       "url": "https://t.me/KyivCityOfficial/23974"
+    },
+    {
+      "id": "KyivCityOfficial/23976",
+      "photo_source": "generated",
+      "published_at": "2026-12-27T19:57:20Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "27 грудня о 19:34 у Києві оголошено відбій повітряної тривоги; заклик стежити за повідомленнями та повертатися в укриття у разі повторного сигналу.",
+      "telegram_message_id": 239,
+      "title": "Київ: відбій повітряної тривоги",
+      "url": "https://t.me/KyivCityOfficial/23976"
     }
   ],
   "quota_stats": {
@@ -540,6 +540,7 @@
     "KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
     "KyivCityOfficial/23972": "2026-12-27T17:00:50Z",
     "KyivCityOfficial/23974": "2026-12-27T18:24:59Z",
+    "KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
@@ -604,6 +605,7 @@
     "https://t.me/KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
     "https://t.me/KyivCityOfficial/23972": "2026-12-27T17:00:50Z",
     "https://t.me/KyivCityOfficial/23974": "2026-12-27T18:24:59Z",
+    "https://t.me/KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
