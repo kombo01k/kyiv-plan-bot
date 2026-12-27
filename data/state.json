@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-20": {
       "evening_2100": true,
@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T16:28:12Z",
+  "last_post_at": "2026-12-27T17:00:50Z",
   "published_36h": [
     {
       "id": "digest:2026-12-26:morning_0655",
@@ -472,22 +472,34 @@
       "telegram_message_id": 235,
       "title": "Атака на Київ 27 грудня: загинув один, троє постраждали, один у тяжкому стані",
       "url": "https://t.me/KyivCityOfficial/23968"
+    },
+    {
+      "id": "KyivCityOfficial/23972",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-27T17:00:50Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "27 грудня в Деснянському районі Києва ворожий БпЛА пошкодив фасад багатоповерхівки на 10–11 поверхах; екстрені служби працюють на місці.",
+      "telegram_message_id": 236,
+      "title": "Деснянський район: БпЛА зруйнував фасад багатоповерхівки на 10–11 поверхах",
+      "url": "https://t.me/KyivCityOfficial/23972"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 25,
+      "kyiv": 26,
       "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 23,
+      "kyiv_utility": 24,
       "ua_business": 5,
       "ua_laws": 7
     },
-    "kyiv_share": 0.6757,
-    "total_36h": 37,
-    "ukraine_share": 0.3243,
+    "kyiv_share": 0.6842,
+    "total_36h": 38,
+    "ukraine_share": 0.3158,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -527,6 +539,7 @@
     "KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
     "KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
+    "KyivCityOfficial/23972": "2026-12-27T17:00:50Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
@@ -547,7 +560,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/381236-u-myrhorodi-zhinka-vykradala-ihrashky-ta-statuetky-z-mohyl-zahyblykh-viiskovykh-iake-pokarannia-pryznachyv-sud": "2026-12-24T20:02:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
-    "https://sud.ua/uk/news/ukraine/381284-notariusam-blokuiut-dostup-do-reiestru-znyklykh-bezvisty-notarialna-palata-prosyt-zminyty-pravyla": "2026-12-24T16:35:06Z",
     "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
     "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku": "2026-12-25T16:02:39Z",
@@ -591,6 +603,7 @@
     "https://t.me/KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
     "https://t.me/KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "https://t.me/KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
+    "https://t.me/KyivCityOfficial/23972": "2026-12-27T17:00:50Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
