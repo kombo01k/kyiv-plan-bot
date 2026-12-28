@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-28T16:39:09Z",
+  "last_post_at": "2026-12-28T17:35:51Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-27:morning_0655",
-      "photo_source": "source_url",
-      "published_at": "2026-12-27T05:29:25Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "ОБСЄ: головування 2027–2030; Слов’янськ: авіаудар, загибла; Ер-Ріяд: перехоплення ракети, жертви",
-      "telegram_message_id": 221,
-      "title": "Ранковий дайджест Києва — головне",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf",
       "photo_source": "source_url",
@@ -424,27 +412,38 @@
       "telegram_message_id": 253,
       "title": "Біткоїн подешевшав на 4% після удару США по Кубі — до $47 678",
       "url": "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon",
+      "photo_source": "source_url",
+      "published_at": "2026-12-28T17:35:51Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Зеленський підписав закон про ратифікацію угоди, що дозволяє членам сімей українських дипломатів офіційно працювати в Молдові.",
+      "telegram_message_id": 254,
+      "title": "Родичі українських дипломатів зможуть офіційно працювати в Молдові: Зеленський підписав закон",
+      "url": "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 23,
-      "ukraine": 10
+      "kyiv": 22,
+      "ukraine": 11
     },
     "by_rubric": {
-      "kyiv_digest": 2,
+      "kyiv_digest": 1,
       "kyiv_utility": 21,
       "ua_business": 2,
-      "ua_laws": 8
+      "ua_laws": 9
     },
-    "kyiv_share": 0.697,
+    "kyiv_share": 0.6667,
     "total_36h": 33,
-    "ukraine_share": 0.303,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
     "KyivCityOfficial/23902": "2026-12-25T20:26:48Z",
     "KyivCityOfficial/23903": "2026-12-25T17:58:04Z",
     "KyivCityOfficial/23913": "2026-12-25T18:36:04Z",
@@ -511,7 +510,7 @@
     "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
-    "https://t.me/KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
+    "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://t.me/KyivCityOfficial/23902": "2026-12-25T20:26:48Z",
     "https://t.me/KyivCityOfficial/23903": "2026-12-25T17:58:04Z",
     "https://t.me/KyivCityOfficial/23913": "2026-12-25T18:36:04Z",
