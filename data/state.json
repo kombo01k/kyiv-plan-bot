@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-28T08:20:57Z",
+  "last_post_at": "2026-12-28T09:32:01Z",
   "published_36h": [
     {
       "id": "digest:2026-12-27:morning_0655",
@@ -328,27 +328,38 @@
       "telegram_message_id": 245,
       "title": "Митниця вдвічі знизила ціну на 108 пакетів Cartier і Tiffany — 12 тис. грн без прикрас",
       "url": "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy"
+    },
+    {
+      "id": "KyivCityOfficial/23990",
+      "photo_source": "source_url",
+      "published_at": "2026-12-28T09:32:01Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 29 до 31 грудня в Києві триватимуть сезонні ярмарки; комунальні ринки працюють за вказаними адресами, під час тривоги — в укриття.",
+      "telegram_message_id": 246,
+      "title": "29–31 грудня в Києві триватимуть сезонні ярмарки та працюватимуть комунальні ринки",
+      "url": "https://t.me/KyivCityOfficial/23990"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 18,
+      "kyiv": 19,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 16,
+      "kyiv_utility": 17,
       "ua_business": 1,
       "ua_laws": 6
     },
-    "kyiv_share": 0.72,
-    "total_36h": 25,
-    "ukraine_share": 0.28,
+    "kyiv_share": 0.7308,
+    "total_36h": 26,
+    "ukraine_share": 0.2692,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
@@ -386,6 +397,7 @@
     "KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
+    "KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
@@ -415,7 +427,6 @@
     "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
-    "https://t.me/KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "https://t.me/KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "https://t.me/KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "https://t.me/KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
@@ -453,6 +464,7 @@
     "https://t.me/KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "https://t.me/KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "https://t.me/KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
+    "https://t.me/KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
