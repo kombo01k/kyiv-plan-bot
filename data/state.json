@@ -1,10 +1,6 @@
 {
   "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
-    "2026-12-20": {
-      "evening_2100": true,
-      "morning_0655": true
-    },
     "2026-12-21": {
       "evening_2100": true,
       "morning_0655": true
@@ -24,167 +20,15 @@
     "2026-12-27": {
       "evening_2100": false,
       "morning_0655": true
+    },
+    "2026-12-28": {
+      "evening_2100": false,
+      "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-27T20:58:29Z",
+  "last_post_at": "2026-12-28T04:51:21Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23929",
-      "photo_source": "source_url",
-      "published_at": "2026-12-26T09:04:56Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Київ оперативно оновлює інформацію про наслідки атаки 26 грудня на kyivcity.gov.ua: пошкодження, постраждалі, робота служб.",
-      "telegram_message_id": 203,
-      "title": "Наслідки атаки 26 грудня: Київ оновлює дані на kyivcity.gov.ua",
-      "url": "https://t.me/KyivCityOfficial/23929"
-    },
-    {
-      "id": "KyivCityOfficial/23931",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T10:00:04Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "26 грудня о 09:56 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
-      "telegram_message_id": 204,
-      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23931"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381419-reiestratsiia-nerukhomosti-oformlenoi-do-2013-roku-miniust-poiasnyv-koly-zapyt-do-bti-ne-potriben",
-      "photo_source": "source_url",
-      "published_at": "2026-12-26T10:29:29Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Мін’юст роз’яснив: набуття права власності на нерухомість до 1 січня 2013 року саме по собі не є підставою для запиту до БТІ.",
-      "telegram_message_id": 205,
-      "title": "Мін’юст: набуття права власності на нерухомість до 2013 року не є підставою для запиту до БТІ",
-      "url": "https://sud.ua/uk/news/ukraine/381419-reiestratsiia-nerukhomosti-oformlenoi-do-2013-roku-miniust-poiasnyv-koly-zapyt-do-bti-ne-potriben"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu",
-      "photo_source": "source_url",
-      "published_at": "2026-12-26T11:00:24Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Єврокомісія оновила рекомендації щодо тимчасового захисту українців у ЄС: правило 90 днів у Шенгені та документи про законний виїзд з України.",
-      "telegram_message_id": 206,
-      "title": "Єврокомісія оновила рекомендації щодо тимчасового захисту: правило 90 днів і документи",
-      "url": "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu"
-    },
-    {
-      "id": "KyivCityOfficial/23933",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T11:28:11Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Через нічну атаку 26 грудня перекрито просп. Воскресенський в обох напрямках; 9 автобусів (№№ 21, 44, 46, 73, 101, 110, 114, 50-ТР, 30-ТР) курсують за зміненою схемою через вул. Миколи Кибальчича та вул. Райдужну.",
-      "telegram_message_id": 207,
-      "title": "Просп. Воскресенський перекрито: автобуси Києва змінили маршрути через нічну атаку",
-      "url": "https://t.me/KyivCityOfficial/23933"
-    },
-    {
-      "id": "KyivCityOfficial/23936",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T11:58:20Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "26 грудня в Дарницькому районі Києва впали уламки на відкритій території біля приватного сектору, сталося загоряння, постраждалих немає.",
-      "telegram_message_id": 208,
-      "title": "Дарницький район: падіння уламків спричинило загоряння, постраждалих немає",
-      "url": "https://t.me/KyivCityOfficial/23936"
-    },
-    {
-      "id": "KyivCityOfficial/23937",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T12:36:30Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "26 грудня в Солом’янському районі Києва уламки БпЛА впали біля 9-поверхівки, попередньо поранено жінку.",
-      "telegram_message_id": 209,
-      "title": "Солом’янський район: уламки БпЛА впали біля 9-поверхівки, попередньо поранено жінку",
-      "url": "https://t.me/KyivCityOfficial/23937"
-    },
-    {
-      "id": "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-26T13:35:48Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "Господарський суд Києва зобов’язав «Укренерго» сплатити «Укргідроенерго» понад 6,12 млрд грн за балансуючу електроенергію (лютий–червень 2026), виконання відстрочено, триває апеляція.",
-      "telegram_message_id": 210,
-      "title": "Суд зобов’язав «Укренерго» сплатити «Укргідроенерго» понад 6,12 млрд грн",
-      "url": "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/"
-    },
-    {
-      "id": "KyivCityOfficial/23935",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T14:21:47Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "26 грудня уламки БпЛА впали в Солом’янському та Дніпровському районах Києва, а також у воду біля Південного мосту; попередньо без постраждалих.",
-      "telegram_message_id": 211,
-      "title": "Уламки БпЛА впали в Солом’янському та Дніпровському районах Києва, ще один — у воду біля Південного мосту",
-      "url": "https://t.me/KyivCityOfficial/23935"
-    },
-    {
-      "id": "KyivCityOfficial/23930",
-      "photo_source": "source_url",
-      "published_at": "2026-12-26T14:57:26Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "26 грудня після нічної атаки в Києві відновлюють водопостачання та енергопостачання; вода зникла о 02:34 на лівому березі та частині правого, 9 автобусів змінили маршрути через перекриття просп. Воскресенського.",
-      "telegram_message_id": 212,
-      "title": "Київ відновлює воду й енергопостачання після ракетної атаки: комунальники працюють на об’єктах",
-      "url": "https://t.me/KyivCityOfficial/23930"
-    },
-    {
-      "id": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-26T15:24:33Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "25 грудня середні ціни на пальне в Україні знизилися на 1,63–1,85 грн/л: А-95 — 74,17 грн/л, дизель — 86,41 грн/л, автогаз — 54,37 грн/л.",
-      "telegram_message_id": 213,
-      "title": "АЗС скинули ціни на пальне: бензин, дизель і газ подешевшали на 1,63–1,85 грн/л",
-      "url": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/"
-    },
-    {
-      "id": "KyivCityOfficial/23928",
-      "photo_source": "generated",
-      "published_at": "2026-12-26T15:56:53Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Атака на Київ 26 грудня: 14 постраждалих, 11 госпіталізовані, семеро у тяжкому стані, один помер у лікарні.",
-      "telegram_message_id": 214,
-      "title": "Атака на Київ: 14 постраждалих, 11 госпіталізовані, семеро — у тяжкому стані",
-      "url": "https://t.me/KyivCityOfficial/23928"
-    },
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud",
-      "photo_source": "source_url",
-      "published_at": "2026-12-26T16:25:36Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд відмовив працівнику меткомбінату у скасуванні мобілізації: бронювання анулювали за заявою роботодавця за 3 дні до призову.",
-      "telegram_message_id": 215,
-      "title": "Суд відмовив у звільненні з військової служби: бронювання анулювали за 3 дні до мобілізації",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud"
-    },
     {
       "id": "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/",
       "photo_source": "source_url",
@@ -496,22 +340,34 @@
       "telegram_message_id": 241,
       "title": "Суд зобов’язав ТЦК прибрати з «Резерву+» чоловіка, виключеного з обліку у 2022 році",
       "url": "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru"
+    },
+    {
+      "id": "digest:2026-12-28:morning_0655",
+      "photo_source": "source_url",
+      "published_at": "2026-12-28T04:51:21Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Київ: вода частково, вибух уночі; Запоріжжя: завали після удару",
+      "telegram_message_id": 242,
+      "title": "Ранковий дайджест Києва — головне",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 25,
-      "ukraine": 14
+      "kyiv": 18,
+      "ukraine": 9
     },
     "by_rubric": {
-      "kyiv_digest": 1,
-      "kyiv_utility": 24,
-      "ua_business": 5,
-      "ua_laws": 9
+      "kyiv_digest": 2,
+      "kyiv_utility": 16,
+      "ua_business": 3,
+      "ua_laws": 6
     },
-    "kyiv_share": 0.641,
-    "total_36h": 39,
-    "ukraine_share": 0.359,
+    "kyiv_share": 0.6667,
+    "total_36h": 27,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -556,6 +412,7 @@
     "KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
+    "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
     "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/": "2026-12-27T08:31:57Z",
     "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/": "2026-12-26T18:25:03Z",
@@ -649,6 +506,20 @@
     "https://t.me/suspilnenews/81695": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81696": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81697": "2026-12-27T05:29:25Z",
+    "https://t.me/suspilnenews/81730": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81731": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81732": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81733": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81734": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81735": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81736": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81737": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81738": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81739": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81740": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81742": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81743": "2026-12-28T04:51:21Z",
+    "https://t.me/suspilnenews/81744": "2026-12-28T04:51:21Z",
     "suspilnenews/81605": "2026-12-26T05:26:29Z",
     "suspilnenews/81606": "2026-12-26T05:26:29Z",
     "suspilnenews/81607": "2026-12-26T05:26:29Z",
@@ -677,6 +548,20 @@
     "suspilnenews/81694": "2026-12-27T05:29:25Z",
     "suspilnenews/81695": "2026-12-27T05:29:25Z",
     "suspilnenews/81696": "2026-12-27T05:29:25Z",
-    "suspilnenews/81697": "2026-12-27T05:29:25Z"
+    "suspilnenews/81697": "2026-12-27T05:29:25Z",
+    "suspilnenews/81730": "2026-12-28T04:51:21Z",
+    "suspilnenews/81731": "2026-12-28T04:51:21Z",
+    "suspilnenews/81732": "2026-12-28T04:51:21Z",
+    "suspilnenews/81733": "2026-12-28T04:51:21Z",
+    "suspilnenews/81734": "2026-12-28T04:51:21Z",
+    "suspilnenews/81735": "2026-12-28T04:51:21Z",
+    "suspilnenews/81736": "2026-12-28T04:51:21Z",
+    "suspilnenews/81737": "2026-12-28T04:51:21Z",
+    "suspilnenews/81738": "2026-12-28T04:51:21Z",
+    "suspilnenews/81739": "2026-12-28T04:51:21Z",
+    "suspilnenews/81740": "2026-12-28T04:51:21Z",
+    "suspilnenews/81742": "2026-12-28T04:51:21Z",
+    "suspilnenews/81743": "2026-12-28T04:51:21Z",
+    "suspilnenews/81744": "2026-12-28T04:51:21Z"
   }
 }
