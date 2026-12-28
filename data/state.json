@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-28T06:54:32Z",
+  "last_post_at": "2026-12-28T08:20:57Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy",
-      "photo_source": "source_url",
-      "published_at": "2026-12-26T19:56:16Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Сергій Ребров погодив умови контракту з «Аль-Вахдою» з Абу-Дабі до червня 2028 року; офіційного оголошення ще немає.",
-      "telegram_message_id": 220,
-      "title": "Ребров погодив умови контракту з «Аль-Вахдою» з Абу-Дабі — клуб може очолити до червня 2028 року",
-      "url": "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy"
-    },
     {
       "id": "digest:2026-12-27:morning_0655",
       "photo_source": "source_url",
@@ -328,6 +316,18 @@
       "telegram_message_id": 244,
       "title": "Оболонський район: влучання на територію гаражного кооперативу, екстрені служби прямують на місце",
       "url": "https://t.me/KyivCityOfficial/23987"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy",
+      "photo_source": "source_url",
+      "published_at": "2026-12-28T08:20:57Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Українська митниця вдвічі знизила стартову ціну лота зі 108 пакетів, мішечків і сертифікатів Cartier та Tiffany — до 12 тис. грн, без прикрас; попередні два аукціони не відбулися.",
+      "telegram_message_id": 245,
+      "title": "Митниця вдвічі знизила ціну на 108 пакетів Cartier і Tiffany — 12 тис. грн без прикрас",
+      "url": "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy"
     }
   ],
   "quota_stats": {
@@ -401,7 +401,6 @@
     "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
-    "https://sud.ua/uk/news/photo/381310-ukrposhta-peretvoryla-rozpys-volodymyrskoho-soboru-na-rizdvianu-marku-iakyi-vyhliad-vona-maie": "2026-12-25T07:56:29Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
@@ -415,6 +414,7 @@
     "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu": "2026-12-26T11:00:24Z",
     "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
+    "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://t.me/KyivCityOfficial/23871": "2026-12-25T08:44:11Z",
     "https://t.me/KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "https://t.me/KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
