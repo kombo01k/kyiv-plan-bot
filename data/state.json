@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-28T09:32:01Z",
+  "last_post_at": "2026-12-28T10:42:30Z",
   "published_36h": [
     {
       "id": "digest:2026-12-27:morning_0655",
@@ -340,27 +340,38 @@
       "telegram_message_id": 246,
       "title": "29–31 грудня в Києві триватимуть сезонні ярмарки та працюватимуть комунальні ринки",
       "url": "https://t.me/KyivCityOfficial/23990"
+    },
+    {
+      "id": "KyivCityOfficial/23992",
+      "photo_source": "generated",
+      "published_at": "2026-12-28T10:42:30Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "28 грудня о 10:40 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
+      "telegram_message_id": 247,
+      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/23992"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
+      "kyiv": 20,
       "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 17,
+      "kyiv_utility": 18,
       "ua_business": 1,
       "ua_laws": 6
     },
-    "kyiv_share": 0.7308,
-    "total_36h": 26,
-    "ukraine_share": 0.2692,
+    "kyiv_share": 0.7407,
+    "total_36h": 27,
+    "ukraine_share": 0.2593,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
     "KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
@@ -398,6 +409,7 @@
     "KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
     "KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
+    "KyivCityOfficial/23992": "2026-12-28T10:42:30Z",
     "digest:2026-12-26:morning_0655": "2026-12-26T05:26:29Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
@@ -409,7 +421,6 @@
     "https://epravda.com.ua/finances/viyskovim-zatrimuvali-doplati-do-11-misyaciv-829115/": "2026-12-26T18:24:49Z",
     "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/": "2026-12-26T18:24:25Z",
     "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/": "2026-12-26T16:59:21Z",
-    "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/": "2026-12-25T09:37:46Z",
     "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
@@ -427,7 +438,6 @@
     "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
-    "https://t.me/KyivCityOfficial/23872": "2026-12-25T10:34:52Z",
     "https://t.me/KyivCityOfficial/23873": "2026-12-25T12:04:16Z",
     "https://t.me/KyivCityOfficial/23878": "2026-12-25T14:13:39Z",
     "https://t.me/KyivCityOfficial/23896": "2026-12-25T17:04:53Z",
@@ -465,6 +475,7 @@
     "https://t.me/KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "https://t.me/KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
     "https://t.me/KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
+    "https://t.me/KyivCityOfficial/23992": "2026-12-28T10:42:30Z",
     "https://t.me/suspilnenews/81605": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81606": "2026-12-26T05:26:29Z",
     "https://t.me/suspilnenews/81607": "2026-12-26T05:26:29Z",
