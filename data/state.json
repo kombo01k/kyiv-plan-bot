@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-28T19:38:35Z",
+  "last_post_at": "2026-12-28T20:27:40Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23948",
-      "photo_source": "generated",
-      "published_at": "2026-12-27T07:42:32Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "27 грудня о 07:25 у Києві оголошено відбій повітряної тривоги.",
-      "telegram_message_id": 223,
-      "title": "Київ: відбій повітряної тривоги",
-      "url": "https://t.me/KyivCityOfficial/23948"
-    },
     {
       "id": "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/",
       "photo_source": "source_url",
@@ -436,27 +424,38 @@
       "telegram_message_id": 256,
       "title": "Вечірній дайджест — головне на 28 грудня",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi",
+      "photo_source": "source_url",
+      "published_at": "2026-12-28T20:27:40Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 2026 року українці можуть дистанційно розривати шлюб, оформлювати європротокол та подавати судові виконавчі документи онлайн.",
+      "telegram_message_id": 257,
+      "title": "Розлучення, ДТП і судові документи: що змінилося для українців у 2026 році",
+      "url": "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 23,
-      "ukraine": 11
+      "kyiv": 22,
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 21,
+      "kyiv_utility": 20,
       "ua_business": 2,
-      "ua_laws": 9
+      "ua_laws": 10
     },
-    "kyiv_share": 0.6765,
+    "kyiv_share": 0.6471,
     "total_36h": 34,
-    "ukraine_share": 0.3235,
+    "ukraine_share": 0.3529,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23902": "2026-12-25T20:26:48Z",
     "KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
     "KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
@@ -520,9 +519,9 @@
     "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu": "2026-12-26T11:00:24Z",
     "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
+    "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
-    "https://t.me/KyivCityOfficial/23902": "2026-12-25T20:26:48Z",
     "https://t.me/KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
     "https://t.me/KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
