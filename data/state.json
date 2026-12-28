@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-28T14:43:09Z",
+  "last_post_at": "2026-12-28T15:38:52Z",
   "published_36h": [
     {
       "id": "digest:2026-12-27:morning_0655",
@@ -400,22 +400,34 @@
       "telegram_message_id": 251,
       "title": "Штраф 340 грн за швидкість: суд визнав TruCam доказом попри заяву водія про поліцейського на ходу",
       "url": "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud"
+    },
+    {
+      "id": "KyivCityOfficial/23989",
+      "photo_source": "generated",
+      "published_at": "2026-12-28T15:38:52Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "28 грудня в Києві ожеледиця, I рівень небезпеки, температура 0–2° тепла, туман і мокрий сніг.",
+      "telegram_message_id": 252,
+      "title": "28 грудня в Києві ожеледиця: I рівень небезпеки, 0–2° тепла",
+      "url": "https://t.me/KyivCityOfficial/23989"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 22,
+      "kyiv": 23,
       "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 20,
+      "kyiv_utility": 21,
       "ua_business": 1,
       "ua_laws": 8
     },
-    "kyiv_share": 0.7097,
-    "total_36h": 31,
-    "ukraine_share": 0.2903,
+    "kyiv_share": 0.7188,
+    "total_36h": 32,
+    "ukraine_share": 0.2812,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -454,7 +466,9 @@
     "KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
+    "KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
+    "KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
     "KyivCityOfficial/23992": "2026-12-28T10:42:30Z",
     "KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
     "KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
@@ -474,7 +488,6 @@
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
     "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven": "2026-12-28T11:37:29Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
-    "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
     "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru": "2026-12-27T20:58:29Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
@@ -520,7 +533,9 @@
     "https://t.me/KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "https://t.me/KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "https://t.me/KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
+    "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "https://t.me/KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
+    "https://t.me/KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
     "https://t.me/KyivCityOfficial/23992": "2026-12-28T10:42:30Z",
     "https://t.me/KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
     "https://t.me/KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
