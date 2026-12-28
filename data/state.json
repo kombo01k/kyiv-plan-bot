@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-28T10:42:30Z",
+  "last_post_at": "2026-12-28T11:37:29Z",
   "published_36h": [
     {
       "id": "digest:2026-12-27:morning_0655",
@@ -352,22 +352,34 @@
       "telegram_message_id": 247,
       "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/23992"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven",
+      "photo_source": "source_url",
+      "published_at": "2026-12-28T11:37:29Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Кабмін запровадив дворічний експеримент із грантами до 40 млн грн для університетських лабораторій робототехніки, зокрема приватних вишів; за неефективність грант можуть вимагати повернути протягом тижня.",
+      "telegram_message_id": 248,
+      "title": "Кабмін запровадив гранти до 40 млн грн на університетські лабораторії робототехніки",
+      "url": "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 20,
-      "ukraine": 7
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 18,
       "ua_business": 1,
-      "ua_laws": 6
+      "ua_laws": 7
     },
-    "kyiv_share": 0.7407,
-    "total_36h": 27,
-    "ukraine_share": 0.2593,
+    "kyiv_share": 0.7143,
+    "total_36h": 28,
+    "ukraine_share": 0.2857,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -424,13 +436,13 @@
     "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
+    "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven": "2026-12-28T11:37:29Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381357-ukrainets-iakyi-kynuv-kamenem-u-ridkisnoho-tiulenia-na-havaiakh-vyznav-provynu-iake-pokarannia-zahrozhuie": "2026-12-25T15:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
     "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru": "2026-12-27T20:58:29Z",
     "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom": "2026-12-27T17:55:16Z",
     "https://sud.ua/uk/news/ukraine/381328-z-1-sichnia-zroste-vartist-blankiv-notarialnykh-dokumentiv-skilky-vony-koshtuvatymut": "2026-12-25T13:23:16Z",
-    "https://sud.ua/uk/news/ukraine/381332-iak-zmusyty-shi-pratsiuvaty-na-advokata-pravyla-efektyvnykh-zapytiv-ta-zakhystu-danykh": "2026-12-25T11:29:23Z",
     "https://sud.ua/uk/news/ukraine/381362-v-ukraini-zminiat-pravyla-otsinky-vzhyvanykh-avtomobiliv-iak-vyznachatymut-vartist-mashyn-z-2027-roku": "2026-12-25T16:02:39Z",
     "https://sud.ua/uk/news/ukraine/381412-u-kyievi-vsi-ukryttia-zibraly-na-odnii-mapi-iak-znaity-naiblyzhche-pid-chas-tryvohy": "2026-12-25T18:36:10Z",
     "https://sud.ua/uk/news/ukraine/381419-reiestratsiia-nerukhomosti-oformlenoi-do-2013-roku-miniust-poiasnyv-koly-zapyt-do-bti-ne-potriben": "2026-12-26T10:29:29Z",
