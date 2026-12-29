@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T11:14:31Z",
+  "last_post_at": "2026-12-29T12:06:39Z",
   "published_36h": [
     {
       "id": "digest:2026-12-28:morning_0655",
@@ -276,31 +276,41 @@
       "telegram_message_id": 262,
       "title": "60 років у 2027-му: чи виключать з військового обліку автоматично",
       "url": "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny",
+      "photo_source": "source_url",
+      "published_at": "2026-12-29T12:06:39Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Мінсоцполітики пропонує продовжити понижувальні коефіцієнти для військових пенсій у 2027 році; виплата залежатиме від Реєстру ветеранів війни, обмеження не торкнуться безпосередніх учасників бойових дій.",
+      "telegram_message_id": 263,
+      "title": "Мінсоцполітики пропонує продовжити понижувальні коефіцієнти для військових пенсій на 2027 рік",
+      "url": "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 9,
-      "ukraine": 12
+      "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 7,
       "ua_business": 1,
-      "ua_laws": 11
+      "ua_laws": 12
     },
-    "kyiv_share": 0.4286,
-    "total_36h": 21,
-    "ukraine_share": 0.5714,
+    "kyiv_share": 0.4091,
+    "total_36h": 22,
+    "ukraine_share": 0.5909,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
-    "KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
-    "KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
@@ -327,6 +337,7 @@
     "KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
     "KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
+    "KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
@@ -347,6 +358,7 @@
     "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku": "2026-12-29T07:00:17Z",
     "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
     "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty": "2026-12-29T05:39:01Z",
+    "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
     "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru": "2026-12-27T20:58:29Z",
@@ -361,9 +373,7 @@
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
     "https://t.me/KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "https://t.me/KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
-    "https://t.me/KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
     "https://t.me/KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
-    "https://t.me/KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "https://t.me/KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "https://t.me/KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "https://t.me/KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
@@ -390,6 +400,7 @@
     "https://t.me/KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
     "https://t.me/KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
+    "https://t.me/KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
     "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81682": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81683": "2026-12-27T05:29:25Z",
