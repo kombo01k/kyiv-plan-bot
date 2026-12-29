@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T09:19:35Z",
+  "last_post_at": "2026-12-29T11:14:31Z",
   "published_36h": [
     {
       "id": "digest:2026-12-28:morning_0655",
@@ -264,22 +264,34 @@
       "telegram_message_id": 261,
       "title": "Еспресо в Україні подорожчало більш ніж удвічі за 5 років: щоденна кава — понад 1400 грн на місяць",
       "url": "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche"
+    },
+    {
+      "id": "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk",
+      "photo_source": "source_url",
+      "published_at": "2026-12-29T11:14:31Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Чоловікам, яким у 2027 році виповниться 60, автоматичне виключення з військового обліку не гарантоване — потрібно звернутися до ТЦК.",
+      "telegram_message_id": 262,
+      "title": "60 років у 2027-му: чи виключать з військового обліку автоматично",
+      "url": "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 9,
-      "ukraine": 11
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 7,
       "ua_business": 1,
-      "ua_laws": 10
+      "ua_laws": 11
     },
-    "kyiv_share": 0.45,
-    "total_36h": 20,
-    "ukraine_share": 0.55,
+    "kyiv_share": 0.4286,
+    "total_36h": 21,
+    "ukraine_share": 0.5714,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -287,7 +299,6 @@
     "KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
     "KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
-    "KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
     "KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
     "KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
@@ -331,6 +342,7 @@
     "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
+    "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
     "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven": "2026-12-28T11:37:29Z",
     "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku": "2026-12-29T07:00:17Z",
     "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
@@ -341,8 +353,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
     "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom": "2026-12-27T17:55:16Z",
-    "https://sud.ua/uk/news/ukraine/381419-reiestratsiia-nerukhomosti-oformlenoi-do-2013-roku-miniust-poiasnyv-koly-zapyt-do-bti-ne-potriben": "2026-12-26T10:29:29Z",
-    "https://sud.ua/uk/news/ukraine/381427-zakonnyi-vyizd-z-ukrainy-ta-pravylo-90-dniv-ievrokomisiia-onovyla-rekomendatsii-shchodo-tymchasovoho-zakhystu": "2026-12-26T11:00:24Z",
     "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
@@ -352,7 +362,6 @@
     "https://t.me/KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "https://t.me/KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
     "https://t.me/KyivCityOfficial/23933": "2026-12-26T11:28:11Z",
-    "https://t.me/KyivCityOfficial/23934": "2026-12-26T11:00:19Z",
     "https://t.me/KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
     "https://t.me/KyivCityOfficial/23936": "2026-12-26T11:58:20Z",
     "https://t.me/KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
