@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-22": {
       "evening_2100": true,
@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T15:13:13Z",
+  "last_post_at": "2026-12-29T16:13:46Z",
   "published_36h": [
     {
       "id": "digest:2026-12-28:morning_0655",
@@ -324,27 +324,38 @@
       "telegram_message_id": 266,
       "title": "Зелена лінія метро: рух до «Славутича» відновлено, але без пересадки на правий берег",
       "url": "https://t.me/KyivCityOfficial/24028"
+    },
+    {
+      "id": "KyivCityOfficial/24037",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-29T16:13:46Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "29 грудня о 16:12 рух поїздів на «червоній» лінії метро Києва відновлено у звичайному режимі.",
+      "telegram_message_id": 267,
+      "title": "Червона лінія метро Києва: рух поїздів відновлено у звичайному режимі",
+      "url": "https://t.me/KyivCityOfficial/24037"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
+      "kyiv": 13,
       "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 10,
+      "kyiv_utility": 11,
       "ua_business": 1,
       "ua_laws": 12
     },
-    "kyiv_share": 0.48,
-    "total_36h": 25,
-    "ukraine_share": 0.52,
+    "kyiv_share": 0.5,
+    "total_36h": 26,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
@@ -374,6 +385,7 @@
     "KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
+    "KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
@@ -381,7 +393,6 @@
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
     "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/": "2026-12-27T08:31:57Z",
     "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/": "2026-12-26T18:25:03Z",
-    "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/": "2026-12-26T15:24:33Z",
     "https://epravda.com.ua/finances/viyskovim-zatrimuvali-doplati-do-11-misyaciv-829115/": "2026-12-26T18:24:49Z",
     "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/": "2026-12-26T18:24:25Z",
     "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/": "2026-12-26T16:59:21Z",
@@ -406,7 +417,6 @@
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
-    "https://t.me/KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "https://t.me/KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "https://t.me/KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "https://t.me/KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
@@ -436,6 +446,7 @@
     "https://t.me/KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "https://t.me/KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "https://t.me/KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
+    "https://t.me/KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81682": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81683": "2026-12-27T05:29:25Z",
