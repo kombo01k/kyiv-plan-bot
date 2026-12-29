@@ -23,32 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T05:39:01Z",
+  "last_post_at": "2026-12-29T07:00:17Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom",
-      "photo_source": "source_url",
-      "published_at": "2026-12-27T17:55:16Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Wizz Air може штрафувати пасажирів, які проносять подушку на шиї як окремий багаж.",
-      "telegram_message_id": 237,
-      "title": "Wizz Air може розцінити подушку на шиї як додатковий багаж: що перевірити перед польотом",
-      "url": "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom"
-    },
-    {
-      "id": "KyivCityOfficial/23974",
-      "photo_source": "generated",
-      "published_at": "2026-12-27T18:24:59Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Атака на Київ 27 грудня: 6 постраждалих, троє в стаціонарах, один у тяжкому стані.",
-      "telegram_message_id": 238,
-      "title": "У Києві 6 постраждалих, троє — в лікарнях, один — у тяжкому стані",
-      "url": "https://t.me/KyivCityOfficial/23974"
-    },
     {
       "id": "KyivCityOfficial/23976",
       "photo_source": "generated",
@@ -288,27 +264,38 @@
       "telegram_message_id": 258,
       "title": "Суд визнав незаконною мобілізацію студента: відстрочка діяла попри зникнення з реєстру",
       "url": "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku",
+      "photo_source": "source_url",
+      "published_at": "2026-12-29T07:00:17Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Через блекаут, зупинку метро чи пошкоджений міст неявка працівника не є прогулом — звільнити за ст. 40 КЗпП не можна.",
+      "telegram_message_id": 259,
+      "title": "Прогул через блекаут чи зруйнований міст: чи можна звільнити працівника",
+      "url": "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
+      "kyiv": 11,
       "ukraine": 10
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 10,
+      "kyiv_utility": 9,
       "ua_business": 1,
       "ua_laws": 9
     },
-    "kyiv_share": 0.5455,
-    "total_36h": 22,
-    "ukraine_share": 0.4545,
+    "kyiv_share": 0.5238,
+    "total_36h": 21,
+    "ukraine_share": 0.4762,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
     "KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
@@ -360,6 +347,7 @@
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
     "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven": "2026-12-28T11:37:29Z",
+    "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku": "2026-12-29T07:00:17Z",
     "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty": "2026-12-29T05:39:01Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
@@ -374,7 +362,6 @@
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
-    "https://t.me/KyivCityOfficial/23921": "2026-12-26T06:08:57Z",
     "https://t.me/KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
     "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "https://t.me/KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
