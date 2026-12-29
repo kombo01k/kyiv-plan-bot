@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T17:14:28Z",
+  "last_post_at": "2026-12-29T18:04:19Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23985",
-      "photo_source": "generated",
-      "published_at": "2026-12-28T05:44:48Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "28 грудня о 05:32 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
-      "telegram_message_id": 243,
-      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23985"
-    },
     {
       "id": "KyivCityOfficial/23987",
       "photo_source": "generated",
@@ -336,6 +324,18 @@
       "telegram_message_id": 268,
       "title": "Червона лінія метро: поїзди до центру курсують до «Вокзальної» замість «Університету»",
       "url": "https://t.me/KyivCityOfficial/24035"
+    },
+    {
+      "id": "KyivCityOfficial/24027",
+      "photo_source": "source_url",
+      "published_at": "2026-12-29T18:04:19Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 2 до 31 січня 2027 року в Києві працюватимуть 73 пункти прийому живих хвойних дерев без прикрас; тріску використають для мульчування молодих дерев.",
+      "telegram_message_id": 269,
+      "title": "73 пункти прийому ялинок відкриють у Києві 2–31 січня: куди нести дерево",
+      "url": "https://t.me/KyivCityOfficial/24027"
     }
   ],
   "quota_stats": {
@@ -356,8 +356,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
-    "KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
     "KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
@@ -382,6 +380,7 @@
     "KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
+    "KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
     "KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
@@ -416,8 +415,6 @@
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
-    "https://t.me/KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
-    "https://t.me/KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "https://t.me/KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
     "https://t.me/KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "https://t.me/KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
@@ -442,6 +439,7 @@
     "https://t.me/KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "https://t.me/KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
+    "https://t.me/KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
     "https://t.me/KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "https://t.me/KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "https://t.me/KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
