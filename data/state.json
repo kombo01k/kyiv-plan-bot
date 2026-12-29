@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T19:24:22Z",
+  "last_post_at": "2026-12-29T20:11:53Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy",
@@ -340,22 +340,34 @@
       "telegram_message_id": 270,
       "title": "Вечірній дайджест Києва — головне на 29 грудня",
       "url": "https://t.me/suspilnenews"
+    },
+    {
+      "id": "KyivCityOfficial/24039",
+      "photo_source": "generated",
+      "published_at": "2026-12-29T20:11:53Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "29 грудня о 20:04 у Києві оголошено відбій повітряної тривоги; заклик стежити за повідомленнями та повертатися в укриття у разі повторного сигналу.",
+      "telegram_message_id": 271,
+      "title": "Київ: відбій повітряної тривоги",
+      "url": "https://t.me/KyivCityOfficial/24039"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 13,
+      "kyiv": 14,
       "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 11,
+      "kyiv_utility": 12,
       "ua_business": 1,
       "ua_laws": 12
     },
-    "kyiv_share": 0.5,
-    "total_36h": 26,
-    "ukraine_share": 0.5,
+    "kyiv_share": 0.5185,
+    "total_36h": 27,
+    "ukraine_share": 0.4815,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -390,6 +402,7 @@
     "KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
     "KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
+    "KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
@@ -404,7 +417,6 @@
     "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
     "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty": "2026-12-29T05:39:01Z",
     "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
-    "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru": "2026-12-27T20:58:29Z",
     "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
@@ -445,6 +457,7 @@
     "https://t.me/KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
     "https://t.me/KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "https://t.me/KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
+    "https://t.me/KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81682": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81683": "2026-12-27T05:29:25Z",
