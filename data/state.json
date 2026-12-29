@@ -20,23 +20,15 @@
     "2026-12-28": {
       "evening_2100": true,
       "morning_0655": true
+    },
+    "2026-12-29": {
+      "evening_2100": true,
+      "morning_0655": false
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T18:04:19Z",
+  "last_post_at": "2026-12-29T19:24:22Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23987",
-      "photo_source": "generated",
-      "published_at": "2026-12-28T06:54:32Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "28 грудня в Оболонському районі Києва влучання на територію гаражного кооперативу, екстрені служби на місці.",
-      "telegram_message_id": 244,
-      "title": "Оболонський район: влучання на територію гаражного кооперативу, екстрені служби прямують на місце",
-      "url": "https://t.me/KyivCityOfficial/23987"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy",
       "photo_source": "source_url",
@@ -336,6 +328,18 @@
       "telegram_message_id": 269,
       "title": "73 пункти прийому ялинок відкриють у Києві 2–31 січня: куди нести дерево",
       "url": "https://t.me/KyivCityOfficial/24027"
+    },
+    {
+      "id": "digest:2026-12-29:evening_2100",
+      "photo_source": "source_url",
+      "published_at": "2026-12-29T19:24:22Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Аварійні відключення 30 грудня, ППО збила 130 дронів, домовленості про ракети для Patriot",
+      "telegram_message_id": 270,
+      "title": "Вечірній дайджест Києва — головне на 29 грудня",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
@@ -344,8 +348,8 @@
       "ukraine": 13
     },
     "by_rubric": {
-      "kyiv_digest": 1,
-      "kyiv_utility": 12,
+      "kyiv_digest": 2,
+      "kyiv_utility": 11,
       "ua_business": 1,
       "ua_laws": 12
     },
@@ -389,13 +393,9 @@
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
+    "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/": "2026-12-28T16:39:09Z",
-    "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
     "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/": "2026-12-27T08:31:57Z",
-    "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/": "2026-12-26T18:25:03Z",
-    "https://epravda.com.ua/finances/viyskovim-zatrimuvali-doplati-do-11-misyaciv-829115/": "2026-12-26T18:24:49Z",
-    "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/": "2026-12-26T18:24:25Z",
-    "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
@@ -489,6 +489,16 @@
     "https://t.me/suspilnenews/81793": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81794": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81795": "2026-12-28T19:38:35Z",
+    "https://t.me/suspilnenews/81829": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81836": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81839": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81840": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81841": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81842": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81843": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81844": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81846": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81853": "2026-12-29T19:24:22Z",
     "suspilnenews/81681": "2026-12-27T05:29:25Z",
     "suspilnenews/81682": "2026-12-27T05:29:25Z",
     "suspilnenews/81683": "2026-12-27T05:29:25Z",
@@ -532,6 +542,16 @@
     "suspilnenews/81792": "2026-12-28T19:38:35Z",
     "suspilnenews/81793": "2026-12-28T19:38:35Z",
     "suspilnenews/81794": "2026-12-28T19:38:35Z",
-    "suspilnenews/81795": "2026-12-28T19:38:35Z"
+    "suspilnenews/81795": "2026-12-28T19:38:35Z",
+    "suspilnenews/81829": "2026-12-29T19:24:22Z",
+    "suspilnenews/81836": "2026-12-29T19:24:22Z",
+    "suspilnenews/81839": "2026-12-29T19:24:22Z",
+    "suspilnenews/81840": "2026-12-29T19:24:22Z",
+    "suspilnenews/81841": "2026-12-29T19:24:22Z",
+    "suspilnenews/81842": "2026-12-29T19:24:22Z",
+    "suspilnenews/81843": "2026-12-29T19:24:22Z",
+    "suspilnenews/81844": "2026-12-29T19:24:22Z",
+    "suspilnenews/81846": "2026-12-29T19:24:22Z",
+    "suspilnenews/81853": "2026-12-29T19:24:22Z"
   }
 }
