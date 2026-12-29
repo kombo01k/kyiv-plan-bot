@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T12:06:39Z",
+  "last_post_at": "2026-12-29T13:29:54Z",
   "published_36h": [
     {
       "id": "digest:2026-12-28:morning_0655",
@@ -288,22 +288,34 @@
       "telegram_message_id": 263,
       "title": "Мінсоцполітики пропонує продовжити понижувальні коефіцієнти для військових пенсій на 2027 рік",
       "url": "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny"
+    },
+    {
+      "id": "KyivCityOfficial/24029",
+      "photo_source": "generated",
+      "published_at": "2026-12-29T13:29:54Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "29 грудня о 13:21 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
+      "telegram_message_id": 264,
+      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/24029"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
+      "kyiv": 10,
       "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 7,
+      "kyiv_utility": 8,
       "ua_business": 1,
       "ua_laws": 12
     },
-    "kyiv_share": 0.4091,
-    "total_36h": 22,
-    "ukraine_share": 0.5909,
+    "kyiv_share": 0.4348,
+    "total_36h": 23,
+    "ukraine_share": 0.5652,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -311,7 +323,6 @@
     "KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
     "KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
-    "KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
@@ -338,6 +349,7 @@
     "KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
+    "KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
@@ -374,7 +386,6 @@
     "https://t.me/KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "https://t.me/KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
     "https://t.me/KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
-    "https://t.me/KyivCityOfficial/23937": "2026-12-26T12:36:30Z",
     "https://t.me/KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "https://t.me/KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "https://t.me/KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
@@ -401,6 +412,7 @@
     "https://t.me/KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "https://t.me/KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
+    "https://t.me/KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81682": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81683": "2026-12-27T05:29:25Z",
