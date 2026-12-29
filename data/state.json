@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T14:19:30Z",
+  "last_post_at": "2026-12-29T15:13:13Z",
   "published_36h": [
     {
       "id": "digest:2026-12-28:morning_0655",
@@ -312,29 +312,39 @@
       "telegram_message_id": 265,
       "title": "Дарницький район: падіння БпЛА на будівлю СТО, екстрені служби прямують на місце",
       "url": "https://t.me/KyivCityOfficial/24031"
+    },
+    {
+      "id": "KyivCityOfficial/24028",
+      "photo_source": "source_url",
+      "published_at": "2026-12-29T15:13:13Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "З 29 грудня на «зеленій» лінії метро Києва відновлено рух до «Славутича» за диспетчерським регулюванням, але ділянка «Славутич»–«Видубичі» закрита.",
+      "telegram_message_id": 266,
+      "title": "Зелена лінія метро: рух до «Славутича» відновлено, але без пересадки на правий берег",
+      "url": "https://t.me/KyivCityOfficial/24028"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
+      "kyiv": 12,
       "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 9,
+      "kyiv_utility": 10,
       "ua_business": 1,
       "ua_laws": 12
     },
-    "kyiv_share": 0.4583,
-    "total_36h": 24,
-    "ukraine_share": 0.5417,
+    "kyiv_share": 0.48,
+    "total_36h": 25,
+    "ukraine_share": 0.52,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
-    "KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
-    "KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
     "KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
@@ -361,6 +371,7 @@
     "KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
+    "KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
@@ -396,8 +407,6 @@
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
     "https://t.me/KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
-    "https://t.me/KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
-    "https://t.me/KyivCityOfficial/23935": "2026-12-26T14:21:47Z",
     "https://t.me/KyivCityOfficial/23941": "2026-12-26T17:26:11Z",
     "https://t.me/KyivCityOfficial/23943": "2026-12-26T17:55:01Z",
     "https://t.me/KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
@@ -424,6 +433,7 @@
     "https://t.me/KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "https://t.me/KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
+    "https://t.me/KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "https://t.me/KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "https://t.me/KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
     "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
