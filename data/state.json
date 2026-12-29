@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T13:29:54Z",
+  "last_post_at": "2026-12-29T14:19:30Z",
   "published_36h": [
     {
       "id": "digest:2026-12-28:morning_0655",
@@ -300,22 +300,34 @@
       "telegram_message_id": 264,
       "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/24029"
+    },
+    {
+      "id": "KyivCityOfficial/24031",
+      "photo_source": "generated",
+      "published_at": "2026-12-29T14:19:30Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "29 грудня в Дарницькому районі Києва БпЛА впав на будівлю СТО, екстрені служби на місці.",
+      "telegram_message_id": 265,
+      "title": "Дарницький район: падіння БпЛА на будівлю СТО, екстрені служби прямують на місце",
+      "url": "https://t.me/KyivCityOfficial/24031"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 10,
+      "kyiv": 11,
       "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 8,
+      "kyiv_utility": 9,
       "ua_business": 1,
       "ua_laws": 12
     },
-    "kyiv_share": 0.4348,
-    "total_36h": 23,
-    "ukraine_share": 0.5652,
+    "kyiv_share": 0.4583,
+    "total_36h": 24,
+    "ukraine_share": 0.5417,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -350,6 +362,7 @@
     "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
     "KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
+    "KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
@@ -357,7 +370,6 @@
     "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/": "2026-12-26T18:24:18Z",
     "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/": "2026-12-27T08:31:57Z",
     "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/": "2026-12-26T18:25:03Z",
-    "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/": "2026-12-26T13:35:48Z",
     "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/": "2026-12-26T15:24:33Z",
     "https://epravda.com.ua/finances/viyskovim-zatrimuvali-doplati-do-11-misyaciv-829115/": "2026-12-26T18:24:49Z",
     "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/": "2026-12-26T18:24:25Z",
@@ -413,6 +425,7 @@
     "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "https://t.me/KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
     "https://t.me/KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
+    "https://t.me/KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
     "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81682": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81683": "2026-12-27T05:29:25Z",
