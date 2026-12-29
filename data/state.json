@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T07:00:17Z",
+  "last_post_at": "2026-12-29T08:09:07Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/23976",
-      "photo_source": "generated",
-      "published_at": "2026-12-27T19:57:20Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "27 грудня о 19:34 у Києві оголошено відбій повітряної тривоги; заклик стежити за повідомленнями та повертатися в укриття у разі повторного сигналу.",
-      "telegram_message_id": 239,
-      "title": "Київ: відбій повітряної тривоги",
-      "url": "https://t.me/KyivCityOfficial/23976"
-    },
     {
       "id": "KyivCityOfficial/23973",
       "photo_source": "generated",
@@ -276,28 +264,39 @@
       "telegram_message_id": 259,
       "title": "Прогул через блекаут чи зруйнований міст: чи можна звільнити працівника",
       "url": "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu",
+      "photo_source": "source_url",
+      "published_at": "2026-12-29T08:09:07Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Верховний Суд: різниця у зразках підпису (кулькова vs чорнильна ручка) не доводить підробку заповіту; тягар доказування на позивачі.",
+      "telegram_message_id": 260,
+      "title": "Верховний Суд: підпис кульковою ручкою не доказ підробки заповіту",
+      "url": "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
-      "ukraine": 10
+      "kyiv": 10,
+      "ukraine": 11
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 9,
+      "kyiv_utility": 8,
       "ua_business": 1,
-      "ua_laws": 9
+      "ua_laws": 10
     },
-    "kyiv_share": 0.5238,
+    "kyiv_share": 0.4762,
     "total_36h": 21,
-    "ukraine_share": 0.4762,
+    "ukraine_share": 0.5238,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
-    "KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
     "KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
@@ -348,6 +347,7 @@
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
     "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven": "2026-12-28T11:37:29Z",
     "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku": "2026-12-29T07:00:17Z",
+    "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
     "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty": "2026-12-29T05:39:01Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
     "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
@@ -363,7 +363,6 @@
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://t.me/KyivCityOfficial/23924": "2026-12-26T08:13:50Z",
-    "https://t.me/KyivCityOfficial/23925": "2026-12-26T07:29:31Z",
     "https://t.me/KyivCityOfficial/23928": "2026-12-26T15:56:53Z",
     "https://t.me/KyivCityOfficial/23929": "2026-12-26T09:04:56Z",
     "https://t.me/KyivCityOfficial/23930": "2026-12-26T14:57:26Z",
