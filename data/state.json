@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-22": {
       "evening_2100": true,
@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T16:13:46Z",
+  "last_post_at": "2026-12-29T17:14:28Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-28:morning_0655",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T04:51:21Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Київ: вода частково, вибух уночі; Запоріжжя: завали після удару",
-      "telegram_message_id": 242,
-      "title": "Ранковий дайджест Києва — головне",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "KyivCityOfficial/23985",
       "photo_source": "generated",
@@ -336,6 +324,18 @@
       "telegram_message_id": 267,
       "title": "Червона лінія метро Києва: рух поїздів відновлено у звичайному режимі",
       "url": "https://t.me/KyivCityOfficial/24037"
+    },
+    {
+      "id": "KyivCityOfficial/24035",
+      "photo_source": "generated",
+      "published_at": "2026-12-29T17:14:28Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "29 грудня на «червоній» лінії метро Києва поїзди до центру курсують до «Вокзальної» замість «Університету».",
+      "telegram_message_id": 268,
+      "title": "Червона лінія метро: поїзди до центру курсують до «Вокзальної» замість «Університету»",
+      "url": "https://t.me/KyivCityOfficial/24035"
     }
   ],
   "quota_stats": {
@@ -344,8 +344,8 @@
       "ukraine": 13
     },
     "by_rubric": {
-      "kyiv_digest": 2,
-      "kyiv_utility": 11,
+      "kyiv_digest": 1,
+      "kyiv_utility": 12,
       "ua_business": 1,
       "ua_laws": 12
     },
@@ -385,6 +385,7 @@
     "KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
+    "KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
@@ -395,7 +396,6 @@
     "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/": "2026-12-26T18:25:03Z",
     "https://epravda.com.ua/finances/viyskovim-zatrimuvali-doplati-do-11-misyaciv-829115/": "2026-12-26T18:24:49Z",
     "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/": "2026-12-26T18:24:25Z",
-    "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/": "2026-12-26T16:59:21Z",
     "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/": "2026-12-26T18:24:57Z",
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
@@ -406,7 +406,6 @@
     "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty": "2026-12-29T05:39:01Z",
     "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
     "https://sud.ua/uk/news/sport/381455-serhii-rebrov-povertaietsia-do-trenerskoi-roboty-stalo-vidomo-iakyi-klub-mozhe-ocholyty-eksnastavnyk-zbirnoi-ukrainy": "2026-12-26T19:56:16Z",
-    "https://sud.ua/uk/news/sudova-praktyka/381449-pratsivnyku-metalurhiinoho-kombinatu-anuliuvaly-broniuvannia-za-zaiavoiu-robotodavtsia-a-cherez-try-dni-ioho-mobilizuvaly-shcho-vyrishyv-sud": "2026-12-26T16:25:36Z",
     "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru": "2026-12-27T20:58:29Z",
     "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
@@ -446,6 +445,7 @@
     "https://t.me/KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "https://t.me/KyivCityOfficial/24029": "2026-12-29T13:29:54Z",
     "https://t.me/KyivCityOfficial/24031": "2026-12-29T14:19:30Z",
+    "https://t.me/KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "https://t.me/KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
     "https://t.me/suspilnenews/81682": "2026-12-27T05:29:25Z",
