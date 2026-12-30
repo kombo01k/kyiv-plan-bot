@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T10:36:52Z",
+  "last_post_at": "2026-12-30T11:30:50Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty",
@@ -264,28 +264,38 @@
       "telegram_message_id": 277,
       "title": "Деснянський район: уламки БпЛА з нерозірваною бойовою частиною впали на відкритій території",
       "url": "https://t.me/KyivCityOfficial/24065"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol",
+      "photo_source": "source_url",
+      "published_at": "2026-12-30T11:30:50Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 1 січня 2027 року українці, які подорожують із дітьми до 16 років, отримають право на першочерговий прикордонний контроль; враховуватимуть вік дитини та склад пасажирів.",
+      "telegram_message_id": 278,
+      "title": "З 1 січня 2027 року на кордоні зміняться правила для українців із маленькими дітьми",
+      "url": "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 14,
-      "ukraine": 6
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 13,
       "ua_business": 0,
-      "ua_laws": 6
+      "ua_laws": 7
     },
-    "kyiv_share": 0.7,
-    "total_36h": 20,
-    "ukraine_share": 0.3,
+    "kyiv_share": 0.6667,
+    "total_36h": 21,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
-    "KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
     "KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
     "KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
@@ -339,8 +349,7 @@
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
-    "https://t.me/KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
-    "https://t.me/KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
+    "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
     "https://t.me/KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
     "https://t.me/KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
     "https://t.me/KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
