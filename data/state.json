@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T07:56:44Z",
+  "last_post_at": "2026-12-30T08:45:15Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T20:27:40Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "З 2026 року українці можуть дистанційно розривати шлюб, оформлювати європротокол та подавати судові виконавчі документи онлайн.",
-      "telegram_message_id": 257,
-      "title": "Розлучення, ДТП і судові документи: що змінилося для українців у 2026 році",
-      "url": "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi"
-    },
     {
       "id": "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty",
       "photo_source": "source_url",
@@ -240,22 +228,34 @@
       "telegram_message_id": 274,
       "title": "Київ: оголошено ракетну загрозу — негайно в укриття",
       "url": "https://t.me/KyivCityOfficial/24058"
+    },
+    {
+      "id": "KyivCityOfficial/24060",
+      "photo_source": "generated",
+      "published_at": "2026-12-30T08:45:15Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "30 грудня о 08:29 у Києві оголошено ракетну загрозу, заклик негайно пройти в укриття.",
+      "telegram_message_id": 275,
+      "title": "Київ: ракетна загроза — негайно в укриття цивільного захисту",
+      "url": "https://t.me/KyivCityOfficial/24060"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 11,
-      "ukraine": 7
+      "kyiv": 12,
+      "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 10,
+      "kyiv_utility": 11,
       "ua_business": 0,
-      "ua_laws": 7
+      "ua_laws": 6
     },
-    "kyiv_share": 0.6111,
+    "kyiv_share": 0.6667,
     "total_36h": 18,
-    "ukraine_share": 0.3889,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -293,11 +293,11 @@
     "KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
+    "KyivCityOfficial/24060": "2026-12-30T08:45:15Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/": "2026-12-28T16:39:09Z",
-    "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/": "2026-12-27T08:31:57Z",
     "https://sud.ua/uk/news/abroad/381503-dystantsiina-robota-v-ukraini-chy-mozhe-robotodavets-kontroliuvaty-mistse-perebuvannia-pratsivnyka": "2026-12-27T15:25:27Z",
     "https://sud.ua/uk/news/abroad/381504-ekspremierku-banhladesh-sheikh-khasinu-mozhut-zaareshtuvaty-odrazu-pislia-povernennia-z-indii": "2026-12-27T15:58:01Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
@@ -348,6 +348,7 @@
     "https://t.me/KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "https://t.me/KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "https://t.me/KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
+    "https://t.me/KyivCityOfficial/24060": "2026-12-30T08:45:15Z",
     "https://t.me/suspilnenews/81730": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81731": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81732": "2026-12-28T04:51:21Z",
