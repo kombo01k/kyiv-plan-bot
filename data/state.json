@@ -1,10 +1,6 @@
 {
   "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
-    "2026-12-22": {
-      "evening_2100": true,
-      "morning_0655": true
-    },
     "2026-12-23": {
       "evening_2100": true,
       "morning_0655": true
@@ -27,128 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-29T20:11:53Z",
+  "last_post_at": "2026-12-30T05:39:51Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T08:20:57Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Українська митниця вдвічі знизила стартову ціну лота зі 108 пакетів, мішечків і сертифікатів Cartier та Tiffany — до 12 тис. грн, без прикрас; попередні два аукціони не відбулися.",
-      "telegram_message_id": 245,
-      "title": "Митниця вдвічі знизила ціну на 108 пакетів Cartier і Tiffany — 12 тис. грн без прикрас",
-      "url": "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy"
-    },
-    {
-      "id": "KyivCityOfficial/23990",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T09:32:01Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "З 29 до 31 грудня в Києві триватимуть сезонні ярмарки; комунальні ринки працюють за вказаними адресами, під час тривоги — в укриття.",
-      "telegram_message_id": 246,
-      "title": "29–31 грудня в Києві триватимуть сезонні ярмарки та працюватимуть комунальні ринки",
-      "url": "https://t.me/KyivCityOfficial/23990"
-    },
-    {
-      "id": "KyivCityOfficial/23992",
-      "photo_source": "generated",
-      "published_at": "2026-12-28T10:42:30Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "28 грудня о 10:40 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
-      "telegram_message_id": 247,
-      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/23992"
-    },
-    {
-      "id": "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T11:37:29Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Кабмін запровадив дворічний експеримент із грантами до 40 млн грн для університетських лабораторій робототехніки, зокрема приватних вишів; за неефективність грант можуть вимагати повернути протягом тижня.",
-      "telegram_message_id": 248,
-      "title": "Кабмін запровадив гранти до 40 млн грн на університетські лабораторії робототехніки",
-      "url": "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven"
-    },
-    {
-      "id": "KyivCityOfficial/23994",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T12:40:29Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "28–29 грудня в Києві туман із видимістю 200–500 м, I рівень небезпеки; рекомендації водіям і пішоходам.",
-      "telegram_message_id": 249,
-      "title": "Туман у Києві до ранку 29 грудня: видимість 200–500 м, I рівень небезпеки",
-      "url": "https://t.me/KyivCityOfficial/23994"
-    },
-    {
-      "id": "KyivCityOfficial/23995",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T13:53:18Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "28 грудня трьом лікарням Києва та центру екстреної медичної допомоги передали п’ять генераторів на 466 кВт вартістю понад 3,3 млн грн від Bevar Ukraine.",
-      "telegram_message_id": 250,
-      "title": "П’ять генераторів на 466 кВт передали трьом лікарням Києва та центру екстреної допомоги",
-      "url": "https://t.me/KyivCityOfficial/23995"
-    },
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T14:43:09Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд відмовив водієві у скасуванні штрафу 340 грн за швидкість, визнавши показання TruCam допустимим доказом попри заяву про вимірювання на ходу.",
-      "telegram_message_id": 251,
-      "title": "Штраф 340 грн за швидкість: суд визнав TruCam доказом попри заяву водія про поліцейського на ходу",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud"
-    },
-    {
-      "id": "KyivCityOfficial/23989",
-      "photo_source": "generated",
-      "published_at": "2026-12-28T15:38:52Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "28 грудня в Києві ожеледиця, I рівень небезпеки, температура 0–2° тепла, туман і мокрий сніг.",
-      "telegram_message_id": 252,
-      "title": "28 грудня в Києві ожеледиця: I рівень небезпеки, 0–2° тепла",
-      "url": "https://t.me/KyivCityOfficial/23989"
-    },
-    {
-      "id": "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T16:39:09Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "Біткоїн упав на 4% до $47 678 після удару США по Кубі.",
-      "telegram_message_id": 253,
-      "title": "Біткоїн подешевшав на 4% після удару США по Кубі — до $47 678",
-      "url": "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T17:35:51Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Зеленський підписав закон про ратифікацію угоди, що дозволяє членам сімей українських дипломатів офіційно працювати в Молдові.",
-      "telegram_message_id": 254,
-      "title": "Родичі українських дипломатів зможуть офіційно працювати в Молдові: Зеленський підписав закон",
-      "url": "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon"
-    },
     {
       "id": "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu",
       "photo_source": "source_url",
@@ -352,22 +228,34 @@
       "telegram_message_id": 271,
       "title": "Київ: відбій повітряної тривоги",
       "url": "https://t.me/KyivCityOfficial/24039"
+    },
+    {
+      "id": "KyivCityOfficial/24055",
+      "photo_source": "generated",
+      "published_at": "2026-12-30T05:39:51Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Нічна атака на Київ: четверо постраждалих, з них 14-річна дівчинка, допомогу надано на місці.",
+      "telegram_message_id": 272,
+      "title": "Нічна атака на Київ: четверо постраждалих, серед них 14-річна дівчинка",
+      "url": "https://t.me/KyivCityOfficial/24055"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
-      "ukraine": 13
+      "kyiv": 10,
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 12,
-      "ua_business": 1,
-      "ua_laws": 12
+      "kyiv_utility": 8,
+      "ua_business": 0,
+      "ua_laws": 8
     },
-    "kyiv_share": 0.5185,
-    "total_36h": 27,
-    "ukraine_share": 0.4815,
+    "kyiv_share": 0.5556,
+    "total_36h": 18,
+    "ukraine_share": 0.4444,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -403,7 +291,7 @@
     "KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
-    "digest:2026-12-27:morning_0655": "2026-12-27T05:29:25Z",
+    "KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
@@ -458,21 +346,7 @@
     "https://t.me/KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "https://t.me/KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "https://t.me/KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
-    "https://t.me/suspilnenews/81681": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81682": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81683": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81684": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81685": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81686": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81687": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81688": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81689": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81690": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81693": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81694": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81695": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81696": "2026-12-27T05:29:25Z",
-    "https://t.me/suspilnenews/81697": "2026-12-27T05:29:25Z",
+    "https://t.me/KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "https://t.me/suspilnenews/81730": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81731": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81732": "2026-12-28T04:51:21Z",
@@ -512,21 +386,6 @@
     "https://t.me/suspilnenews/81844": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81846": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81853": "2026-12-29T19:24:22Z",
-    "suspilnenews/81681": "2026-12-27T05:29:25Z",
-    "suspilnenews/81682": "2026-12-27T05:29:25Z",
-    "suspilnenews/81683": "2026-12-27T05:29:25Z",
-    "suspilnenews/81684": "2026-12-27T05:29:25Z",
-    "suspilnenews/81685": "2026-12-27T05:29:25Z",
-    "suspilnenews/81686": "2026-12-27T05:29:25Z",
-    "suspilnenews/81687": "2026-12-27T05:29:25Z",
-    "suspilnenews/81688": "2026-12-27T05:29:25Z",
-    "suspilnenews/81689": "2026-12-27T05:29:25Z",
-    "suspilnenews/81690": "2026-12-27T05:29:25Z",
-    "suspilnenews/81693": "2026-12-27T05:29:25Z",
-    "suspilnenews/81694": "2026-12-27T05:29:25Z",
-    "suspilnenews/81695": "2026-12-27T05:29:25Z",
-    "suspilnenews/81696": "2026-12-27T05:29:25Z",
-    "suspilnenews/81697": "2026-12-27T05:29:25Z",
     "suspilnenews/81730": "2026-12-28T04:51:21Z",
     "suspilnenews/81731": "2026-12-28T04:51:21Z",
     "suspilnenews/81732": "2026-12-28T04:51:21Z",
