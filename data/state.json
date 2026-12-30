@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 1,
+  "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
     "2026-12-23": {
       "evening_2100": true,
@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T06:46:00Z",
+  "last_post_at": "2026-12-30T07:56:44Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-28:evening_2100",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T19:38:35Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Обмін полоненими 30 грудня, суд над водієм у Києві, удар по Смоленському авіазаводу",
-      "telegram_message_id": 256,
-      "title": "Вечірній дайджест — головне на 28 грудня",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi",
       "photo_source": "source_url",
@@ -240,6 +228,18 @@
       "telegram_message_id": 273,
       "title": "Дніпровський район: влучання в будівлю соцсфери, у Дарницькому — уламки на гаражі",
       "url": "https://t.me/KyivCityOfficial/24043"
+    },
+    {
+      "id": "KyivCityOfficial/24058",
+      "photo_source": "generated",
+      "published_at": "2026-12-30T07:56:44Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "30 грудня о 07:53 у Києві оголошено ракетну загрозу, заклик негайно пройти в укриття.",
+      "telegram_message_id": 274,
+      "title": "Київ: оголошено ракетну загрозу — негайно в укриття",
+      "url": "https://t.me/KyivCityOfficial/24058"
     }
   ],
   "quota_stats": {
@@ -248,8 +248,8 @@
       "ukraine": 7
     },
     "by_rubric": {
-      "kyiv_digest": 2,
-      "kyiv_utility": 9,
+      "kyiv_digest": 1,
+      "kyiv_utility": 10,
       "ua_business": 0,
       "ua_laws": 7
     },
@@ -260,7 +260,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
     "KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
     "KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
@@ -293,6 +292,7 @@
     "KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
+    "KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
@@ -315,7 +315,6 @@
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
-    "https://t.me/KyivCityOfficial/23948": "2026-12-27T07:42:32Z",
     "https://t.me/KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
     "https://t.me/KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
     "https://t.me/KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
@@ -348,6 +347,7 @@
     "https://t.me/KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "https://t.me/KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "https://t.me/KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
+    "https://t.me/KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
     "https://t.me/suspilnenews/81730": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81731": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81732": "2026-12-28T04:51:21Z",
