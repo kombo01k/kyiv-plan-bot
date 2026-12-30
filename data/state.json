@@ -23,32 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T18:31:59Z",
+  "last_post_at": "2026-12-30T20:31:39Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T07:00:17Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Через блекаут, зупинку метро чи пошкоджений міст неявка працівника не є прогулом — звільнити за ст. 40 КЗпП не можна.",
-      "telegram_message_id": 259,
-      "title": "Прогул через блекаут чи зруйнований міст: чи можна звільнити працівника",
-      "url": "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku"
-    },
-    {
-      "id": "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T08:09:07Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Верховний Суд: різниця у зразках підпису (кулькова vs чорнильна ручка) не доводить підробку заповіту; тягар доказування на позивачі.",
-      "telegram_message_id": 260,
-      "title": "Верховний Суд: підпис кульковою ручкою не доказ підробки заповіту",
-      "url": "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche",
       "photo_source": "source_url",
@@ -348,28 +324,38 @@
       "telegram_message_id": 285,
       "title": "Червона лінія метро Києва відновила рух: інтервали збільшені через коливання напруги",
       "url": "https://t.me/KyivCityOfficial/24072"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku",
+      "photo_source": "source_url",
+      "published_at": "2026-12-30T20:31:39Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Роботодавець не має права звільняти працівника пенсійного віку лише через вік; законні підстави — скорочення штату чи невідповідність, примус до заяви за власним бажанням оскаржується в суді.",
+      "telegram_message_id": 286,
+      "title": "Звільнення працівника пенсійного віку: коли роботодавець має право, а коли — ні",
+      "url": "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 19,
-      "ukraine": 8
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 18,
       "ua_business": 0,
-      "ua_laws": 8
+      "ua_laws": 7
     },
-    "kyiv_share": 0.7037,
-    "total_36h": 27,
-    "ukraine_share": 0.2963,
+    "kyiv_share": 0.7308,
+    "total_36h": 26,
+    "ukraine_share": 0.2692,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23973": "2026-12-27T20:24:36Z",
-    "KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
     "KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
@@ -413,13 +399,12 @@
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
+    "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku": "2026-12-30T20:31:39Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
     "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
-    "https://t.me/KyivCityOfficial/23973": "2026-12-27T20:24:36Z",
-    "https://t.me/KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "https://t.me/KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "https://t.me/KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
     "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
