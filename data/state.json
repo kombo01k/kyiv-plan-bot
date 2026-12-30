@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T17:31:17Z",
+  "last_post_at": "2026-12-30T18:31:59Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T05:39:01Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд визнав незаконною мобілізацію студента через зникнення відстрочки з реєстру та зобов’язав військову частину його звільнити; рішення оскаржується.",
-      "telegram_message_id": 258,
-      "title": "Суд визнав незаконною мобілізацію студента: відстрочка діяла попри зникнення з реєстру",
-      "url": "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty"
-    },
     {
       "id": "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku",
       "photo_source": "source_url",
@@ -348,28 +336,39 @@
       "telegram_message_id": 284,
       "title": "Кабмін затвердив нові правила держконтролю: бізнес перевірятимуть за балами",
       "url": "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu"
+    },
+    {
+      "id": "KyivCityOfficial/24072",
+      "photo_source": "generated",
+      "published_at": "2026-12-30T18:31:59Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "30 грудня рух на відкритій ділянці «червоної» лінії метро Києва відновлено за диспетчерським регулюванням через коливання напруги; інтервали збільшені, «синя» лінія зупинена.",
+      "telegram_message_id": 285,
+      "title": "Червона лінія метро Києва відновила рух: інтервали збільшені через коливання напруги",
+      "url": "https://t.me/KyivCityOfficial/24072"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 18,
-      "ukraine": 9
+      "kyiv": 19,
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 17,
+      "kyiv_utility": 18,
       "ua_business": 0,
-      "ua_laws": 9
+      "ua_laws": 8
     },
-    "kyiv_share": 0.6667,
+    "kyiv_share": 0.7037,
     "total_36h": 27,
-    "ukraine_share": 0.3333,
+    "ukraine_share": 0.2963,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23973": "2026-12-27T20:24:36Z",
-    "KyivCityOfficial/23974": "2026-12-27T18:24:59Z",
     "KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
@@ -396,6 +395,7 @@
     "KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
+    "KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
@@ -411,7 +411,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru": "2026-12-27T20:58:29Z",
     "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
-    "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom": "2026-12-27T17:55:16Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
@@ -420,7 +419,6 @@
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
     "https://t.me/KyivCityOfficial/23973": "2026-12-27T20:24:36Z",
-    "https://t.me/KyivCityOfficial/23974": "2026-12-27T18:24:59Z",
     "https://t.me/KyivCityOfficial/23976": "2026-12-27T19:57:20Z",
     "https://t.me/KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "https://t.me/KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
@@ -447,6 +445,7 @@
     "https://t.me/KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "https://t.me/KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "https://t.me/KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
+    "https://t.me/KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "https://t.me/KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "https://t.me/KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "https://t.me/suspilnenews/81730": "2026-12-28T04:51:21Z",
