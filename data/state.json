@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T13:47:39Z",
+  "last_post_at": "2026-12-30T14:41:02Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty",
@@ -300,27 +300,38 @@
       "telegram_message_id": 280,
       "title": "31 грудня та 1 січня метро і наземний транспорт Києва — за звичним графіком, електротранспорт призупинено",
       "url": "https://t.me/KyivCityOfficial/24062"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu",
+      "photo_source": "source_url",
+      "published_at": "2026-12-30T14:41:02Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Верховний Суд узагальнив практику у спорах бізнесу й громадян із державою: штрафи за порушення правил торгівлі, земельний податок, анулювання ліцензій.",
+      "telegram_message_id": 281,
+      "title": "Верховний Суд узагальнив практику: штрафи за торгівлю, земельний податок, анулювання ліцензій",
+      "url": "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 16,
-      "ukraine": 7
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 1,
       "kyiv_utility": 15,
       "ua_business": 0,
-      "ua_laws": 7
+      "ua_laws": 8
     },
-    "kyiv_share": 0.6957,
-    "total_36h": 23,
-    "ukraine_share": 0.3043,
+    "kyiv_share": 0.6667,
+    "total_36h": 24,
+    "ukraine_share": 0.3333,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
     "KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
     "KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
@@ -374,7 +385,7 @@
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
     "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
-    "https://t.me/KyivCityOfficial/23963": "2026-12-27T14:03:50Z",
+    "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
     "https://t.me/KyivCityOfficial/23965": "2026-12-27T15:25:37Z",
     "https://t.me/KyivCityOfficial/23967": "2026-12-27T14:57:55Z",
     "https://t.me/KyivCityOfficial/23968": "2026-12-27T16:28:12Z",
