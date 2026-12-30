@@ -23,7 +23,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T08:45:15Z",
+  "last_post_at": "2026-12-30T09:39:52Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty",
@@ -240,28 +240,39 @@
       "telegram_message_id": 275,
       "title": "Київ: ракетна загроза — негайно в укриття цивільного захисту",
       "url": "https://t.me/KyivCityOfficial/24060"
+    },
+    {
+      "id": "KyivCityOfficial/24064",
+      "photo_source": "generated",
+      "published_at": "2026-12-30T09:39:52Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "30 грудня о 09:27 у Києві оголошено відбій повітряної тривоги, що тривала з 07:53.",
+      "telegram_message_id": 276,
+      "title": "Київ: відбій повітряної тривоги",
+      "url": "https://t.me/KyivCityOfficial/24064"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 12,
+      "kyiv": 13,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 11,
+      "kyiv_utility": 12,
       "ua_business": 0,
       "ua_laws": 6
     },
-    "kyiv_share": 0.6667,
-    "total_36h": 18,
-    "ukraine_share": 0.3333,
+    "kyiv_share": 0.6842,
+    "total_36h": 19,
+    "ukraine_share": 0.3158,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
-    "KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
     "KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
     "KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
@@ -294,6 +305,7 @@
     "KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
     "KyivCityOfficial/24060": "2026-12-30T08:45:15Z",
+    "KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
@@ -316,7 +328,6 @@
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
     "https://t.me/KyivCityOfficial/23949": "2026-12-27T10:03:55Z",
-    "https://t.me/KyivCityOfficial/23952": "2026-12-27T09:26:18Z",
     "https://t.me/KyivCityOfficial/23954": "2026-12-27T11:30:29Z",
     "https://t.me/KyivCityOfficial/23956": "2026-12-27T10:57:33Z",
     "https://t.me/KyivCityOfficial/23959": "2026-12-27T13:20:45Z",
@@ -349,6 +360,7 @@
     "https://t.me/KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "https://t.me/KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
     "https://t.me/KyivCityOfficial/24060": "2026-12-30T08:45:15Z",
+    "https://t.me/KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "https://t.me/suspilnenews/81730": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81731": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81732": "2026-12-28T04:51:21Z",
