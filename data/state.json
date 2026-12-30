@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-23": {
       "evening_2100": true,
@@ -23,20 +23,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T05:39:51Z",
+  "last_post_at": "2026-12-30T06:46:00Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu",
-      "photo_source": "source_url",
-      "published_at": "2026-12-28T18:33:09Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "У Рівному чоловік запустив 12 пострілів салюту на стадіоні 24 лютого 2026 року; суд призначив 3 роки пробаційного нагляду.",
-      "telegram_message_id": 255,
-      "title": "Салют на річницю вторгнення: суд у Рівному дав 3 роки пробації",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu"
-    },
     {
       "id": "digest:2026-12-28:evening_2100",
       "photo_source": "source_url",
@@ -240,22 +228,34 @@
       "telegram_message_id": 272,
       "title": "Нічна атака на Київ: четверо постраждалих, серед них 14-річна дівчинка",
       "url": "https://t.me/KyivCityOfficial/24055"
+    },
+    {
+      "id": "KyivCityOfficial/24043",
+      "photo_source": "pillow_fallback",
+      "published_at": "2026-12-30T06:46:00Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "29 грудня в Дніпровському районі Києва влучання в будівлю соцсфери, у Дарницькому — падіння уламків на гаражний кооператив, екстрені служби на місцях.",
+      "telegram_message_id": 273,
+      "title": "Дніпровський район: влучання в будівлю соцсфери, у Дарницькому — уламки на гаражі",
+      "url": "https://t.me/KyivCityOfficial/24043"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 10,
-      "ukraine": 8
+      "kyiv": 11,
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 8,
+      "kyiv_utility": 9,
       "ua_business": 0,
-      "ua_laws": 8
+      "ua_laws": 7
     },
-    "kyiv_share": 0.5556,
+    "kyiv_share": 0.6111,
     "total_36h": 18,
-    "ukraine_share": 0.4444,
+    "ukraine_share": 0.3889,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -291,6 +291,7 @@
     "KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
+    "KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
@@ -309,7 +310,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
     "https://sud.ua/uk/news/suspilstvo/381518-wizz-air-mozhe-oshtrafuvaty-pasazhyriv-za-odnu-dribnytsiu-shcho-potribno-znaty-pered-polotom": "2026-12-27T17:55:16Z",
-    "https://sud.ua/uk/news/ukraine/381468-svitla-ne-bude-protiahom-doby-de-27-hrudnia-zaprovadyly-hrafiky-vidkliuchen-i-iaki-oblasti-naibilshe-postrazhdaly-vid-ataky-rf": "2026-12-27T06:32:00Z",
     "https://sud.ua/uk/news/ukraine/381483-promyslovist-padaie-eksport-obvaliuietsia-a-hroshei-mozhe-zabraknuty-tryvozhnyi-prohnoz-ekonomiky-ukrainy": "2026-12-27T12:03:34Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
     "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
@@ -346,6 +346,7 @@
     "https://t.me/KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "https://t.me/KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "https://t.me/KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
+    "https://t.me/KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "https://t.me/KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "https://t.me/suspilnenews/81730": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81731": "2026-12-28T04:51:21Z",
