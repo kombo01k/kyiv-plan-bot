@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T12:37:59Z",
+  "last_post_at": "2026-12-31T13:50:54Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/24055",
@@ -296,29 +296,40 @@
       "telegram_message_id": 294,
       "title": "Адвокатка пропустила три роки на оскарження стягнення КДКА — суд залишив позов без розгляду",
       "url": "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud"
+    },
+    {
+      "id": "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/",
+      "photo_source": "source_url",
+      "published_at": "2026-12-31T13:50:54Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "За фігурантку справи «Карфаген» Єлизавету Івахненко внесено заставу, визначену судом як альтернативу триманню під вартою.",
+      "telegram_message_id": 295,
+      "title": "Справа «Карфаген»: за фігурантку Єлизавету Івахненко внесли заставу",
+      "url": "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 8
+      "ukraine": 9
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 15,
-      "ua_business": 0,
+      "ua_business": 1,
       "ua_laws": 8
     },
-    "kyiv_share": 0.6522,
-    "total_36h": 23,
-    "ukraine_share": 0.3478,
+    "kyiv_share": 0.625,
+    "total_36h": 24,
+    "ukraine_share": 0.375,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
-    "KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
     "KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
@@ -348,6 +359,8 @@
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/": "2026-12-28T16:39:09Z",
+    "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/": "2026-12-31T13:50:54Z",
+    "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
     "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku": "2026-12-29T07:00:17Z",
     "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
@@ -368,7 +381,6 @@
     "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka": "2026-12-31T08:47:29Z",
     "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "https://t.me/KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
-    "https://t.me/KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
     "https://t.me/KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "https://t.me/KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
