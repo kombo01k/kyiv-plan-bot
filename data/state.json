@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T11:36:48Z",
+  "last_post_at": "2026-12-31T12:37:59Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/24055",
@@ -284,22 +284,34 @@
       "telegram_message_id": 293,
       "title": "Обстріл може застати в дорозі: що краще мати в авто",
       "url": "https://sud.ua/uk/news/ukraine/381849-obstril-mozhe-zastaty-v-dorozi-shcho-krashche-z-soboiu-maty-v-avto"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud",
+      "photo_source": "source_url",
+      "published_at": "2026-12-31T12:37:59Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Закарпатський окружний адмінсуд відмовив у поновленні строку та залишив без розгляду позов адвокатки, яка через три роки після дисциплінарного стягнення КДКА пішла до суду, не забравши листів.",
+      "telegram_message_id": 294,
+      "title": "Адвокатка пропустила три роки на оскарження стягнення КДКА — суд залишив позов без розгляду",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 7
+      "ukraine": 8
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 15,
       "ua_business": 0,
-      "ua_laws": 7
+      "ua_laws": 8
     },
-    "kyiv_share": 0.6818,
-    "total_36h": 22,
-    "ukraine_share": 0.3182,
+    "kyiv_share": 0.6522,
+    "total_36h": 23,
+    "ukraine_share": 0.3478,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -332,17 +344,18 @@
     "KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
     "KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
+    "KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/": "2026-12-28T16:39:09Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
-    "https://sud.ua/uk/news/publication/381559-ukrainski-vyshi-stvoriuvatymut-robotiv-iaki-mozhut-zaminyty-liudei-na-nebezpechnykh-robotakh-kabmin-zaprovadyv-hranty-do-40-mln-hryven": "2026-12-28T11:37:29Z",
     "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku": "2026-12-29T07:00:17Z",
     "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
     "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty": "2026-12-29T05:39:01Z",
     "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
+    "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud": "2026-12-31T12:37:59Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
     "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku": "2026-12-30T20:31:39Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
@@ -381,6 +394,7 @@
     "https://t.me/KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "https://t.me/KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
     "https://t.me/KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
+    "https://t.me/KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "https://t.me/suspilnenews/81777": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81780": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81781": "2026-12-28T19:38:35Z",
