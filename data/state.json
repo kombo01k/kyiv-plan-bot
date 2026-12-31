@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T15:37:46Z",
+  "last_post_at": "2026-12-31T16:38:20Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/24055",
@@ -332,28 +332,38 @@
       "telegram_message_id": 297,
       "title": "Гральний бізнес сплатив 12,44 млрд грн податків за січень–листопад 2026 року — на 25% менше",
       "url": "https://sud.ua/uk/news/ukraine/381935-hralnyi-biznes-u-2026-rotsi-splatyv-na-25-menshe-podatkiv-u-radi-zaiavyly-pro-problemy-z-kontrolem"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381946-novyi-rik-iz-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-v-ukraini-1-sichnia",
+      "photo_source": "source_url",
+      "published_at": "2026-12-31T16:38:20Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "1 січня в частині регіонів України діятимуть графіки погодинних відключень світла обсягом від 1,5 до 4 черг.",
+      "telegram_message_id": 298,
+      "title": "Новий рік із відключеннями світла: які графіки діятимуть в Україні 1 січня",
+      "url": "https://sud.ua/uk/news/ukraine/381946-novyi-rik-iz-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-v-ukraini-1-sichnia"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 11
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 15,
       "ua_business": 1,
-      "ua_laws": 10
+      "ua_laws": 11
     },
-    "kyiv_share": 0.5769,
-    "total_36h": 26,
-    "ukraine_share": 0.4231,
+    "kyiv_share": 0.5556,
+    "total_36h": 27,
+    "ukraine_share": 0.4444,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
-    "KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
     "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
     "KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
@@ -403,8 +413,7 @@
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
     "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka": "2026-12-31T08:47:29Z",
     "https://sud.ua/uk/news/ukraine/381935-hralnyi-biznes-u-2026-rotsi-splatyv-na-25-menshe-podatkiv-u-radi-zaiavyly-pro-problemy-z-kontrolem": "2026-12-31T15:37:46Z",
-    "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
-    "https://t.me/KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
+    "https://sud.ua/uk/news/ukraine/381946-novyi-rik-iz-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-v-ukraini-1-sichnia": "2026-12-31T16:38:20Z",
     "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "https://t.me/KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
     "https://t.me/KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
