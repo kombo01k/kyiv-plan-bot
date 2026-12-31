@@ -19,20 +19,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T05:39:11Z",
+  "last_post_at": "2026-12-31T06:47:44Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/24027",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T18:04:19Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "З 2 до 31 січня 2027 року в Києві працюватимуть 73 пункти прийому живих хвойних дерев без прикрас; тріску використають для мульчування молодих дерев.",
-      "telegram_message_id": 269,
-      "title": "73 пункти прийому ялинок відкриють у Києві 2–31 січня: куди нести дерево",
-      "url": "https://t.me/KyivCityOfficial/24027"
-    },
     {
       "id": "digest:2026-12-29:evening_2100",
       "photo_source": "source_url",
@@ -248,6 +236,18 @@
       "telegram_message_id": 287,
       "title": "В Одесі однорічна дівчинка випала з дев’ятого поверху: батьки були в квартирі",
       "url": "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula"
+    },
+    {
+      "id": "KyivCityOfficial/24077",
+      "photo_source": "generated",
+      "published_at": "2026-12-31T06:47:44Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "У Києві 40 бюветів підключили до генераторів на час відновлення водопостачання; карта бюветів — у «Київ Цифровий» та на сайті Київводфонду.",
+      "telegram_message_id": 288,
+      "title": "40 бюветів Києва підключили до генераторів: де набрати води",
+      "url": "https://t.me/KyivCityOfficial/24077"
     }
   ],
   "quota_stats": {
@@ -268,7 +268,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
     "KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
@@ -296,6 +295,7 @@
     "KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
+    "KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/": "2026-12-28T16:39:09Z",
@@ -316,7 +316,6 @@
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
     "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula": "2026-12-31T05:39:11Z",
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
-    "https://t.me/KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "https://t.me/KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
     "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "https://t.me/KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
@@ -344,6 +343,7 @@
     "https://t.me/KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "https://t.me/KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "https://t.me/KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
+    "https://t.me/KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
     "https://t.me/suspilnenews/81777": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81780": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81781": "2026-12-28T19:38:35Z",
