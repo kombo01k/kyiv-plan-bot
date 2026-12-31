@@ -19,20 +19,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T07:58:58Z",
+  "last_post_at": "2026-12-31T08:47:29Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/24039",
-      "photo_source": "generated",
-      "published_at": "2026-12-29T20:11:53Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "29 грудня о 20:04 у Києві оголошено відбій повітряної тривоги; заклик стежити за повідомленнями та повертатися в укриття у разі повторного сигналу.",
-      "telegram_message_id": 271,
-      "title": "Київ: відбій повітряної тривоги",
-      "url": "https://t.me/KyivCityOfficial/24039"
-    },
     {
       "id": "KyivCityOfficial/24055",
       "photo_source": "generated",
@@ -248,22 +236,34 @@
       "telegram_message_id": 289,
       "title": "Червона лінія метро Києва — від «Академмістечка» до «Арсенальної», синя працює з інтервалами",
       "url": "https://t.me/KyivCityOfficial/24071"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka",
+      "photo_source": "source_url",
+      "published_at": "2026-12-31T08:47:29Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "МОН оголосило конкурс на посаду президента КНУКіМ, вибори призначено на 25 березня 2027 року.",
+      "telegram_message_id": 290,
+      "title": "МОН оголосило конкурс на посаду президента КНУКіМ: вибори призначено на 25 березня 2027 року",
+      "url": "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
-      "ukraine": 5
+      "kyiv": 13,
+      "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 14,
+      "kyiv_utility": 13,
       "ua_business": 0,
-      "ua_laws": 5
+      "ua_laws": 6
     },
-    "kyiv_share": 0.7368,
+    "kyiv_share": 0.6842,
     "total_36h": 19,
-    "ukraine_share": 0.2632,
+    "ukraine_share": 0.3158,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -308,7 +308,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
-    "https://sud.ua/uk/news/ukraine/381525-ukrainska-mytnytsia-prodaie-pakety-cartier-ta-mishechky-tiffany-za-12-tysiach-hrn-ale-bez-zhodnoi-prykrasy": "2026-12-28T08:20:57Z",
     "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku": "2026-12-30T20:31:39Z",
     "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
@@ -316,6 +315,7 @@
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
     "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula": "2026-12-31T05:39:11Z",
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
+    "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka": "2026-12-31T08:47:29Z",
     "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "https://t.me/KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
     "https://t.me/KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
