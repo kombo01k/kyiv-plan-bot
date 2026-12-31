@@ -16,23 +16,15 @@
     "2026-12-29": {
       "evening_2100": true,
       "morning_0655": false
+    },
+    "2026-12-31": {
+      "evening_2100": true,
+      "morning_0655": false
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T18:32:07Z",
+  "last_post_at": "2026-12-31T19:33:28Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/24043",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-30T06:46:00Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "29 грудня в Дніпровському районі Києва влучання в будівлю соцсфери, у Дарницькому — падіння уламків на гаражний кооператив, екстрені служби на місцях.",
-      "telegram_message_id": 273,
-      "title": "Дніпровський район: влучання в будівлю соцсфери, у Дарницькому — уламки на гаражі",
-      "url": "https://t.me/KyivCityOfficial/24043"
-    },
     {
       "id": "KyivCityOfficial/24058",
       "photo_source": "generated",
@@ -356,6 +348,18 @@
       "telegram_message_id": 300,
       "title": "ДПС з 2027 року запроваджуватиме новий режим оподаткування продавців цифрового контенту: кого це омине",
       "url": "https://sud.ua/uk/news/ukraine/381929-novyi-rezhym-opodatkuvannia-dps-omyne-chastynu-prodavtsiv-tsyfrovoho-kontentu-ale-ie-odyn-niuans"
+    },
+    {
+      "id": "digest:2026-12-31:evening_2100",
+      "photo_source": "source_url",
+      "published_at": "2026-12-31T19:33:28Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Оборона: 561 тис. дронів; традиції: Маланка; кадри: звільнення директора ДБР",
+      "telegram_message_id": 301,
+      "title": "Вечірній дайджест Києва — головне на 31.12.2026",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
@@ -364,8 +368,8 @@
       "ukraine": 14
     },
     "by_rubric": {
-      "kyiv_digest": 0,
-      "kyiv_utility": 14,
+      "kyiv_digest": 1,
+      "kyiv_utility": 13,
       "ua_business": 1,
       "ua_laws": 13
     },
@@ -403,6 +407,7 @@
     "KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
+    "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
     "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/": "2026-12-31T13:50:54Z",
     "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
@@ -410,7 +415,6 @@
     "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
     "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty": "2026-12-29T05:39:01Z",
     "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
-    "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381771-cholovika-z-haliutsynatsiiamy-iakyi-perebuvav-na-narkolohichnomu-obliku-z-2014-roku-mobilizuvaly-ta-pryznachyly-vodiiem-shcho-vyrishyv-sud": "2026-12-31T14:41:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud": "2026-12-31T12:37:59Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
@@ -476,6 +480,17 @@
     "https://t.me/suspilnenews/81844": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81846": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81853": "2026-12-29T19:24:22Z",
+    "https://t.me/suspilnenews/81987": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/81988": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/81998": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/81999": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/82000": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/82001": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/82002": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/82003": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/82004": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/82005": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/82006": "2026-12-31T19:33:28Z",
     "suspilnenews/81777": "2026-12-28T19:38:35Z",
     "suspilnenews/81780": "2026-12-28T19:38:35Z",
     "suspilnenews/81781": "2026-12-28T19:38:35Z",
@@ -500,6 +515,17 @@
     "suspilnenews/81843": "2026-12-29T19:24:22Z",
     "suspilnenews/81844": "2026-12-29T19:24:22Z",
     "suspilnenews/81846": "2026-12-29T19:24:22Z",
-    "suspilnenews/81853": "2026-12-29T19:24:22Z"
+    "suspilnenews/81853": "2026-12-29T19:24:22Z",
+    "suspilnenews/81987": "2026-12-31T19:33:28Z",
+    "suspilnenews/81988": "2026-12-31T19:33:28Z",
+    "suspilnenews/81998": "2026-12-31T19:33:28Z",
+    "suspilnenews/81999": "2026-12-31T19:33:28Z",
+    "suspilnenews/82000": "2026-12-31T19:33:28Z",
+    "suspilnenews/82001": "2026-12-31T19:33:28Z",
+    "suspilnenews/82002": "2026-12-31T19:33:28Z",
+    "suspilnenews/82003": "2026-12-31T19:33:28Z",
+    "suspilnenews/82004": "2026-12-31T19:33:28Z",
+    "suspilnenews/82005": "2026-12-31T19:33:28Z",
+    "suspilnenews/82006": "2026-12-31T19:33:28Z"
   }
 }
