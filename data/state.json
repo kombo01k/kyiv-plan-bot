@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T10:39:54Z",
+  "last_post_at": "2026-12-31T11:36:48Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/24055",
@@ -272,29 +272,40 @@
       "telegram_message_id": 292,
       "title": "Через нічну атаку в частині районів Києва немає води: «Київводоканал» відновлює систему",
       "url": "https://t.me/KyivCityOfficial/24079"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381849-obstril-mozhe-zastaty-v-dorozi-shcho-krashche-z-soboiu-maty-v-avto",
+      "photo_source": "source_url",
+      "published_at": "2026-12-31T11:36:48Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Українцям радять завчасно перевірити комплектацію авто: аптечка, вода, павербанк, ліхтарик, плед і вогнегасник — мінімум для безпеки в дорозі під час обстрілу.",
+      "telegram_message_id": 293,
+      "title": "Обстріл може застати в дорозі: що краще мати в авто",
+      "url": "https://sud.ua/uk/news/ukraine/381849-obstril-mozhe-zastaty-v-dorozi-shcho-krashche-z-soboiu-maty-v-avto"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 15,
-      "ukraine": 6
+      "ukraine": 7
     },
     "by_rubric": {
       "kyiv_digest": 0,
       "kyiv_utility": 15,
       "ua_business": 0,
-      "ua_laws": 6
+      "ua_laws": 7
     },
-    "kyiv_share": 0.7143,
-    "total_36h": 21,
-    "ukraine_share": 0.2857,
+    "kyiv_share": 0.6818,
+    "total_36h": 22,
+    "ukraine_share": 0.3182,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
-    "KyivCityOfficial/23992": "2026-12-28T10:42:30Z",
     "KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
     "KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
@@ -338,12 +349,12 @@
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
     "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
+    "https://sud.ua/uk/news/ukraine/381849-obstril-mozhe-zastaty-v-dorozi-shcho-krashche-z-soboiu-maty-v-avto": "2026-12-31T11:36:48Z",
     "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula": "2026-12-31T05:39:11Z",
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
     "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka": "2026-12-31T08:47:29Z",
     "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "https://t.me/KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
-    "https://t.me/KyivCityOfficial/23992": "2026-12-28T10:42:30Z",
     "https://t.me/KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
     "https://t.me/KyivCityOfficial/23995": "2026-12-28T13:53:18Z",
     "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
