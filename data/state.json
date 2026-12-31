@@ -1,10 +1,6 @@
 {
   "consecutive_pillow_fallbacks": 0,
   "digests_sent": {
-    "2026-12-23": {
-      "evening_2100": true,
-      "morning_0655": true
-    },
     "2026-12-26": {
       "evening_2100": false,
       "morning_0655": true
@@ -23,104 +19,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-30T20:31:39Z",
+  "last_post_at": "2026-12-31T05:39:11Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T09:19:35Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Середня ціна еспресо в Україні за 5 років зросла більш ніж удвічі; щоденна чашка коштує понад 1400 грн на місяць, 50 грн уже не вистачає.",
-      "telegram_message_id": 261,
-      "title": "Еспресо в Україні подорожчало більш ніж удвічі за 5 років: щоденна кава — понад 1400 грн на місяць",
-      "url": "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche"
-    },
-    {
-      "id": "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T11:14:31Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Чоловікам, яким у 2027 році виповниться 60, автоматичне виключення з військового обліку не гарантоване — потрібно звернутися до ТЦК.",
-      "telegram_message_id": 262,
-      "title": "60 років у 2027-му: чи виключать з військового обліку автоматично",
-      "url": "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk"
-    },
-    {
-      "id": "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T12:06:39Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Мінсоцполітики пропонує продовжити понижувальні коефіцієнти для військових пенсій у 2027 році; виплата залежатиме від Реєстру ветеранів війни, обмеження не торкнуться безпосередніх учасників бойових дій.",
-      "telegram_message_id": 263,
-      "title": "Мінсоцполітики пропонує продовжити понижувальні коефіцієнти для військових пенсій на 2027 рік",
-      "url": "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny"
-    },
-    {
-      "id": "KyivCityOfficial/24029",
-      "photo_source": "generated",
-      "published_at": "2026-12-29T13:29:54Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "29 грудня о 13:21 у Києві оголошено дронову небезпеку, заклик негайно пройти в укриття.",
-      "telegram_message_id": 264,
-      "title": "Київ: оголошено дронову небезпеку — негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/24029"
-    },
-    {
-      "id": "KyivCityOfficial/24031",
-      "photo_source": "generated",
-      "published_at": "2026-12-29T14:19:30Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "29 грудня в Дарницькому районі Києва БпЛА впав на будівлю СТО, екстрені служби на місці.",
-      "telegram_message_id": 265,
-      "title": "Дарницький район: падіння БпЛА на будівлю СТО, екстрені служби прямують на місце",
-      "url": "https://t.me/KyivCityOfficial/24031"
-    },
-    {
-      "id": "KyivCityOfficial/24028",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T15:13:13Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "З 29 грудня на «зеленій» лінії метро Києва відновлено рух до «Славутича» за диспетчерським регулюванням, але ділянка «Славутич»–«Видубичі» закрита.",
-      "telegram_message_id": 266,
-      "title": "Зелена лінія метро: рух до «Славутича» відновлено, але без пересадки на правий берег",
-      "url": "https://t.me/KyivCityOfficial/24028"
-    },
-    {
-      "id": "KyivCityOfficial/24037",
-      "photo_source": "pillow_fallback",
-      "published_at": "2026-12-29T16:13:46Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "29 грудня о 16:12 рух поїздів на «червоній» лінії метро Києва відновлено у звичайному режимі.",
-      "telegram_message_id": 267,
-      "title": "Червона лінія метро Києва: рух поїздів відновлено у звичайному режимі",
-      "url": "https://t.me/KyivCityOfficial/24037"
-    },
-    {
-      "id": "KyivCityOfficial/24035",
-      "photo_source": "generated",
-      "published_at": "2026-12-29T17:14:28Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "29 грудня на «червоній» лінії метро Києва поїзди до центру курсують до «Вокзальної» замість «Університету».",
-      "telegram_message_id": 268,
-      "title": "Червона лінія метро: поїзди до центру курсують до «Вокзальної» замість «Університету»",
-      "url": "https://t.me/KyivCityOfficial/24035"
-    },
     {
       "id": "KyivCityOfficial/24027",
       "photo_source": "source_url",
@@ -336,22 +236,34 @@
       "telegram_message_id": 286,
       "title": "Звільнення працівника пенсійного віку: коли роботодавець має право, а коли — ні",
       "url": "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula",
+      "photo_source": "source_url",
+      "published_at": "2026-12-31T05:39:11Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "В Одесі однорічна дівчинка випала з дев’ятого поверху та загинула; батьки були в квартирі.",
+      "telegram_message_id": 287,
+      "title": "В Одесі однорічна дівчинка випала з дев’ятого поверху: батьки були в квартирі",
+      "url": "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 19,
-      "ukraine": 7
+      "kyiv": 14,
+      "ukraine": 5
     },
     "by_rubric": {
       "kyiv_digest": 1,
-      "kyiv_utility": 18,
+      "kyiv_utility": 13,
       "ua_business": 0,
-      "ua_laws": 7
+      "ua_laws": 5
     },
-    "kyiv_share": 0.7308,
-    "total_36h": 26,
-    "ukraine_share": 0.2692,
+    "kyiv_share": 0.7368,
+    "total_36h": 19,
+    "ukraine_share": 0.2632,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -385,7 +297,6 @@
     "KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
-    "digest:2026-12-28:morning_0655": "2026-12-28T04:51:21Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/": "2026-12-28T16:39:09Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
@@ -394,7 +305,6 @@
     "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
     "https://sud.ua/uk/news/publication/381637-vidstrochka-znykla-za-odnu-nich-sud-vyznav-nezakonnoiu-mobilizatsiiu-studenta-ta-zoboviazav-viiskovu-chastynu-ioho-zvilnyty": "2026-12-29T05:39:01Z",
     "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
-    "https://sud.ua/uk/news/sudova-praktyka/381498-rezerv-znovu-pokazav-viiskovozoboviazanym-cholovika-vykliuchenoho-z-obliku-u-2022-rotsi-sud-zoboviazav-ttsk-prybraty-ioho-z-reiestru": "2026-12-27T20:58:29Z",
     "https://sud.ua/uk/news/sudova-praktyka/381534-u-rivnomu-cholovik-zapustyv-12-postriliv-saliutu-na-richnytsiu-povnomasshtabnoho-vtorhnennia-sud-pryznachyv-iomu-3-roky-probatsiinoho-nahliadu": "2026-12-28T18:33:09Z",
     "https://sud.ua/uk/news/sudova-praktyka/381576-maizhe-try-roky-sudyvsia-cherez-shtraf-u-340-hrn-vodii-zaiavyv-shcho-politseiskyi-vybih-na-dorohu-z-trucam-shcho-vyrishyv-sud": "2026-12-28T14:43:09Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
@@ -404,6 +314,7 @@
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
     "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
+    "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula": "2026-12-31T05:39:11Z",
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
     "https://t.me/KyivCityOfficial/23985": "2026-12-28T05:44:48Z",
     "https://t.me/KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
@@ -433,20 +344,6 @@
     "https://t.me/KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "https://t.me/KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "https://t.me/KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
-    "https://t.me/suspilnenews/81730": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81731": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81732": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81733": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81734": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81735": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81736": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81737": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81738": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81739": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81740": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81742": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81743": "2026-12-28T04:51:21Z",
-    "https://t.me/suspilnenews/81744": "2026-12-28T04:51:21Z",
     "https://t.me/suspilnenews/81777": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81780": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81781": "2026-12-28T19:38:35Z",
@@ -472,20 +369,6 @@
     "https://t.me/suspilnenews/81844": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81846": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81853": "2026-12-29T19:24:22Z",
-    "suspilnenews/81730": "2026-12-28T04:51:21Z",
-    "suspilnenews/81731": "2026-12-28T04:51:21Z",
-    "suspilnenews/81732": "2026-12-28T04:51:21Z",
-    "suspilnenews/81733": "2026-12-28T04:51:21Z",
-    "suspilnenews/81734": "2026-12-28T04:51:21Z",
-    "suspilnenews/81735": "2026-12-28T04:51:21Z",
-    "suspilnenews/81736": "2026-12-28T04:51:21Z",
-    "suspilnenews/81737": "2026-12-28T04:51:21Z",
-    "suspilnenews/81738": "2026-12-28T04:51:21Z",
-    "suspilnenews/81739": "2026-12-28T04:51:21Z",
-    "suspilnenews/81740": "2026-12-28T04:51:21Z",
-    "suspilnenews/81742": "2026-12-28T04:51:21Z",
-    "suspilnenews/81743": "2026-12-28T04:51:21Z",
-    "suspilnenews/81744": "2026-12-28T04:51:21Z",
     "suspilnenews/81777": "2026-12-28T19:38:35Z",
     "suspilnenews/81780": "2026-12-28T19:38:35Z",
     "suspilnenews/81781": "2026-12-28T19:38:35Z",
