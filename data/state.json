@@ -19,20 +19,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T17:35:33Z",
+  "last_post_at": "2026-12-31T18:32:07Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/24055",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T05:39:51Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "Нічна атака на Київ: четверо постраждалих, з них 14-річна дівчинка, допомогу надано на місці.",
-      "telegram_message_id": 272,
-      "title": "Нічна атака на Київ: четверо постраждалих, серед них 14-річна дівчинка",
-      "url": "https://t.me/KyivCityOfficial/24055"
-    },
     {
       "id": "KyivCityOfficial/24043",
       "photo_source": "pillow_fallback",
@@ -356,22 +344,34 @@
       "telegram_message_id": 299,
       "title": "Зеленський вивів Андрія Пишного зі складу РНБО",
       "url": "https://sud.ua/uk/news/ukraine/381949-volodymyr-zelenskyi-vyviv-andriia-pyshnoho-zi-skladu-rnbo"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381929-novyi-rezhym-opodatkuvannia-dps-omyne-chastynu-prodavtsiv-tsyfrovoho-kontentu-ale-ie-odyn-niuans",
+      "photo_source": "source_url",
+      "published_at": "2026-12-31T18:32:07Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "ДПС із 1 січня 2027 року запроваджує новий режим оподаткування продавців цифрового контенту, частина з них не підпаде під правила — деталі винятків не оприлюднені.",
+      "telegram_message_id": 300,
+      "title": "ДПС з 2027 року запроваджуватиме новий режим оподаткування продавців цифрового контенту: кого це омине",
+      "url": "https://sud.ua/uk/news/ukraine/381929-novyi-rezhym-opodatkuvannia-dps-omyne-chastynu-prodavtsiv-tsyfrovoho-kontentu-ale-ie-odyn-niuans"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 15,
-      "ukraine": 13
+      "kyiv": 14,
+      "ukraine": 14
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 15,
+      "kyiv_utility": 14,
       "ua_business": 1,
-      "ua_laws": 12
+      "ua_laws": 13
     },
-    "kyiv_share": 0.5357,
+    "kyiv_share": 0.5,
     "total_36h": 28,
-    "ukraine_share": 0.4643,
+    "ukraine_share": 0.5,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -415,7 +415,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud": "2026-12-31T12:37:59Z",
     "https://sud.ua/uk/news/ukraine/381523-rozluchennia-podatky-dtp-ta-sudovi-dokumenty-iaki-zvychni-protsedury-dlia-ukraintsiv-zminylysia-u-2026-rotsi": "2026-12-28T20:27:40Z",
     "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku": "2026-12-30T20:31:39Z",
-    "https://sud.ua/uk/news/ukraine/381641-rodychi-ukrainskykh-dyplomativ-zmozhut-ofitsiino-pratsiuvaty-v-moldovi-zelenskyi-pidpysav-zakon": "2026-12-28T17:35:51Z",
     "https://sud.ua/uk/news/ukraine/381658-50-hryven-uzhe-ne-vystachaie-na-chashku-kavy-de-v-ukraini-espreso-koshtuie-naidorozhche": "2026-12-29T09:19:35Z",
     "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
@@ -423,6 +422,7 @@
     "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula": "2026-12-31T05:39:11Z",
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
     "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka": "2026-12-31T08:47:29Z",
+    "https://sud.ua/uk/news/ukraine/381929-novyi-rezhym-opodatkuvannia-dps-omyne-chastynu-prodavtsiv-tsyfrovoho-kontentu-ale-ie-odyn-niuans": "2026-12-31T18:32:07Z",
     "https://sud.ua/uk/news/ukraine/381935-hralnyi-biznes-u-2026-rotsi-splatyv-na-25-menshe-podatkiv-u-radi-zaiavyly-pro-problemy-z-kontrolem": "2026-12-31T15:37:46Z",
     "https://sud.ua/uk/news/ukraine/381946-novyi-rik-iz-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-v-ukraini-1-sichnia": "2026-12-31T16:38:20Z",
     "https://sud.ua/uk/news/ukraine/381949-volodymyr-zelenskyi-vyviv-andriia-pyshnoho-zi-skladu-rnbo": "2026-12-31T17:35:33Z",
