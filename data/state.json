@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T09:42:10Z",
+  "last_post_at": "2026-12-31T10:39:54Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/24055",
@@ -260,22 +260,34 @@
       "telegram_message_id": 291,
       "title": "Святошинський район: вибух і пожежа в офісній будівлі, під завалами можуть бути люди",
       "url": "https://t.me/KyivCityOfficial/24068"
+    },
+    {
+      "id": "KyivCityOfficial/24079",
+      "photo_source": "generated",
+      "published_at": "2026-12-31T10:39:54Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "31 грудня через нічну атаку в частині районів Києва тимчасово немає води, «Київводоканал» відновлює систему; 40 бюветів підключені до генераторів.",
+      "telegram_message_id": 292,
+      "title": "Через нічну атаку в частині районів Києва немає води: «Київводоканал» відновлює систему",
+      "url": "https://t.me/KyivCityOfficial/24079"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 14,
+      "kyiv": 15,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 14,
+      "kyiv_utility": 15,
       "ua_business": 0,
       "ua_laws": 6
     },
-    "kyiv_share": 0.7,
-    "total_36h": 20,
-    "ukraine_share": 0.3,
+    "kyiv_share": 0.7143,
+    "total_36h": 21,
+    "ukraine_share": 0.2857,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -308,6 +320,7 @@
     "KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
+    "KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
     "digest:2026-12-28:evening_2100": "2026-12-28T19:38:35Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "https://epravda.com.ua/biznes/bitkojin-podeshevshav-pislya-udaru-ssha-po-kubi-829171/": "2026-12-28T16:39:09Z",
@@ -356,6 +369,7 @@
     "https://t.me/KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "https://t.me/KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "https://t.me/KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
+    "https://t.me/KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
     "https://t.me/suspilnenews/81777": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81780": "2026-12-28T19:38:35Z",
     "https://t.me/suspilnenews/81781": "2026-12-28T19:38:35Z",
