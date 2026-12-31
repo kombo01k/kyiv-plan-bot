@@ -19,20 +19,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T06:47:44Z",
+  "last_post_at": "2026-12-31T07:58:58Z",
   "published_36h": [
-    {
-      "id": "digest:2026-12-29:evening_2100",
-      "photo_source": "source_url",
-      "published_at": "2026-12-29T19:24:22Z",
-      "region": "kyiv",
-      "rubric": "kyiv_digest",
-      "source": "suspilnenews",
-      "summary": "Аварійні відключення 30 грудня, ППО збила 130 дронів, домовленості про ракети для Patriot",
-      "telegram_message_id": 270,
-      "title": "Вечірній дайджест Києва — головне на 29 грудня",
-      "url": "https://t.me/suspilnenews"
-    },
     {
       "id": "KyivCityOfficial/24039",
       "photo_source": "generated",
@@ -248,6 +236,18 @@
       "telegram_message_id": 288,
       "title": "40 бюветів Києва підключили до генераторів: де набрати води",
       "url": "https://t.me/KyivCityOfficial/24077"
+    },
+    {
+      "id": "KyivCityOfficial/24071",
+      "photo_source": "generated",
+      "published_at": "2026-12-31T07:58:58Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "30 грудня через зникнення напруги на «червоній» лінії метро Києва поїзди курсують між «Академмістечком» і «Арсенальною», ділянка «Дніпро» – «Лісова» закрита; на «синій» лінії збільшені інтервали.",
+      "telegram_message_id": 289,
+      "title": "Червона лінія метро Києва — від «Академмістечка» до «Арсенальної», синя працює з інтервалами",
+      "url": "https://t.me/KyivCityOfficial/24071"
     }
   ],
   "quota_stats": {
@@ -256,8 +256,8 @@
       "ukraine": 5
     },
     "by_rubric": {
-      "kyiv_digest": 1,
-      "kyiv_utility": 13,
+      "kyiv_digest": 0,
+      "kyiv_utility": 14,
       "ua_business": 0,
       "ua_laws": 5
     },
@@ -268,7 +268,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
     "KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
     "KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
@@ -292,6 +291,7 @@
     "KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
+    "KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
     "KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
@@ -316,7 +316,6 @@
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
     "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula": "2026-12-31T05:39:11Z",
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
-    "https://t.me/KyivCityOfficial/23987": "2026-12-28T06:54:32Z",
     "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
     "https://t.me/KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
     "https://t.me/KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
@@ -340,6 +339,7 @@
     "https://t.me/KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "https://t.me/KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "https://t.me/KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
+    "https://t.me/KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
     "https://t.me/KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "https://t.me/KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "https://t.me/KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
