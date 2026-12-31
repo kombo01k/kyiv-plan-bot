@@ -19,7 +19,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T08:47:29Z",
+  "last_post_at": "2026-12-31T09:42:10Z",
   "published_36h": [
     {
       "id": "KyivCityOfficial/24055",
@@ -248,28 +248,39 @@
       "telegram_message_id": 290,
       "title": "МОН оголосило конкурс на посаду президента КНУКіМ: вибори призначено на 25 березня 2027 року",
       "url": "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka"
+    },
+    {
+      "id": "KyivCityOfficial/24068",
+      "photo_source": "generated",
+      "published_at": "2026-12-31T09:42:10Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "30 грудня в Святошинському районі Києва вибух і пожежа в офісній будівлі, під завалами можуть бути люди, екстрені служби на місці.",
+      "telegram_message_id": 291,
+      "title": "Святошинський район: вибух і пожежа в офісній будівлі, під завалами можуть бути люди",
+      "url": "https://t.me/KyivCityOfficial/24068"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 13,
+      "kyiv": 14,
       "ukraine": 6
     },
     "by_rubric": {
       "kyiv_digest": 0,
-      "kyiv_utility": 13,
+      "kyiv_utility": 14,
       "ua_business": 0,
       "ua_laws": 6
     },
-    "kyiv_share": 0.6842,
-    "total_36h": 19,
-    "ukraine_share": 0.3158,
+    "kyiv_share": 0.7,
+    "total_36h": 20,
+    "ukraine_share": 0.3,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
-    "KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
     "KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
     "KyivCityOfficial/23992": "2026-12-28T10:42:30Z",
     "KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
@@ -291,6 +302,7 @@
     "KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
+    "KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
     "KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
     "KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
@@ -317,7 +329,6 @@
     "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu": "2026-12-30T17:31:17Z",
     "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka": "2026-12-31T08:47:29Z",
     "https://t.me/KyivCityOfficial/23989": "2026-12-28T15:38:52Z",
-    "https://t.me/KyivCityOfficial/23990": "2026-12-28T09:32:01Z",
     "https://t.me/KyivCityOfficial/23991": "2026-12-28T15:38:37Z",
     "https://t.me/KyivCityOfficial/23992": "2026-12-28T10:42:30Z",
     "https://t.me/KyivCityOfficial/23994": "2026-12-28T12:40:29Z",
@@ -339,6 +350,7 @@
     "https://t.me/KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "https://t.me/KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "https://t.me/KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
+    "https://t.me/KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
     "https://t.me/KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
     "https://t.me/KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "https://t.me/KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
