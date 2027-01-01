@@ -27,32 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T18:30:48Z",
+  "last_post_at": "2027-01-01T20:03:36Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/24077",
-      "photo_source": "generated",
-      "published_at": "2026-12-31T06:47:44Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "У Києві 40 бюветів підключили до генераторів на час відновлення водопостачання; карта бюветів — у «Київ Цифровий» та на сайті Київводфонду.",
-      "telegram_message_id": 288,
-      "title": "40 бюветів Києва підключили до генераторів: де набрати води",
-      "url": "https://t.me/KyivCityOfficial/24077"
-    },
-    {
-      "id": "KyivCityOfficial/24071",
-      "photo_source": "generated",
-      "published_at": "2026-12-31T07:58:58Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня через зникнення напруги на «червоній» лінії метро Києва поїзди курсують між «Академмістечком» і «Арсенальною», ділянка «Дніпро» – «Лісова» закрита; на «синій» лінії збільшені інтервали.",
-      "telegram_message_id": 289,
-      "title": "Червона лінія метро Києва — від «Академмістечка» до «Арсенальної», синя працює з інтервалами",
-      "url": "https://t.me/KyivCityOfficial/24071"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka",
       "photo_source": "source_url",
@@ -388,22 +364,34 @@
       "telegram_message_id": 317,
       "title": "Суд не визнав незаконним звільнення менеджерки, яка скаржилася на роман керівника з 19-річною підлеглою",
       "url": "https://sud.ua/uk/news/abroad/382001-nachalnyk-zustrichavsia-z-19-richnoiu-pidlehloiu-a-zvilnyly-menedzherku-iaka-oburylasia-shcho-vyrishyv-sud"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty",
+      "photo_source": "source_url",
+      "published_at": "2027-01-01T20:03:36Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 2027 року для мешканців багатоквартирних будинків Києва плата за сміття становитиме 55,39 грн на особу щомісяця.",
+      "telegram_message_id": 318,
+      "title": "З 2027 року кияни платитимуть за сміття 55,39 грн на особу щомісяця",
+      "url": "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 10,
-      "ukraine": 20
+      "kyiv": 8,
+      "ukraine": 21
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 8,
+      "kyiv_utility": 6,
       "ua_business": 1,
-      "ua_laws": 19
+      "ua_laws": 20
     },
-    "kyiv_share": 0.3333,
-    "total_36h": 30,
-    "ukraine_share": 0.6667,
+    "kyiv_share": 0.2759,
+    "total_36h": 29,
+    "ukraine_share": 0.7241,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -431,7 +419,6 @@
     "KyivCityOfficial/24084": "2027-01-01T09:14:21Z",
     "KyivCityOfficial/24085": "2027-01-01T11:09:17Z",
     "KyivCityOfficial/24086": "2027-01-01T18:30:41Z",
-    "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
     "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
     "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/": "2026-12-31T13:50:54Z",
@@ -461,6 +448,7 @@
     "https://sud.ua/uk/news/ukraine/381985-pensii-shakhtariv-veteraniv-ta-donoriv-pererakhuvaly-shcho-zminylosia-u-2027-rotsi": "2027-01-01T15:11:38Z",
     "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut": "2027-01-01T16:10:38Z",
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
+    "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty": "2027-01-01T20:03:36Z",
     "https://t.me/KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "https://t.me/KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "https://t.me/KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
@@ -484,16 +472,6 @@
     "https://t.me/KyivCityOfficial/24084": "2027-01-01T09:14:21Z",
     "https://t.me/KyivCityOfficial/24085": "2027-01-01T11:09:17Z",
     "https://t.me/KyivCityOfficial/24086": "2027-01-01T18:30:41Z",
-    "https://t.me/suspilnenews/81829": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81836": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81839": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81840": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81841": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81842": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81843": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81844": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81846": "2026-12-29T19:24:22Z",
-    "https://t.me/suspilnenews/81853": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81987": "2026-12-31T19:33:28Z",
     "https://t.me/suspilnenews/81988": "2026-12-31T19:33:28Z",
     "https://t.me/suspilnenews/81998": "2026-12-31T19:33:28Z",
@@ -509,16 +487,6 @@
     "https://t.me/suspilnenews/82008": "2027-01-01T04:47:53Z",
     "https://t.me/suspilnenews/82009": "2027-01-01T04:47:53Z",
     "https://t.me/suspilnenews/82010": "2027-01-01T04:47:53Z",
-    "suspilnenews/81829": "2026-12-29T19:24:22Z",
-    "suspilnenews/81836": "2026-12-29T19:24:22Z",
-    "suspilnenews/81839": "2026-12-29T19:24:22Z",
-    "suspilnenews/81840": "2026-12-29T19:24:22Z",
-    "suspilnenews/81841": "2026-12-29T19:24:22Z",
-    "suspilnenews/81842": "2026-12-29T19:24:22Z",
-    "suspilnenews/81843": "2026-12-29T19:24:22Z",
-    "suspilnenews/81844": "2026-12-29T19:24:22Z",
-    "suspilnenews/81846": "2026-12-29T19:24:22Z",
-    "suspilnenews/81853": "2026-12-29T19:24:22Z",
     "suspilnenews/81987": "2026-12-31T19:33:28Z",
     "suspilnenews/81988": "2026-12-31T19:33:28Z",
     "suspilnenews/81998": "2026-12-31T19:33:28Z",
