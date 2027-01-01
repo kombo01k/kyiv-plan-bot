@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T11:09:17Z",
+  "last_post_at": "2027-01-01T12:00:40Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula",
@@ -304,22 +304,34 @@
       "telegram_message_id": 309,
       "title": "Просп. Лобановського: автобуси №11-ТР, 22, 42-ТР, 91, 119 курсують зі змінами через пошкодження мереж",
       "url": "https://t.me/KyivCityOfficial/24085"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/381970-zhinka-zahynula-pid-vantazhnym-potiahom-cherez-porushennia-pravyl-chy-povynna-ukrzaliznytsia-platyty-ii-dochkam-kompensatsiiu",
+      "photo_source": "source_url",
+      "published_at": "2027-01-01T12:00:40Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд поклав моральну шкоду за загибель жінки під вантажним потягом на володільця джерела підвищеної небезпеки — Укрзалізницю, попри порушення правил загиблою та відсутність вини машиніста.",
+      "telegram_message_id": 310,
+      "title": "Загибель під вантажним потягом: суд поклав моральну шкоду на володільця джерела підвищеної небезпеки",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/381970-zhinka-zahynula-pid-vantazhnym-potiahom-cherez-porushennia-pravyl-chy-povynna-ukrzaliznytsia-platyty-ii-dochkam-kompensatsiiu"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 10,
-      "ukraine": 13
+      "ukraine": 14
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 8,
       "ua_business": 1,
-      "ua_laws": 12
+      "ua_laws": 13
     },
-    "kyiv_share": 0.4348,
-    "total_36h": 23,
-    "ukraine_share": 0.5652,
+    "kyiv_share": 0.4167,
+    "total_36h": 24,
+    "ukraine_share": 0.5833,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -360,11 +372,11 @@
     "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
     "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu": "2027-01-01T08:01:09Z",
     "https://sud.ua/uk/news/auto/381959-imenni-nomery-na-avto-u-podarunok-u-mvs-poiasnyly-iak-zrobyty-siurpryz-zakonno": "2027-01-01T10:13:43Z",
-    "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
     "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381771-cholovika-z-haliutsynatsiiamy-iakyi-perebuvav-na-narkolohichnomu-obliku-z-2014-roku-mobilizuvaly-ta-pryznachyly-vodiiem-shcho-vyrishyv-sud": "2026-12-31T14:41:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/381873-na-lvivshchyni-shkoliar-propustyv-266-urokiv-bez-povazhnykh-prychyn-sud-oshtrafuvav-matir": "2026-12-31T20:27:55Z",
     "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud": "2026-12-31T12:37:59Z",
+    "https://sud.ua/uk/news/sudova-praktyka/381970-zhinka-zahynula-pid-vantazhnym-potiahom-cherez-porushennia-pravyl-chy-povynna-ukrzaliznytsia-platyty-ii-dochkam-kompensatsiiu": "2027-01-01T12:00:40Z",
     "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku": "2026-12-30T20:31:39Z",
     "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
