@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T08:01:09Z",
+  "last_post_at": "2027-01-01T09:14:21Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku",
-      "photo_source": "source_url",
-      "published_at": "2026-12-30T20:31:39Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Роботодавець не має права звільняти працівника пенсійного віку лише через вік; законні підстави — скорочення штату чи невідповідність, примус до заяви за власним бажанням оскаржується в суді.",
-      "telegram_message_id": 286,
-      "title": "Звільнення працівника пенсійного віку: коли роботодавець має право, а коли — ні",
-      "url": "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula",
       "photo_source": "source_url",
@@ -280,22 +268,34 @@
       "telegram_message_id": 306,
       "title": "США автоматично продовжили захист для українців до квітня 2027 року: що з дозволами на роботу",
       "url": "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu"
+    },
+    {
+      "id": "KyivCityOfficial/24084",
+      "photo_source": "generated",
+      "published_at": "2027-01-01T09:14:21Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "1 січня на просп. Валерія Лобановського стався прорив тепломережі з проваллям: перекрито рух у напрямку вул. Володимира Брожка, без опалення 12 будинків, об’їзд — бульв. Миколи Міхновського та просп. Голосіївським.",
+      "telegram_message_id": 307,
+      "title": "Просп. Лобановського перекрито через прорив тепломережі: без опалення 12 будинків",
+      "url": "https://t.me/KyivCityOfficial/24084"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 8,
-      "ukraine": 13
+      "kyiv": 9,
+      "ukraine": 12
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 6,
+      "kyiv_utility": 7,
       "ua_business": 1,
-      "ua_laws": 12
+      "ua_laws": 11
     },
-    "kyiv_share": 0.381,
+    "kyiv_share": 0.4286,
     "total_36h": 21,
-    "ukraine_share": 0.619,
+    "ukraine_share": 0.5714,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -328,6 +328,7 @@
     "KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "KyivCityOfficial/24081": "2027-01-01T05:43:00Z",
     "KyivCityOfficial/24083": "2027-01-01T08:01:04Z",
+    "KyivCityOfficial/24084": "2027-01-01T09:14:21Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
     "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
@@ -335,7 +336,6 @@
     "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
     "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu": "2027-01-01T08:01:09Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
-    "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
     "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381771-cholovika-z-haliutsynatsiiamy-iakyi-perebuvav-na-narkolohichnomu-obliku-z-2014-roku-mobilizuvaly-ta-pryznachyly-vodiiem-shcho-vyrishyv-sud": "2026-12-31T14:41:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/381873-na-lvivshchyni-shkoliar-propustyv-266-urokiv-bez-povazhnykh-prychyn-sud-oshtrafuvav-matir": "2026-12-31T20:27:55Z",
@@ -380,6 +380,7 @@
     "https://t.me/KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "https://t.me/KyivCityOfficial/24081": "2027-01-01T05:43:00Z",
     "https://t.me/KyivCityOfficial/24083": "2027-01-01T08:01:04Z",
+    "https://t.me/KyivCityOfficial/24084": "2027-01-01T09:14:21Z",
     "https://t.me/suspilnenews/81829": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81836": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81839": "2026-12-29T19:24:22Z",
