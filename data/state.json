@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T16:10:38Z",
+  "last_post_at": "2027-01-01T17:07:25Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula",
@@ -364,29 +364,40 @@
       "telegram_message_id": 314,
       "title": "З 1 січня вода подорожчає: єдиного тарифу для всієї України немає",
       "url": "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut"
+    },
+    {
+      "id": "https://sud.ua/uk/news/publication/381850-u-lutsku-zhinka-vymahala-kvartyru-ta-500-tysiach-hryven-kompensatsii-pislia-znesennia-hurtozhytku-shcho-vyrishyv-verkhovnyi-sud",
+      "photo_source": "source_url",
+      "published_at": "2027-01-01T17:07:25Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Верховний Суд відмовив жінці у стягненні квартири та 500 тис. грн компенсації за знесений гуртожиток у Луцьку, вказавши, що новий власник заводу не зобов’язаний надавати житло мешканцям.",
+      "telegram_message_id": 315,
+      "title": "Верховний Суд: новий власник заводу не зобов’язаний давати житло мешканцям гуртожитку",
+      "url": "https://sud.ua/uk/news/publication/381850-u-lutsku-zhinka-vymahala-kvartyru-ta-500-tysiach-hryven-kompensatsii-pislia-znesennia-hurtozhytku-shcho-vyrishyv-verkhovnyi-sud"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 10,
-      "ukraine": 18
+      "ukraine": 19
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 8,
       "ua_business": 1,
-      "ua_laws": 17
+      "ua_laws": 18
     },
-    "kyiv_share": 0.3571,
-    "total_36h": 28,
-    "ukraine_share": 0.6429,
+    "kyiv_share": 0.3448,
+    "total_36h": 29,
+    "ukraine_share": 0.6552,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
     "KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
-    "KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
@@ -417,6 +428,7 @@
     "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu": "2027-01-01T08:01:09Z",
     "https://sud.ua/uk/news/auto/381959-imenni-nomery-na-avto-u-podarunok-u-mvs-poiasnyly-iak-zrobyty-siurpryz-zakonno": "2027-01-01T10:13:43Z",
     "https://sud.ua/uk/news/publication/381797-vs-poiasnyv-koly-podatkova-maie-vrakhuvaty-dokumenty-podani-pislia-perevirky-spravu-pro-220-mln-hryven-pdv-povernuly-na-novyi-rozhliad": "2027-01-01T14:17:18Z",
+    "https://sud.ua/uk/news/publication/381850-u-lutsku-zhinka-vymahala-kvartyru-ta-500-tysiach-hryven-kompensatsii-pislia-znesennia-hurtozhytku-shcho-vyrishyv-verkhovnyi-sud": "2027-01-01T17:07:25Z",
     "https://sud.ua/uk/news/publication/381889-batko-sam-vykhovuvav-donku-a-maty-ne-vidviduvala-shkolu-ta-ne-tsikavylasia-dytynoiu-chomu-verkhovnyi-sud-vidmovyv-u-pozbavlenni-batkivskykh-prav": "2027-01-01T15:11:33Z",
     "https://sud.ua/uk/news/sudova-praktyka/381771-cholovika-z-haliutsynatsiiamy-iakyi-perebuvav-na-narkolohichnomu-obliku-z-2014-roku-mobilizuvaly-ta-pryznachyly-vodiiem-shcho-vyrishyv-sud": "2026-12-31T14:41:41Z",
     "https://sud.ua/uk/news/sudova-praktyka/381873-na-lvivshchyni-shkoliar-propustyv-266-urokiv-bez-povazhnykh-prychyn-sud-oshtrafuvav-matir": "2026-12-31T20:27:55Z",
@@ -438,7 +450,6 @@
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
     "https://t.me/KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
     "https://t.me/KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
-    "https://t.me/KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "https://t.me/KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "https://t.me/KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "https://t.me/KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
