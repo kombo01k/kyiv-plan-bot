@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T10:13:43Z",
+  "last_post_at": "2027-01-01T11:09:17Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula",
@@ -292,27 +292,38 @@
       "telegram_message_id": 308,
       "title": "Іменні номери на авто у подарунок: МВС пояснило, як зробити сюрприз законно",
       "url": "https://sud.ua/uk/news/auto/381959-imenni-nomery-na-avto-u-podarunok-u-mvs-poiasnyly-iak-zrobyty-siurpryz-zakonno"
+    },
+    {
+      "id": "KyivCityOfficial/24085",
+      "photo_source": "generated",
+      "published_at": "2027-01-01T11:09:17Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Через пошкодження інженерних мереж на просп. Валерія Лобановського автобуси №11-ТР, 22, 42-ТР, 91, 119 курсують зі змінами; рух перекрито в напрямку вул. Володимира Брожка, об’їзд — бульв. Миколи Міхновського та просп. Голосіївський.",
+      "telegram_message_id": 309,
+      "title": "Просп. Лобановського: автобуси №11-ТР, 22, 42-ТР, 91, 119 курсують зі змінами через пошкодження мереж",
+      "url": "https://t.me/KyivCityOfficial/24085"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
+      "kyiv": 10,
       "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 7,
+      "kyiv_utility": 8,
       "ua_business": 1,
       "ua_laws": 12
     },
-    "kyiv_share": 0.4091,
-    "total_36h": 22,
-    "ukraine_share": 0.5909,
+    "kyiv_share": 0.4348,
+    "total_36h": 23,
+    "ukraine_share": 0.5652,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
     "KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
     "KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
@@ -341,6 +352,7 @@
     "KyivCityOfficial/24081": "2027-01-01T05:43:00Z",
     "KyivCityOfficial/24083": "2027-01-01T08:01:04Z",
     "KyivCityOfficial/24084": "2027-01-01T09:14:21Z",
+    "KyivCityOfficial/24085": "2027-01-01T11:09:17Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
     "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
@@ -364,7 +376,6 @@
     "https://sud.ua/uk/news/ukraine/381935-hralnyi-biznes-u-2026-rotsi-splatyv-na-25-menshe-podatkiv-u-radi-zaiavyly-pro-problemy-z-kontrolem": "2026-12-31T15:37:46Z",
     "https://sud.ua/uk/news/ukraine/381946-novyi-rik-iz-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-v-ukraini-1-sichnia": "2026-12-31T16:38:20Z",
     "https://sud.ua/uk/news/ukraine/381949-volodymyr-zelenskyi-vyviv-andriia-pyshnoho-zi-skladu-rnbo": "2026-12-31T17:35:33Z",
-    "https://t.me/KyivCityOfficial/24013": "2026-12-29T10:16:55Z",
     "https://t.me/KyivCityOfficial/24017": "2026-12-29T12:06:28Z",
     "https://t.me/KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
     "https://t.me/KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
@@ -393,6 +404,7 @@
     "https://t.me/KyivCityOfficial/24081": "2027-01-01T05:43:00Z",
     "https://t.me/KyivCityOfficial/24083": "2027-01-01T08:01:04Z",
     "https://t.me/KyivCityOfficial/24084": "2027-01-01T09:14:21Z",
+    "https://t.me/KyivCityOfficial/24085": "2027-01-01T11:09:17Z",
     "https://t.me/suspilnenews/81829": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81836": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81839": "2026-12-29T19:24:22Z",
