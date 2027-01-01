@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T06:50:47Z",
+  "last_post_at": "2027-01-01T08:01:09Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku",
@@ -268,22 +268,34 @@
       "telegram_message_id": 305,
       "title": "9:00 — загальнонаціональна хвилина мовчання: зупиніться й згадайте загиблих",
       "url": "https://t.me/KyivCityOfficial/24078"
+    },
+    {
+      "id": "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu",
+      "photo_source": "source_url",
+      "published_at": "2027-01-01T08:01:09Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "США автоматично продовжили захисний статус і дозволи на роботу для українців до квітня 2027 року.",
+      "telegram_message_id": 306,
+      "title": "США автоматично продовжили захист для українців до квітня 2027 року: що з дозволами на роботу",
+      "url": "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 8,
-      "ukraine": 12
+      "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 6,
       "ua_business": 1,
-      "ua_laws": 11
+      "ua_laws": 12
     },
-    "kyiv_share": 0.4,
-    "total_36h": 20,
-    "ukraine_share": 0.6,
+    "kyiv_share": 0.381,
+    "total_36h": 21,
+    "ukraine_share": 0.619,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -315,13 +327,14 @@
     "KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
     "KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "KyivCityOfficial/24081": "2027-01-01T05:43:00Z",
+    "KyivCityOfficial/24083": "2027-01-01T08:01:04Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
     "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
     "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/": "2026-12-31T13:50:54Z",
     "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
+    "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu": "2027-01-01T08:01:09Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
-    "https://sud.ua/uk/news/publication/381613-mist-poshkodzheno-metro-zupynylosia-na-dorohakh-kolaps-a-robotodavets-chekaie-v-ofisi-chy-mozhna-zvilnyty-pratsivnyka-za-neiavku": "2026-12-29T07:00:17Z",
     "https://sud.ua/uk/news/publication/381621-kulkova-ruchka-proty-chornylnoi-iak-riznytsia-u-zrazkakh-pidpysu-vplynula-na-spir-sester-za-spadshchynu-rishennia-verkhovnoho-sudu": "2026-12-29T08:09:07Z",
     "https://sud.ua/uk/news/publication/381680-minsotspolityky-hotuie-novi-obmezhennia-spetspensii-na-2027-rik-vyplata-viiskovym-bez-koefitsiientiv-zalezhatyme-vid-reiestru-veteraniv-viiny": "2026-12-29T12:06:39Z",
     "https://sud.ua/uk/news/sudova-praktyka/381771-cholovika-z-haliutsynatsiiamy-iakyi-perebuvav-na-narkolohichnomu-obliku-z-2014-roku-mobilizuvaly-ta-pryznachyly-vodiiem-shcho-vyrishyv-sud": "2026-12-31T14:41:41Z",
@@ -366,6 +379,7 @@
     "https://t.me/KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
     "https://t.me/KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "https://t.me/KyivCityOfficial/24081": "2027-01-01T05:43:00Z",
+    "https://t.me/KyivCityOfficial/24083": "2027-01-01T08:01:04Z",
     "https://t.me/suspilnenews/81829": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81836": "2026-12-29T19:24:22Z",
     "https://t.me/suspilnenews/81839": "2026-12-29T19:24:22Z",
