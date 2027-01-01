@@ -27,7 +27,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T15:11:38Z",
+  "last_post_at": "2027-01-01T16:10:38Z",
   "published_36h": [
     {
       "id": "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula",
@@ -352,28 +352,39 @@
       "telegram_message_id": 313,
       "title": "Пенсії шахтарів, ветеранів і донорів перерахували: що змінилося у 2027 році",
       "url": "https://sud.ua/uk/news/ukraine/381985-pensii-shakhtariv-veteraniv-ta-donoriv-pererakhuvaly-shcho-zminylosia-u-2027-rotsi"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut",
+      "photo_source": "source_url",
+      "published_at": "2027-01-01T16:10:38Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "З 1 січня 2027 року в низці міст України зростають тарифи на воду; єдиного тарифу для всієї країни немає.",
+      "telegram_message_id": 314,
+      "title": "З 1 січня вода подорожчає: єдиного тарифу для всієї України немає",
+      "url": "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 10,
-      "ukraine": 17
+      "ukraine": 18
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 8,
       "ua_business": 1,
-      "ua_laws": 16
+      "ua_laws": 17
     },
-    "kyiv_share": 0.3704,
-    "total_36h": 27,
-    "ukraine_share": 0.6296,
+    "kyiv_share": 0.3571,
+    "total_36h": 28,
+    "ukraine_share": 0.6429,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
-    "KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
@@ -423,9 +434,9 @@
     "https://sud.ua/uk/news/ukraine/381946-novyi-rik-iz-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-v-ukraini-1-sichnia": "2026-12-31T16:38:20Z",
     "https://sud.ua/uk/news/ukraine/381949-volodymyr-zelenskyi-vyviv-andriia-pyshnoho-zi-skladu-rnbo": "2026-12-31T17:35:33Z",
     "https://sud.ua/uk/news/ukraine/381985-pensii-shakhtariv-veteraniv-ta-donoriv-pererakhuvaly-shcho-zminylosia-u-2027-rotsi": "2027-01-01T15:11:38Z",
+    "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut": "2027-01-01T16:10:38Z",
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
     "https://t.me/KyivCityOfficial/24027": "2026-12-29T18:04:19Z",
-    "https://t.me/KyivCityOfficial/24028": "2026-12-29T15:13:13Z",
     "https://t.me/KyivCityOfficial/24035": "2026-12-29T17:14:28Z",
     "https://t.me/KyivCityOfficial/24037": "2026-12-29T16:13:46Z",
     "https://t.me/KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
