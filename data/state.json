@@ -20,119 +20,15 @@
     "2026-12-31": {
       "evening_2100": true,
       "morning_0655": false
+    },
+    "2027-01-01": {
+      "evening_2100": false,
+      "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2026-12-31T20:27:55Z",
+  "last_post_at": "2027-01-01T04:47:53Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/24060",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T08:45:15Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня о 08:29 у Києві оголошено ракетну загрозу, заклик негайно пройти в укриття.",
-      "telegram_message_id": 275,
-      "title": "Київ: ракетна загроза — негайно в укриття цивільного захисту",
-      "url": "https://t.me/KyivCityOfficial/24060"
-    },
-    {
-      "id": "KyivCityOfficial/24064",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T09:39:52Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня о 09:27 у Києві оголошено відбій повітряної тривоги, що тривала з 07:53.",
-      "telegram_message_id": 276,
-      "title": "Київ: відбій повітряної тривоги",
-      "url": "https://t.me/KyivCityOfficial/24064"
-    },
-    {
-      "id": "KyivCityOfficial/24065",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T10:36:52Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня в Деснянському районі Києва уламки БпЛА з нерозірваною бойовою частиною впали на відкритій території, на місце прямують піротехніки.",
-      "telegram_message_id": 277,
-      "title": "Деснянський район: уламки БпЛА з нерозірваною бойовою частиною впали на відкритій території",
-      "url": "https://t.me/KyivCityOfficial/24065"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol",
-      "photo_source": "source_url",
-      "published_at": "2026-12-30T11:30:50Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "З 1 січня 2027 року українці, які подорожують із дітьми до 16 років, отримають право на першочерговий прикордонний контроль; враховуватимуть вік дитини та склад пасажирів.",
-      "telegram_message_id": 278,
-      "title": "З 1 січня 2027 року на кордоні зміняться правила для українців із маленькими дітьми",
-      "url": "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol"
-    },
-    {
-      "id": "KyivCityOfficial/24066",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T12:34:17Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня о 12:27 у Києві оголошено ракетну загрозу, заклик негайно пройти в укриття.",
-      "telegram_message_id": 279,
-      "title": "Київ: ракетна загроза — негайно в укриття",
-      "url": "https://t.me/KyivCityOfficial/24066"
-    },
-    {
-      "id": "KyivCityOfficial/24062",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T13:47:39Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "31 грудня та 1 січня метро і наземний транспорт Києва працюють за звичним графіком, нічні автобуси 131-Н–134-Н курсують з інтервалом близько години, електротранспорт тимчасово призупинено.",
-      "telegram_message_id": 280,
-      "title": "31 грудня та 1 січня метро і наземний транспорт Києва — за звичним графіком, електротранспорт призупинено",
-      "url": "https://t.me/KyivCityOfficial/24062"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu",
-      "photo_source": "source_url",
-      "published_at": "2026-12-30T14:41:02Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Верховний Суд узагальнив практику у спорах бізнесу й громадян із державою: штрафи за порушення правил торгівлі, земельний податок, анулювання ліцензій.",
-      "telegram_message_id": 281,
-      "title": "Верховний Суд узагальнив практику: штрафи за торгівлю, земельний податок, анулювання ліцензій",
-      "url": "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu"
-    },
-    {
-      "id": "KyivCityOfficial/24074",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T15:37:25Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня рух поїздів на червоній і синій лініях метро Києва тимчасово призупинено через коливання напруги.",
-      "telegram_message_id": 282,
-      "title": "Червона та синя лінії метро Києва тимчасово зупинені через коливання напруги",
-      "url": "https://t.me/KyivCityOfficial/24074"
-    },
-    {
-      "id": "KyivCityOfficial/24073",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T16:34:15Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня рух на відкритій ділянці «червоної» лінії метро Києва відновлено за диспетчерським регулюванням через коливання напруги; інтервали збільшені, «синя» лінія зупинена.",
-      "telegram_message_id": 283,
-      "title": "Червона лінія метро Києва відновила рух: інтервали збільшені через коливання напруги",
-      "url": "https://t.me/KyivCityOfficial/24073"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381868-biznes-pereviriatymut-za-balamy-a-inspektoriv-mozhna-bude-otsinyty-kabmin-zatverdyv-novi-pravyla-derzhavnoho-kontroliu",
       "photo_source": "source_url",
@@ -360,22 +256,34 @@
       "telegram_message_id": 302,
       "title": "Суд оштрафував матір школяра, який пропустив 266 уроків",
       "url": "https://sud.ua/uk/news/sudova-praktyka/381873-na-lvivshchyni-shkoliar-propustyv-266-urokiv-bez-povazhnykh-prychyn-sud-oshtrafuvav-matir"
+    },
+    {
+      "id": "digest:2027-01-01:morning_0655",
+      "photo_source": "source_url",
+      "published_at": "2027-01-01T04:47:53Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Привітання Президента з Новим роком; 17 обстрілів на Олександрівському напрямку; США виходять з ЮНЕСКО.",
+      "telegram_message_id": 303,
+      "title": "Ранковий дайджест Києва — головне на 1 січня 2027",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 13,
-      "ukraine": 15
+      "kyiv": 7,
+      "ukraine": 13
     },
     "by_rubric": {
-      "kyiv_digest": 1,
-      "kyiv_utility": 12,
+      "kyiv_digest": 2,
+      "kyiv_utility": 5,
       "ua_business": 1,
-      "ua_laws": 14
+      "ua_laws": 12
     },
-    "kyiv_share": 0.4643,
-    "total_36h": 28,
-    "ukraine_share": 0.5357,
+    "kyiv_share": 0.35,
+    "total_36h": 20,
+    "ukraine_share": 0.65,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -407,6 +315,7 @@
     "KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "digest:2026-12-29:evening_2100": "2026-12-29T19:24:22Z",
     "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
+    "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
     "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/": "2026-12-31T13:50:54Z",
     "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
     "https://sud.ua/uk/news/mobolizaciya/381669-choloviku-vypovniuietsia-60-rokiv-u-2027-rotsi-chy-vykliuchat-ioho-avtomatychno-z-viiskovoho-obliku-ta-koly-potribno-ity-do-ttsk": "2026-12-29T11:14:31Z",
@@ -475,6 +384,10 @@
     "https://t.me/suspilnenews/82004": "2026-12-31T19:33:28Z",
     "https://t.me/suspilnenews/82005": "2026-12-31T19:33:28Z",
     "https://t.me/suspilnenews/82006": "2026-12-31T19:33:28Z",
+    "https://t.me/suspilnenews/82007": "2027-01-01T04:47:53Z",
+    "https://t.me/suspilnenews/82008": "2027-01-01T04:47:53Z",
+    "https://t.me/suspilnenews/82009": "2027-01-01T04:47:53Z",
+    "https://t.me/suspilnenews/82010": "2027-01-01T04:47:53Z",
     "suspilnenews/81829": "2026-12-29T19:24:22Z",
     "suspilnenews/81836": "2026-12-29T19:24:22Z",
     "suspilnenews/81839": "2026-12-29T19:24:22Z",
@@ -495,6 +408,10 @@
     "suspilnenews/82003": "2026-12-31T19:33:28Z",
     "suspilnenews/82004": "2026-12-31T19:33:28Z",
     "suspilnenews/82005": "2026-12-31T19:33:28Z",
-    "suspilnenews/82006": "2026-12-31T19:33:28Z"
+    "suspilnenews/82006": "2026-12-31T19:33:28Z",
+    "suspilnenews/82007": "2027-01-01T04:47:53Z",
+    "suspilnenews/82008": "2027-01-01T04:47:53Z",
+    "suspilnenews/82009": "2027-01-01T04:47:53Z",
+    "suspilnenews/82010": "2027-01-01T04:47:53Z"
   }
 }
