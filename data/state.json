@@ -27,20 +27,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T05:43:00Z",
+  "last_post_at": "2027-01-01T06:50:47Z",
   "published_36h": [
-    {
-      "id": "KyivCityOfficial/24072",
-      "photo_source": "generated",
-      "published_at": "2026-12-30T18:31:59Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня рух на відкритій ділянці «червоної» лінії метро Києва відновлено за диспетчерським регулюванням через коливання напруги; інтервали збільшені, «синя» лінія зупинена.",
-      "telegram_message_id": 285,
-      "title": "Червона лінія метро Києва відновила рух: інтервали збільшені через коливання напруги",
-      "url": "https://t.me/KyivCityOfficial/24072"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku",
       "photo_source": "source_url",
@@ -268,6 +256,18 @@
       "telegram_message_id": 304,
       "title": "Мер Києва передав захисникам на Харківському напрямку та Донбасі 14 500 БпЛА",
       "url": "https://t.me/KyivCityOfficial/24081"
+    },
+    {
+      "id": "KyivCityOfficial/24078",
+      "photo_source": "generated",
+      "published_at": "2027-01-01T06:50:47Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "31 грудня о 9:00 в Україні оголошено загальнонаціональну хвилину мовчання для вшанування пам’яті загиблих у війні.",
+      "telegram_message_id": 305,
+      "title": "9:00 — загальнонаціональна хвилина мовчання: зупиніться й згадайте загиблих",
+      "url": "https://t.me/KyivCityOfficial/24078"
     }
   ],
   "quota_stats": {
@@ -311,6 +311,7 @@
     "KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
+    "KyivCityOfficial/24078": "2027-01-01T06:50:47Z",
     "KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
     "KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "KyivCityOfficial/24081": "2027-01-01T05:43:00Z",
@@ -361,6 +362,7 @@
     "https://t.me/KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
     "https://t.me/KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "https://t.me/KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
+    "https://t.me/KyivCityOfficial/24078": "2027-01-01T06:50:47Z",
     "https://t.me/KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
     "https://t.me/KyivCityOfficial/24080": "2026-12-31T12:37:54Z",
     "https://t.me/KyivCityOfficial/24081": "2027-01-01T05:43:00Z",
