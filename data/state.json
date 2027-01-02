@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T15:28:03Z",
+  "last_post_at": "2027-01-02T15:57:59Z",
   "published_36h": [
     {
       "id": "digest:2027-01-01:morning_0655",
@@ -392,22 +392,34 @@
       "telegram_message_id": 332,
       "title": "Аварія в енергосистемі: частина Києва може залишитися без води",
       "url": "https://epravda.com.ua/energetika/chastina-kiyeva-mozhe-opinitis-bez-vodi-829324/"
+    },
+    {
+      "id": "https://sud.ua/uk/news/abroad/382058-nimechchyna-vystupyla-proty-povernennia-rosiian-u-svitovyi-sport-do-zavershennia-viiny-v-ukraini",
+      "photo_source": "source_url",
+      "published_at": "2027-01-02T15:57:59Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Німеччина виступила проти повернення російських спортсменів у міжнародний спорт до встановлення справедливого миру в Україні та не виключає відмови у візах.",
+      "telegram_message_id": 333,
+      "title": "Німеччина проти повернення росіян у світовий спорт до миру в Україні",
+      "url": "https://sud.ua/uk/news/abroad/382058-nimechchyna-vystupyla-proty-povernennia-rosiian-u-svitovyi-sport-do-zavershennia-viiny-v-ukraini"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 10,
-      "ukraine": 20
+      "ukraine": 21
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 8,
       "ua_business": 2,
-      "ua_laws": 18
+      "ua_laws": 19
     },
-    "kyiv_share": 0.3333,
-    "total_36h": 30,
-    "ukraine_share": 0.6667,
+    "kyiv_share": 0.3226,
+    "total_36h": 31,
+    "ukraine_share": 0.6774,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -416,7 +428,6 @@
     "KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
     "KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
-    "KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
     "KyivCityOfficial/24078": "2027-01-01T06:50:47Z",
     "KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
@@ -439,6 +450,7 @@
     "https://epravda.com.ua/svit/nafta-na-dorozi-do-rizkogo-stribka-cini-pislya-novih-atak-po-iranu-829321/": "2027-01-02T12:29:57Z",
     "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu": "2027-01-01T08:01:09Z",
     "https://sud.ua/uk/news/abroad/382001-nachalnyk-zustrichavsia-z-19-richnoiu-pidlehloiu-a-zvilnyly-menedzherku-iaka-oburylasia-shcho-vyrishyv-sud": "2027-01-01T18:30:48Z",
+    "https://sud.ua/uk/news/abroad/382058-nimechchyna-vystupyla-proty-povernennia-rosiian-u-svitovyi-sport-do-zavershennia-viiny-v-ukraini": "2027-01-02T15:57:59Z",
     "https://sud.ua/uk/news/auto/381959-imenni-nomery-na-avto-u-podarunok-u-mvs-poiasnyly-iak-zrobyty-siurpryz-zakonno": "2027-01-01T10:13:43Z",
     "https://sud.ua/uk/news/publication/381797-vs-poiasnyv-koly-podatkova-maie-vrakhuvaty-dokumenty-podani-pislia-perevirky-spravu-pro-220-mln-hryven-pdv-povernuly-na-novyi-rozhliad": "2027-01-01T14:17:18Z",
     "https://sud.ua/uk/news/publication/381850-u-lutsku-zhinka-vymahala-kvartyru-ta-500-tysiach-hryven-kompensatsii-pislia-znesennia-hurtozhytku-shcho-vyrishyv-verkhovnyi-sud": "2027-01-01T17:07:25Z",
@@ -472,7 +484,6 @@
     "https://t.me/KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
     "https://t.me/KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
     "https://t.me/KyivCityOfficial/24073": "2026-12-30T16:34:15Z",
-    "https://t.me/KyivCityOfficial/24074": "2026-12-30T15:37:25Z",
     "https://t.me/KyivCityOfficial/24077": "2026-12-31T06:47:44Z",
     "https://t.me/KyivCityOfficial/24078": "2027-01-01T06:50:47Z",
     "https://t.me/KyivCityOfficial/24079": "2026-12-31T10:39:54Z",
