@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T11:56:33Z",
+  "last_post_at": "2027-01-02T12:29:57Z",
   "published_36h": [
     {
       "id": "digest:2027-01-01:morning_0655",
@@ -332,22 +332,34 @@
       "telegram_message_id": 327,
       "title": "НМТ-2027: реєстрація орієнтовно з березня, календар ще не затверджено",
       "url": "https://sud.ua/uk/news/ukraine/382043-nmt-2027-koly-rozpochnetsia-reiestratsiia-ta-shcho-potribno-znaty-vypusknykam"
+    },
+    {
+      "id": "https://epravda.com.ua/svit/nafta-na-dorozi-do-rizkogo-stribka-cini-pislya-novih-atak-po-iranu-829321/",
+      "photo_source": "source_url",
+      "published_at": "2027-01-02T12:29:57Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "Нафтові брокери очікують ціну вище $100 за барель через авіаудари США та Ізраїлю по Ірану; ринок стежить за можливими атаками на енергоінфраструктуру регіону.",
+      "telegram_message_id": 328,
+      "title": "Нафтові брокери очікують ціну вище $100 на тлі ударів США по Ірану",
+      "url": "https://epravda.com.ua/svit/nafta-na-dorozi-do-rizkogo-stribka-cini-pislya-novih-atak-po-iranu-829321/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 9,
-      "ukraine": 16
+      "ukraine": 17
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 7,
-      "ua_business": 0,
+      "ua_business": 1,
       "ua_laws": 16
     },
-    "kyiv_share": 0.36,
-    "total_36h": 25,
-    "ukraine_share": 0.64,
+    "kyiv_share": 0.3462,
+    "total_36h": 26,
+    "ukraine_share": 0.6538,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -376,6 +388,7 @@
     "digest:2027-01-02:morning_0655": "2027-01-02T05:28:54Z",
     "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/": "2026-12-31T13:50:54Z",
     "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
+    "https://epravda.com.ua/svit/nafta-na-dorozi-do-rizkogo-stribka-cini-pislya-novih-atak-po-iranu-829321/": "2027-01-02T12:29:57Z",
     "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu": "2027-01-01T08:01:09Z",
     "https://sud.ua/uk/news/abroad/382001-nachalnyk-zustrichavsia-z-19-richnoiu-pidlehloiu-a-zvilnyly-menedzherku-iaka-oburylasia-shcho-vyrishyv-sud": "2027-01-01T18:30:48Z",
     "https://sud.ua/uk/news/auto/381959-imenni-nomery-na-avto-u-podarunok-u-mvs-poiasnyly-iak-zrobyty-siurpryz-zakonno": "2027-01-01T10:13:43Z",
