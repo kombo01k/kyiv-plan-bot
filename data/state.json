@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T09:07:46Z",
+  "last_post_at": "2027-01-02T10:02:05Z",
   "published_36h": [
     {
       "id": "digest:2027-01-01:morning_0655",
@@ -284,28 +284,39 @@
       "telegram_message_id": 323,
       "title": "Голосіївський район: БпЛА впав на відкритій території, екстрені служби прямують на місце",
       "url": "https://t.me/KyivCityOfficial/24095"
+    },
+    {
+      "id": "KyivCityOfficial/24097",
+      "photo_source": "generated",
+      "published_at": "2027-01-02T10:02:05Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "2 січня о 09:51 у Києві оголошено відбій повітряної тривоги.",
+      "telegram_message_id": 324,
+      "title": "Відбій повітряної тривоги в Києві",
+      "url": "https://t.me/KyivCityOfficial/24097"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 8,
+      "kyiv": 9,
       "ukraine": 13
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 6,
+      "kyiv_utility": 7,
       "ua_business": 0,
       "ua_laws": 13
     },
-    "kyiv_share": 0.381,
-    "total_36h": 21,
-    "ukraine_share": 0.619,
+    "kyiv_share": 0.4091,
+    "total_36h": 22,
+    "ukraine_share": 0.5909,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
-    "KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
     "KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
@@ -324,6 +335,7 @@
     "KyivCityOfficial/24086": "2027-01-01T18:30:41Z",
     "KyivCityOfficial/24093": "2027-01-02T08:15:02Z",
     "KyivCityOfficial/24095": "2027-01-02T09:07:46Z",
+    "KyivCityOfficial/24097": "2027-01-02T10:02:05Z",
     "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
     "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
     "digest:2027-01-02:morning_0655": "2027-01-02T05:28:54Z",
@@ -358,7 +370,6 @@
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
     "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty": "2027-01-01T20:03:36Z",
     "https://t.me/KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
-    "https://t.me/KyivCityOfficial/24064": "2026-12-30T09:39:52Z",
     "https://t.me/KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "https://t.me/KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
     "https://t.me/KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
@@ -377,6 +388,7 @@
     "https://t.me/KyivCityOfficial/24086": "2027-01-01T18:30:41Z",
     "https://t.me/KyivCityOfficial/24093": "2027-01-02T08:15:02Z",
     "https://t.me/KyivCityOfficial/24095": "2027-01-02T09:07:46Z",
+    "https://t.me/KyivCityOfficial/24097": "2027-01-02T10:02:05Z",
     "https://t.me/suspilnenews/81987": "2026-12-31T19:33:28Z",
     "https://t.me/suspilnenews/81988": "2026-12-31T19:33:28Z",
     "https://t.me/suspilnenews/81998": "2026-12-31T19:33:28Z",
