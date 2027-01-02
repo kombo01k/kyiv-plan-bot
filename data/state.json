@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T10:02:05Z",
+  "last_post_at": "2027-01-02T10:57:49Z",
   "published_36h": [
     {
       "id": "digest:2027-01-01:morning_0655",
@@ -296,28 +296,39 @@
       "telegram_message_id": 324,
       "title": "Відбій повітряної тривоги в Києві",
       "url": "https://t.me/KyivCityOfficial/24097"
+    },
+    {
+      "id": "https://sud.ua/uk/news/sudova-praktyka/382040-ponad-30-rokiv-sluzhby-ta-iii-hrupa-invalidnosti-kolyshnii-spivrobitnyk-sizo-cherez-sud-vidstoiav-pravo-na-212-tysiach-hryven-dopomohy",
+      "photo_source": "source_url",
+      "published_at": "2027-01-02T10:57:49Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Суд зобов’язав Мін’юст виплатити 211 960 грн одноразової допомоги колишньому співробітнику СІЗО з III групою інвалідності після понад 30 років служби.",
+      "telegram_message_id": 325,
+      "title": "Суд зобов’язав Мін’юст виплатити 211 960 грн колишньому співробітнику СІЗО з III групою інвалідності",
+      "url": "https://sud.ua/uk/news/sudova-praktyka/382040-ponad-30-rokiv-sluzhby-ta-iii-hrupa-invalidnosti-kolyshnii-spivrobitnyk-sizo-cherez-sud-vidstoiav-pravo-na-212-tysiach-hryven-dopomohy"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 9,
-      "ukraine": 13
+      "ukraine": 14
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 7,
       "ua_business": 0,
-      "ua_laws": 13
+      "ua_laws": 14
     },
-    "kyiv_share": 0.4091,
-    "total_36h": 22,
-    "ukraine_share": 0.5909,
+    "kyiv_share": 0.3913,
+    "total_36h": 23,
+    "ukraine_share": 0.6087,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
     "KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
-    "KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
     "KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
     "KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
@@ -353,6 +364,7 @@
     "https://sud.ua/uk/news/sudova-praktyka/381873-na-lvivshchyni-shkoliar-propustyv-266-urokiv-bez-povazhnykh-prychyn-sud-oshtrafuvav-matir": "2026-12-31T20:27:55Z",
     "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud": "2026-12-31T12:37:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381970-zhinka-zahynula-pid-vantazhnym-potiahom-cherez-porushennia-pravyl-chy-povynna-ukrzaliznytsia-platyty-ii-dochkam-kompensatsiiu": "2027-01-01T12:00:40Z",
+    "https://sud.ua/uk/news/sudova-praktyka/382040-ponad-30-rokiv-sluzhby-ta-iii-hrupa-invalidnosti-kolyshnii-spivrobitnyk-sizo-cherez-sud-vidstoiav-pravo-na-212-tysiach-hryven-dopomohy": "2027-01-02T10:57:49Z",
     "https://sud.ua/uk/news/suspilstvo/382024-naihuchnishi-turystychni-skandaly-2026-roku-do-spysku-potrapyly-ukraintsi": "2027-01-02T07:29:08Z",
     "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku": "2026-12-30T20:31:39Z",
     "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
@@ -370,7 +382,6 @@
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
     "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty": "2027-01-01T20:03:36Z",
     "https://t.me/KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
-    "https://t.me/KyivCityOfficial/24065": "2026-12-30T10:36:52Z",
     "https://t.me/KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
     "https://t.me/KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
     "https://t.me/KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
