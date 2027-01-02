@@ -31,20 +31,8 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T06:09:59Z",
+  "last_post_at": "2027-01-02T07:29:08Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381929-novyi-rezhym-opodatkuvannia-dps-omyne-chastynu-prodavtsiv-tsyfrovoho-kontentu-ale-ie-odyn-niuans",
-      "photo_source": "source_url",
-      "published_at": "2026-12-31T18:32:07Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "ДПС із 1 січня 2027 року запроваджує новий режим оподаткування продавців цифрового контенту, частина з них не підпаде під правила — деталі винятків не оприлюднені.",
-      "telegram_message_id": 300,
-      "title": "ДПС з 2027 року запроваджуватиме новий режим оподаткування продавців цифрового контенту: кого це омине",
-      "url": "https://sud.ua/uk/news/ukraine/381929-novyi-rezhym-opodatkuvannia-dps-omyne-chastynu-prodavtsiv-tsyfrovoho-kontentu-ale-ie-odyn-niuans"
-    },
     {
       "id": "digest:2026-12-31:evening_2100",
       "photo_source": "source_url",
@@ -284,6 +272,18 @@
       "telegram_message_id": 320,
       "title": "Реформа адвокатури: законопроєкт пропонує нові гарантії під час обшуків і Трибунал адвокатської честі",
       "url": "https://sud.ua/uk/news/publication/381938-reforma-advokatury-na-shliakhu-do-ies-u-radi-proponuiut-posylyty-harantii-pid-chas-obshukiv-ta-stvoryty-trybunal-advokatskoi-chesti"
+    },
+    {
+      "id": "https://sud.ua/uk/news/suspilstvo/382024-naihuchnishi-turystychni-skandaly-2026-roku-do-spysku-potrapyly-ukraintsi",
+      "photo_source": "source_url",
+      "published_at": "2027-01-02T07:29:08Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Українці потрапили до антирейтингу найгучніших туристичних скандалів 2026 року; редакція радить перевіряти умови бронювання та страхування.",
+      "telegram_message_id": 321,
+      "title": "Туристичні скандали 2026: українці в антирейтингу",
+      "url": "https://sud.ua/uk/news/suspilstvo/382024-naihuchnishi-turystychni-skandaly-2026-roku-do-spysku-potrapyly-ukraintsi"
     }
   ],
   "quota_stats": {
@@ -304,7 +304,6 @@
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
     "KyivCityOfficial/24060": "2026-12-30T08:45:15Z",
     "KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
@@ -342,6 +341,7 @@
     "https://sud.ua/uk/news/sudova-praktyka/381873-na-lvivshchyni-shkoliar-propustyv-266-urokiv-bez-povazhnykh-prychyn-sud-oshtrafuvav-matir": "2026-12-31T20:27:55Z",
     "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud": "2026-12-31T12:37:59Z",
     "https://sud.ua/uk/news/sudova-praktyka/381970-zhinka-zahynula-pid-vantazhnym-potiahom-cherez-porushennia-pravyl-chy-povynna-ukrzaliznytsia-platyty-ii-dochkam-kompensatsiiu": "2027-01-01T12:00:40Z",
+    "https://sud.ua/uk/news/suspilstvo/382024-naihuchnishi-turystychni-skandaly-2026-roku-do-spysku-potrapyly-ukraintsi": "2027-01-02T07:29:08Z",
     "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku": "2026-12-30T20:31:39Z",
     "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
@@ -357,7 +357,6 @@
     "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut": "2027-01-01T16:10:38Z",
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
     "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty": "2027-01-01T20:03:36Z",
-    "https://t.me/KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "https://t.me/KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
     "https://t.me/KyivCityOfficial/24060": "2026-12-30T08:45:15Z",
     "https://t.me/KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
