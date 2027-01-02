@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T10:57:49Z",
+  "last_post_at": "2027-01-02T11:24:50Z",
   "published_36h": [
     {
       "id": "digest:2027-01-01:morning_0655",
@@ -308,22 +308,34 @@
       "telegram_message_id": 325,
       "title": "Суд зобов’язав Мін’юст виплатити 211 960 грн колишньому співробітнику СІЗО з III групою інвалідності",
       "url": "https://sud.ua/uk/news/sudova-praktyka/382040-ponad-30-rokiv-sluzhby-ta-iii-hrupa-invalidnosti-kolyshnii-spivrobitnyk-sizo-cherez-sud-vidstoiav-pravo-na-212-tysiach-hryven-dopomohy"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/382049-u-kyievi-ta-na-kyivshchyni-diiut-avariini-vidkliuchennia-svitla-shche-u-semy-oblastiakh-masshtabni-znestrumlennia-ukrenerho",
+      "photo_source": "source_url",
+      "published_at": "2027-01-02T11:24:50Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "У Києві та на Київщині діють аварійні відключення світла, ще у семи областях — масштабні знеструмлення через російські атаки.",
+      "telegram_message_id": 326,
+      "title": "Аварійні відключення світла в Києві та на Київщині: часткові знеструмлення ще у семи областях",
+      "url": "https://sud.ua/uk/news/ukraine/382049-u-kyievi-ta-na-kyivshchyni-diiut-avariini-vidkliuchennia-svitla-shche-u-semy-oblastiakh-masshtabni-znestrumlennia-ukrenerho"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 9,
-      "ukraine": 14
+      "ukraine": 15
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 7,
       "ua_business": 0,
-      "ua_laws": 14
+      "ua_laws": 15
     },
-    "kyiv_share": 0.3913,
-    "total_36h": 23,
-    "ukraine_share": 0.6087,
+    "kyiv_share": 0.375,
+    "total_36h": 24,
+    "ukraine_share": 0.625,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -381,6 +393,7 @@
     "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut": "2027-01-01T16:10:38Z",
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
     "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty": "2027-01-01T20:03:36Z",
+    "https://sud.ua/uk/news/ukraine/382049-u-kyievi-ta-na-kyivshchyni-diiut-avariini-vidkliuchennia-svitla-shche-u-semy-oblastiakh-masshtabni-znestrumlennia-ukrenerho": "2027-01-02T11:24:50Z",
     "https://t.me/KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
     "https://t.me/KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
     "https://t.me/KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
