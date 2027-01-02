@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T14:58:59Z",
+  "last_post_at": "2027-01-02T15:28:03Z",
   "published_36h": [
     {
       "id": "digest:2027-01-01:morning_0655",
@@ -380,22 +380,34 @@
       "telegram_message_id": 331,
       "title": "Аптеки та лікарні зможуть накопичувати дворічний запас наркотичних препаратів під час воєнного стану",
       "url": "https://sud.ua/uk/news/ukraine/382067-aptekam-i-likarniam-dozvolyly-zberihaty-dvorichnyi-zapas-narkotychnykh-preparativ"
+    },
+    {
+      "id": "https://epravda.com.ua/energetika/chastina-kiyeva-mozhe-opinitis-bez-vodi-829324/",
+      "photo_source": "source_url",
+      "published_at": "2027-01-02T15:28:03Z",
+      "region": "ukraine",
+      "rubric": "ua_business",
+      "source": "epravda.com.ua",
+      "summary": "Аварія в енергосистемі спричинила можливі перебої з водою в частині Києва; КМДА та «Київводоканал» працюють над відновленням.",
+      "telegram_message_id": 332,
+      "title": "Аварія в енергосистемі: частина Києва може залишитися без води",
+      "url": "https://epravda.com.ua/energetika/chastina-kiyeva-mozhe-opinitis-bez-vodi-829324/"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 10,
-      "ukraine": 19
+      "ukraine": 20
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 8,
-      "ua_business": 1,
+      "ua_business": 2,
       "ua_laws": 18
     },
-    "kyiv_share": 0.3448,
-    "total_36h": 29,
-    "ukraine_share": 0.6552,
+    "kyiv_share": 0.3333,
+    "total_36h": 30,
+    "ukraine_share": 0.6667,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -422,6 +434,7 @@
     "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
     "digest:2027-01-02:morning_0655": "2027-01-02T05:28:54Z",
     "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/": "2026-12-31T13:50:54Z",
+    "https://epravda.com.ua/energetika/chastina-kiyeva-mozhe-opinitis-bez-vodi-829324/": "2027-01-02T15:28:03Z",
     "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
     "https://epravda.com.ua/svit/nafta-na-dorozi-do-rizkogo-stribka-cini-pislya-novih-atak-po-iranu-829321/": "2027-01-02T12:29:57Z",
     "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu": "2027-01-01T08:01:09Z",
