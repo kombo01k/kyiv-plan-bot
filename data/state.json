@@ -24,119 +24,15 @@
     "2027-01-01": {
       "evening_2100": false,
       "morning_0655": true
+    },
+    "2027-01-02": {
+      "evening_2100": false,
+      "morning_0655": true
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-01T20:03:36Z",
+  "last_post_at": "2027-01-02T05:28:54Z",
   "published_36h": [
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka",
-      "photo_source": "source_url",
-      "published_at": "2026-12-31T08:47:29Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "МОН оголосило конкурс на посаду президента КНУКіМ, вибори призначено на 25 березня 2027 року.",
-      "telegram_message_id": 290,
-      "title": "МОН оголосило конкурс на посаду президента КНУКіМ: вибори призначено на 25 березня 2027 року",
-      "url": "https://sud.ua/uk/news/ukraine/381894-mon-oholosylo-konkurs-na-posadu-prezydenta-knukim-koly-oberut-novoho-kerivnyka"
-    },
-    {
-      "id": "KyivCityOfficial/24068",
-      "photo_source": "generated",
-      "published_at": "2026-12-31T09:42:10Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "30 грудня в Святошинському районі Києва вибух і пожежа в офісній будівлі, під завалами можуть бути люди, екстрені служби на місці.",
-      "telegram_message_id": 291,
-      "title": "Святошинський район: вибух і пожежа в офісній будівлі, під завалами можуть бути люди",
-      "url": "https://t.me/KyivCityOfficial/24068"
-    },
-    {
-      "id": "KyivCityOfficial/24079",
-      "photo_source": "generated",
-      "published_at": "2026-12-31T10:39:54Z",
-      "region": "kyiv",
-      "rubric": "kyiv_utility",
-      "source": "KyivCityOfficial",
-      "summary": "31 грудня через нічну атаку в частині районів Києва тимчасово немає води, «Київводоканал» відновлює систему; 40 бюветів підключені до генераторів.",
-      "telegram_message_id": 292,
-      "title": "Через нічну атаку в частині районів Києва немає води: «Київводоканал» відновлює систему",
-      "url": "https://t.me/KyivCityOfficial/24079"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381849-obstril-mozhe-zastaty-v-dorozi-shcho-krashche-z-soboiu-maty-v-avto",
-      "photo_source": "source_url",
-      "published_at": "2026-12-31T11:36:48Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Українцям радять завчасно перевірити комплектацію авто: аптечка, вода, павербанк, ліхтарик, плед і вогнегасник — мінімум для безпеки в дорозі під час обстрілу.",
-      "telegram_message_id": 293,
-      "title": "Обстріл може застати в дорозі: що краще мати в авто",
-      "url": "https://sud.ua/uk/news/ukraine/381849-obstril-mozhe-zastaty-v-dorozi-shcho-krashche-z-soboiu-maty-v-avto"
-    },
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud",
-      "photo_source": "source_url",
-      "published_at": "2026-12-31T12:37:59Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Закарпатський окружний адмінсуд відмовив у поновленні строку та залишив без розгляду позов адвокатки, яка через три роки після дисциплінарного стягнення КДКА пішла до суду, не забравши листів.",
-      "telegram_message_id": 294,
-      "title": "Адвокатка пропустила три роки на оскарження стягнення КДКА — суд залишив позов без розгляду",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/381906-advokatka-ne-zabrala-lysty-vid-kdka-i-cherez-try-roky-pislia-dystsyplinarnoho-stiahnennia-pishla-v-sud"
-    },
-    {
-      "id": "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/",
-      "photo_source": "source_url",
-      "published_at": "2026-12-31T13:50:54Z",
-      "region": "ukraine",
-      "rubric": "ua_business",
-      "source": "epravda.com.ua",
-      "summary": "За фігурантку справи «Карфаген» Єлизавету Івахненко внесено заставу, визначену судом як альтернативу триманню під вартою.",
-      "telegram_message_id": 295,
-      "title": "Справа «Карфаген»: за фігурантку Єлизавету Івахненко внесли заставу",
-      "url": "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/"
-    },
-    {
-      "id": "https://sud.ua/uk/news/sudova-praktyka/381771-cholovika-z-haliutsynatsiiamy-iakyi-perebuvav-na-narkolohichnomu-obliku-z-2014-roku-mobilizuvaly-ta-pryznachyly-vodiiem-shcho-vyrishyv-sud",
-      "photo_source": "source_url",
-      "published_at": "2026-12-31T14:41:41Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Суд відмовив у скасуванні мобілізації чоловіка з галюцинаціями та наркологічним обліком з 2014 року, якого призначили водієм; порушень ТЦК не встановлено.",
-      "telegram_message_id": 296,
-      "title": "Мобілізований із галюцинаціями та обліком з 2014 року: суд не встановив порушень у діях ТЦК",
-      "url": "https://sud.ua/uk/news/sudova-praktyka/381771-cholovika-z-haliutsynatsiiamy-iakyi-perebuvav-na-narkolohichnomu-obliku-z-2014-roku-mobilizuvaly-ta-pryznachyly-vodiiem-shcho-vyrishyv-sud"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381935-hralnyi-biznes-u-2026-rotsi-splatyv-na-25-menshe-podatkiv-u-radi-zaiavyly-pro-problemy-z-kontrolem",
-      "photo_source": "source_url",
-      "published_at": "2026-12-31T15:37:46Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "Гральний бізнес за січень–листопад 2026 року сплатив 12,44 млрд грн податків (на 25% менше), попри зростання виторгів; у Раді кажуть про проблеми з контролем, потенційні втрати бюджету — 60 млрд грн на рік.",
-      "telegram_message_id": 297,
-      "title": "Гральний бізнес сплатив 12,44 млрд грн податків за січень–листопад 2026 року — на 25% менше",
-      "url": "https://sud.ua/uk/news/ukraine/381935-hralnyi-biznes-u-2026-rotsi-splatyv-na-25-menshe-podatkiv-u-radi-zaiavyly-pro-problemy-z-kontrolem"
-    },
-    {
-      "id": "https://sud.ua/uk/news/ukraine/381946-novyi-rik-iz-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-v-ukraini-1-sichnia",
-      "photo_source": "source_url",
-      "published_at": "2026-12-31T16:38:20Z",
-      "region": "ukraine",
-      "rubric": "ua_laws",
-      "source": "sud.ua",
-      "summary": "1 січня в частині регіонів України діятимуть графіки погодинних відключень світла обсягом від 1,5 до 4 черг.",
-      "telegram_message_id": 298,
-      "title": "Новий рік із відключеннями світла: які графіки діятимуть в Україні 1 січня",
-      "url": "https://sud.ua/uk/news/ukraine/381946-novyi-rik-iz-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-v-ukraini-1-sichnia"
-    },
     {
       "id": "https://sud.ua/uk/news/ukraine/381949-volodymyr-zelenskyi-vyviv-andriia-pyshnoho-zi-skladu-rnbo",
       "photo_source": "source_url",
@@ -376,27 +272,38 @@
       "telegram_message_id": 318,
       "title": "З 2027 року кияни платитимуть за сміття 55,39 грн на особу щомісяця",
       "url": "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty"
+    },
+    {
+      "id": "digest:2027-01-02:morning_0655",
+      "photo_source": "source_url",
+      "published_at": "2027-01-02T05:28:54Z",
+      "region": "kyiv",
+      "rubric": "kyiv_digest",
+      "source": "suspilnenews",
+      "summary": "Удар США по Ірану; атака на Суми; графіки відключень світла",
+      "telegram_message_id": 319,
+      "title": "Ранковий дайджест Києва — головне на 2 січня",
+      "url": "https://t.me/suspilnenews"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 8,
-      "ukraine": 21
+      "kyiv": 7,
+      "ukraine": 14
     },
     "by_rubric": {
-      "kyiv_digest": 2,
-      "kyiv_utility": 6,
-      "ua_business": 1,
-      "ua_laws": 20
+      "kyiv_digest": 3,
+      "kyiv_utility": 4,
+      "ua_business": 0,
+      "ua_laws": 14
     },
-    "kyiv_share": 0.2759,
-    "total_36h": 29,
-    "ukraine_share": 0.7241,
+    "kyiv_share": 0.3333,
+    "total_36h": 21,
+    "ukraine_share": 0.6667,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
@@ -421,6 +328,7 @@
     "KyivCityOfficial/24086": "2027-01-01T18:30:41Z",
     "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
     "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
+    "digest:2027-01-02:morning_0655": "2027-01-02T05:28:54Z",
     "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/": "2026-12-31T13:50:54Z",
     "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/": "2026-12-31T13:50:45Z",
     "https://sud.ua/uk/news/abroad/381954-ssha-avtomatychno-prodovzhyly-zakhyst-dlia-ukraintsiv-do-kvitnia-2027-roku-shcho-bude-z-dozvolamy-na-robotu": "2027-01-01T08:01:09Z",
@@ -449,7 +357,6 @@
     "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut": "2027-01-01T16:10:38Z",
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
     "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty": "2027-01-01T20:03:36Z",
-    "https://t.me/KyivCityOfficial/24039": "2026-12-29T20:11:53Z",
     "https://t.me/KyivCityOfficial/24043": "2026-12-30T06:46:00Z",
     "https://t.me/KyivCityOfficial/24055": "2026-12-30T05:39:51Z",
     "https://t.me/KyivCityOfficial/24058": "2026-12-30T07:56:44Z",
@@ -487,6 +394,18 @@
     "https://t.me/suspilnenews/82008": "2027-01-01T04:47:53Z",
     "https://t.me/suspilnenews/82009": "2027-01-01T04:47:53Z",
     "https://t.me/suspilnenews/82010": "2027-01-01T04:47:53Z",
+    "https://t.me/suspilnenews/82040": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82041": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82042": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82044": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82052": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82053": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82054": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82055": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82056": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82057": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82058": "2027-01-02T05:28:54Z",
+    "https://t.me/suspilnenews/82060": "2027-01-02T05:28:54Z",
     "suspilnenews/81987": "2026-12-31T19:33:28Z",
     "suspilnenews/81988": "2026-12-31T19:33:28Z",
     "suspilnenews/81998": "2026-12-31T19:33:28Z",
@@ -501,6 +420,18 @@
     "suspilnenews/82007": "2027-01-01T04:47:53Z",
     "suspilnenews/82008": "2027-01-01T04:47:53Z",
     "suspilnenews/82009": "2027-01-01T04:47:53Z",
-    "suspilnenews/82010": "2027-01-01T04:47:53Z"
+    "suspilnenews/82010": "2027-01-01T04:47:53Z",
+    "suspilnenews/82040": "2027-01-02T05:28:54Z",
+    "suspilnenews/82041": "2027-01-02T05:28:54Z",
+    "suspilnenews/82042": "2027-01-02T05:28:54Z",
+    "suspilnenews/82044": "2027-01-02T05:28:54Z",
+    "suspilnenews/82052": "2027-01-02T05:28:54Z",
+    "suspilnenews/82053": "2027-01-02T05:28:54Z",
+    "suspilnenews/82054": "2027-01-02T05:28:54Z",
+    "suspilnenews/82055": "2027-01-02T05:28:54Z",
+    "suspilnenews/82056": "2027-01-02T05:28:54Z",
+    "suspilnenews/82057": "2027-01-02T05:28:54Z",
+    "suspilnenews/82058": "2027-01-02T05:28:54Z",
+    "suspilnenews/82060": "2027-01-02T05:28:54Z"
   }
 }
