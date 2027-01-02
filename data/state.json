@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T11:24:50Z",
+  "last_post_at": "2027-01-02T11:56:33Z",
   "published_36h": [
     {
       "id": "digest:2027-01-01:morning_0655",
@@ -320,22 +320,34 @@
       "telegram_message_id": 326,
       "title": "Аварійні відключення світла в Києві та на Київщині: часткові знеструмлення ще у семи областях",
       "url": "https://sud.ua/uk/news/ukraine/382049-u-kyievi-ta-na-kyivshchyni-diiut-avariini-vidkliuchennia-svitla-shche-u-semy-oblastiakh-masshtabni-znestrumlennia-ukrenerho"
+    },
+    {
+      "id": "https://sud.ua/uk/news/ukraine/382043-nmt-2027-koly-rozpochnetsia-reiestratsiia-ta-shcho-potribno-znaty-vypusknykam",
+      "photo_source": "source_url",
+      "published_at": "2027-01-02T11:56:33Z",
+      "region": "ukraine",
+      "rubric": "ua_laws",
+      "source": "sud.ua",
+      "summary": "Реєстрація на НМТ-2027 орієнтовно з початку березня до початку квітня, офіційний календар ще не затверджено.",
+      "telegram_message_id": 327,
+      "title": "НМТ-2027: реєстрація орієнтовно з березня, календар ще не затверджено",
+      "url": "https://sud.ua/uk/news/ukraine/382043-nmt-2027-koly-rozpochnetsia-reiestratsiia-ta-shcho-potribno-znaty-vypusknykam"
     }
   ],
   "quota_stats": {
     "by_region": {
       "kyiv": 9,
-      "ukraine": 15
+      "ukraine": 16
     },
     "by_rubric": {
       "kyiv_digest": 2,
       "kyiv_utility": 7,
       "ua_business": 0,
-      "ua_laws": 15
+      "ua_laws": 16
     },
-    "kyiv_share": 0.375,
-    "total_36h": 24,
-    "ukraine_share": 0.625,
+    "kyiv_share": 0.36,
+    "total_36h": 25,
+    "ukraine_share": 0.64,
     "window_hours": 36
   },
   "schema_version": 1,
@@ -379,7 +391,6 @@
     "https://sud.ua/uk/news/sudova-praktyka/382040-ponad-30-rokiv-sluzhby-ta-iii-hrupa-invalidnosti-kolyshnii-spivrobitnyk-sizo-cherez-sud-vidstoiav-pravo-na-212-tysiach-hryven-dopomohy": "2027-01-02T10:57:49Z",
     "https://sud.ua/uk/news/suspilstvo/382024-naihuchnishi-turystychni-skandaly-2026-roku-do-spysku-potrapyly-ukraintsi": "2027-01-02T07:29:08Z",
     "https://sud.ua/uk/news/ukraine/381595-postupitsia-mistsem-molodym-chy-maie-pravo-robotodavets-zvilnyty-pratsivnyka-pensiinoho-viku": "2026-12-30T20:31:39Z",
-    "https://sud.ua/uk/news/ukraine/381792-peretyn-kordonu-v-2027-rotsi-z-1-sichnia-shche-odna-katehoriia-ukraintsiv-otrymaie-pravo-na-pershocherhovyi-kontrol": "2026-12-30T11:30:50Z",
     "https://sud.ua/uk/news/ukraine/381808-shtrafy-za-porushennia-pravyl-torhivli-zemelnyi-podatok-ta-anuliuvannia-litsenzii-aktualna-praktyka-verkhovnoho-sudu": "2026-12-30T14:41:02Z",
     "https://sud.ua/uk/news/ukraine/381849-obstril-mozhe-zastaty-v-dorozi-shcho-krashche-z-soboiu-maty-v-avto": "2026-12-31T11:36:48Z",
     "https://sud.ua/uk/news/ukraine/381862-zalyshylasia-bez-nahliadu-batkiv-v-odesi-odnorichna-divchynka-vypala-z-deviatoho-poverkhu-ta-zahynula": "2026-12-31T05:39:11Z",
@@ -393,6 +404,7 @@
     "https://sud.ua/uk/news/ukraine/381989-voda-podorozhchaie-z-1-sichnia-u-iakykh-mistakh-ukrainy-zrostut-taryfy-ta-skilky-platytymut": "2027-01-01T16:10:38Z",
     "https://sud.ua/uk/news/ukraine/382002-nardepiv-proponuiut-zaminyty-shtuchnym-intelektom-u-petytsii-do-rady-prydumaly-novu-rol-dlia-parlamentariv": "2027-01-01T13:26:35Z",
     "https://sud.ua/uk/news/ukraine/382010-u-platizhkakh-kyian-z-2027-roku-zminytsia-plata-za-smittia-skilky-dovedetsia-splachuvaty": "2027-01-01T20:03:36Z",
+    "https://sud.ua/uk/news/ukraine/382043-nmt-2027-koly-rozpochnetsia-reiestratsiia-ta-shcho-potribno-znaty-vypusknykam": "2027-01-02T11:56:33Z",
     "https://sud.ua/uk/news/ukraine/382049-u-kyievi-ta-na-kyivshchyni-diiut-avariini-vidkliuchennia-svitla-shche-u-semy-oblastiakh-masshtabni-znestrumlennia-ukrenerho": "2027-01-02T11:24:50Z",
     "https://t.me/KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
     "https://t.me/KyivCityOfficial/24066": "2026-12-30T12:34:17Z",
