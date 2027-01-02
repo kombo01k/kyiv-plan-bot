@@ -1,5 +1,5 @@
 {
-  "consecutive_pillow_fallbacks": 0,
+  "consecutive_pillow_fallbacks": 1,
   "digests_sent": {
     "2026-12-26": {
       "evening_2100": false,
@@ -31,7 +31,7 @@
     }
   },
   "last_alert_at": null,
-  "last_post_at": "2027-01-02T13:22:00Z",
+  "last_post_at": "2027-01-02T14:03:49Z",
   "published_36h": [
     {
       "id": "digest:2027-01-01:morning_0655",
@@ -356,27 +356,38 @@
       "telegram_message_id": 329,
       "title": "Робота на пів ставки у 2027 році: скільки пенсійного стажу зарахують українцям",
       "url": "https://sud.ua/uk/news/ukraine/382048-robota-na-piv-stavky-u-2027-rotsi-skilky-pensiinoho-stazhu-zarakhuiut-ukraintsiam"
+    },
+    {
+      "id": "KyivCityOfficial/24098",
+      "photo_source": "pillow_fallback",
+      "published_at": "2027-01-02T14:03:49Z",
+      "region": "kyiv",
+      "rubric": "kyiv_utility",
+      "source": "KyivCityOfficial",
+      "summary": "Через аварію в енергосистемі країни в окремих районах Києва можливе зниження тиску або тимчасова відсутність водопостачання; «Київводоканал» працює над відновленням.",
+      "telegram_message_id": 330,
+      "title": "Аварія в енергосистемі: у частині Києва можливі перебої з водою",
+      "url": "https://t.me/KyivCityOfficial/24098"
     }
   ],
   "quota_stats": {
     "by_region": {
-      "kyiv": 9,
+      "kyiv": 10,
       "ukraine": 18
     },
     "by_rubric": {
       "kyiv_digest": 2,
-      "kyiv_utility": 7,
+      "kyiv_utility": 8,
       "ua_business": 1,
       "ua_laws": 17
     },
-    "kyiv_share": 0.3333,
-    "total_36h": 27,
-    "ukraine_share": 0.6667,
+    "kyiv_share": 0.3571,
+    "total_36h": 28,
+    "ukraine_share": 0.6429,
     "window_hours": 36
   },
   "schema_version": 1,
   "seen_urls": {
-    "KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
     "KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
     "KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
     "KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
@@ -394,6 +405,7 @@
     "KyivCityOfficial/24093": "2027-01-02T08:15:02Z",
     "KyivCityOfficial/24095": "2027-01-02T09:07:46Z",
     "KyivCityOfficial/24097": "2027-01-02T10:02:05Z",
+    "KyivCityOfficial/24098": "2027-01-02T14:03:49Z",
     "digest:2026-12-31:evening_2100": "2026-12-31T19:33:28Z",
     "digest:2027-01-01:morning_0655": "2027-01-01T04:47:53Z",
     "digest:2027-01-02:morning_0655": "2027-01-02T05:28:54Z",
@@ -431,7 +443,6 @@
     "https://sud.ua/uk/news/ukraine/382043-nmt-2027-koly-rozpochnetsia-reiestratsiia-ta-shcho-potribno-znaty-vypusknykam": "2027-01-02T11:56:33Z",
     "https://sud.ua/uk/news/ukraine/382048-robota-na-piv-stavky-u-2027-rotsi-skilky-pensiinoho-stazhu-zarakhuiut-ukraintsiam": "2027-01-02T13:22:00Z",
     "https://sud.ua/uk/news/ukraine/382049-u-kyievi-ta-na-kyivshchyni-diiut-avariini-vidkliuchennia-svitla-shche-u-semy-oblastiakh-masshtabni-znestrumlennia-ukrenerho": "2027-01-02T11:24:50Z",
-    "https://t.me/KyivCityOfficial/24062": "2026-12-30T13:47:39Z",
     "https://t.me/KyivCityOfficial/24068": "2026-12-31T09:42:10Z",
     "https://t.me/KyivCityOfficial/24071": "2026-12-31T07:58:58Z",
     "https://t.me/KyivCityOfficial/24072": "2026-12-30T18:31:59Z",
@@ -449,6 +460,7 @@
     "https://t.me/KyivCityOfficial/24093": "2027-01-02T08:15:02Z",
     "https://t.me/KyivCityOfficial/24095": "2027-01-02T09:07:46Z",
     "https://t.me/KyivCityOfficial/24097": "2027-01-02T10:02:05Z",
+    "https://t.me/KyivCityOfficial/24098": "2027-01-02T14:03:49Z",
     "https://t.me/suspilnenews/81987": "2026-12-31T19:33:28Z",
     "https://t.me/suspilnenews/81988": "2026-12-31T19:33:28Z",
     "https://t.me/suspilnenews/81998": "2026-12-31T19:33:28Z",
